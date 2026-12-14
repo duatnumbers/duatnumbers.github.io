@@ -166,6 +166,7 @@
     writeFile('meta.json',JSON.stringify(META,null,1),'reorder lessons').then(function(){ msg('#levelMsg','تم حفظ الترتيب',true); }).catch(function(e){msg('#levelMsg','خطأ: '+e.message);});
   }
 
+  function dirOf(x){ return /[\u0600-\u06FF]/.test(x||'')?'rtl':'ltr'; }
   function edState(txt,cls){ var el=$('#edState'); if(!el) return; el.textContent=txt; el.className='chip'+(cls?(' '+cls):''); }
   function edCount(){ var t=$('#edText'); if(!t) return; var c=$('#edCount'); if(c) c.textContent=(t.value.length).toLocaleString('en-US')+' حرف'; t.style.height='auto'; t.style.height=Math.max(320,t.scrollHeight+4)+'px'; }
   function openLesson(id){
@@ -240,9 +241,9 @@
     if(!fs.length){ box.innerHTML='<div class="muted small">لا ملفات مرتبطة بهذا الدرس بعد.</div>'; return; }
     fs.forEach(function(f){
       var d=document.createElement('div'); d.className='fileblk';
-      d.innerHTML='<div class="nm"><span class="badge">'+(KIND_AR[f.kind]||'ملف')+'</span><span dir="auto">'+esc(f.name||'')+'</span></div>'+
-        '<div class="finputs"><input class="fname" value="'+esc(f.name||'')+'" placeholder="اسم الملف" style="direction:auto">'+
-        '<input class="furl" value="'+esc(f.url||'')+'" placeholder="اللينك" style="direction:ltr"></div>'+
+      d.innerHTML='<div class="nm"><span class="badge">'+(KIND_AR[f.kind]||'ملف')+'</span><span dir="'+dirOf(f.name)+'">'+esc(f.name||'')+'</span></div>'+
+        '<div class="finputs"><input class="fname" dir="'+dirOf(f.name)+'" value="'+esc(f.name||'')+'" placeholder="اسم الملف" style="text-align:'+(dirOf(f.name)==='rtl'?'right':'left')+'">'+
+        '<input class="furl" dir="ltr" value="'+esc(f.url||'')+'" placeholder="اللينك" style="text-align:left"></div>'+
         '<div class="fbtns">'+
           (f.url?'<a class="btn sm" target="_blank" href="'+esc(f.url)+'">فتح</a>':'')+
           '<button class="btn sm" data-fsave="'+esc(f.id)+'">حفظ التعديل</button>'+
@@ -419,7 +420,7 @@
     if(!fs.length){ box.innerHTML='<div class="empty">لا ملفات مرتبطة.</div>'; return; }
     fs.forEach(function(f){
       var d=document.createElement('div'); d.className='row';
-      d.innerHTML='<span class="g"><span class="nm">'+esc(f.name)+'</span><span class="mt">'+(f.kind||'')+' · '+(f.bytes||0)+' بايت · '+(f.url?'منسوخ':'في المصدر فقط')+'</span></span>'+
+      d.innerHTML='<span class="g"><span class="nm" dir="'+dirOf(f.name)+'" style="text-align:'+(dirOf(f.name)==='rtl'?'right':'left')+'">'+esc(f.name)+'</span><span class="mt">'+(f.kind||'')+' · '+(f.bytes||0)+' بايت · '+(f.url?'منسوخ':'في المصدر فقط')+'</span></span>'+
         (f.url?'<a class="btn sm" target="_blank" href="'+esc(f.url)+'">فتح</a>':'')+
         '<button class="btn sm" data-rename="'+esc(f.id)+'">تعديل الاسم</button>'+
         '<button class="btn sm" data-replace="'+esc(f.id)+'">استبدال</button>'+
@@ -489,7 +490,7 @@
     var box=$('#langList'); box.innerHTML='';
     (META.languages||[]).forEach(function(l,i){
       var d=document.createElement('div'); d.className='row';
-      d.innerHTML='<span class="g"><input type="text" data-lname="'+i+'" value="'+esc(l.name)+'" style="direction:auto">'+
+      d.innerHTML='<span class="g"><input type="text" data-lname="'+i+'" dir="'+dirOf(l.name)+'" value="'+esc(l.name)+'" style="text-align:'+(dirOf(l.name)==='rtl'?'right':'left')+'">'+
         '<span class="mt">'+esc(l.name_ar||'')+' · '+l.id+'</span></span>'+
         '<label class="mt"><input type="checkbox" data-len="'+i+'" '+(l.enabled?'checked':'')+'> مفعّلة</label>';
       box.appendChild(d);
