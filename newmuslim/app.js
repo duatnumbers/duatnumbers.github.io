@@ -7,12 +7,22 @@
   function fmtBytes(b){ if(!b) return ''; var u=['بايت','ك.ب','م.ب','ج.ب'],i=0,n=b; while(n>=1024&&i<u.length-1){n/=1024;i++;} return (i?n.toFixed(1):n)+' '+u[i]; }
   function toast(msg){ var t=$('#toast'); if(!t){t=document.createElement('div');t.id='toast';t.className='toast';document.body.appendChild(t);} t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(function(){t.classList.remove('show');},2200); }
   function qp(k){ return new URLSearchParams(location.search).get(k); }
+
+  var DATA_API='https://nme-api.pages.dev/api/data/';
+  function dataJson(name){
+    return fetch(DATA_API+name,{cache:'no-store'}).then(function(r){
+      if(!r.ok) throw new Error('api '+r.status);
+      return r.json();
+    }).catch(function(){
+      return fetch(name,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(name+' '+r.status); return r.json(); });
+    });
+  }
   function getLang(){ var l=qp('l')||localStorage.getItem('nme.lang')||'sw'; return l; }
   function setLang(l){ try{localStorage.setItem('nme.lang',l);}catch(e){} }
   function loadMeta(){
     if(META) return Promise.resolve(META);
     if(META_P) return META_P;
-    META_P=fetch('meta.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error('meta '+r.status); return r.json(); }).then(function(m){ META=m; return m; });
+    META_P=dataJson('meta.json').then(function(m){ META=m; return m; });
     return META_P;
   }
   function fileById(m,id){ return (m.files||[]).filter(function(f){return f.id===id;})[0]; }
@@ -402,7 +412,7 @@
         (prev?'<a class="prev" href="lesson.html?l='+esc(lang)+'&id='+encodeURIComponent(prev.id)+'"><span class="lbl">الدرس السابق</span><span class="ti">'+esc(prev.title)+'</span></a>':'<span></span>')+
         (next?'<a class="next" href="lesson.html?l='+esc(lang)+'&id='+encodeURIComponent(next.id)+'"><span class="lbl">الدرس التالي</span><span class="ti">'+esc(next.title)+'</span></a>':'<span></span>');
       var lvlKey=l.level;
-      fetch('lessons-'+l.lang+'-l'+lvlKey+'.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(bundle){
+      dataJson('lessons-'+l.lang+'-l'+lvlKey+'.json').then(function(bundle){
         var d=bundle[id]||{title:l.title,text:''};
         var html=renderBody(d.text);
         $('#lbody').setAttribute('dir','auto');
