@@ -18,15 +18,9 @@
    "name": "Français",
    "name_ar": "الفرنسية",
    "dir": "ltr",
-   "enabled": false,
+   "enabled": true,
    "order": 2,
-   "source": "https://t.me/francchanelfornewmuslims",
-   "pending": {
-    "items": 108,
-    "levels": 4,
-    "lessons": 92,
-    "note": "الفهرس مستورد من القناة، والمحتوى في جروب مقفول بانتظار التسليم"
-   }
+   "source": "https://t.me/francchanelfornewmuslims"
   },
   {
    "id": "pt",
@@ -205,6 +199,154 @@
    "questions": [
     "m127"
    ]
+  },
+  {
+   "id": "fr-l1",
+   "lang": "fr",
+   "num": 1,
+   "title": "المستوى الأول",
+   "order": 1,
+   "lessons": [
+    "fr-l1-01",
+    "fr-l1-02",
+    "fr-l1-03",
+    "fr-l1-04",
+    "fr-l1-05",
+    "fr-l1-06",
+    "fr-l1-07",
+    "fr-l1-08",
+    "fr-l1-09",
+    "fr-l1-10",
+    "fr-l1-11",
+    "fr-l1-12",
+    "fr-l1-13",
+    "fr-l1-14",
+    "fr-l1-15",
+    "fr-l1-16",
+    "fr-l1-17",
+    "fr-l1-18",
+    "fr-l1-19",
+    "fr-l1-20",
+    "fr-l1-21",
+    "fr-l1-22",
+    "fr-l1-23"
+   ],
+   "lesson_count": 23,
+   "from_num": 1,
+   "to_num": 23,
+   "memos": [],
+   "questions": []
+  },
+  {
+   "id": "fr-l2",
+   "lang": "fr",
+   "num": 2,
+   "title": "المستوى الثاني",
+   "order": 2,
+   "lessons": [
+    "fr-l2-24",
+    "fr-l2-25",
+    "fr-l2-26",
+    "fr-l2-27",
+    "fr-l2-28",
+    "fr-l2-29",
+    "fr-l2-30",
+    "fr-l2-31",
+    "fr-l2-32",
+    "fr-l2-33",
+    "fr-l2-34",
+    "fr-l2-35",
+    "fr-l2-36",
+    "fr-l2-37",
+    "fr-l2-38",
+    "fr-l2-39",
+    "fr-l2-40",
+    "fr-l2-41",
+    "fr-l2-42",
+    "fr-l2-43",
+    "fr-l2-44",
+    "fr-l2-45",
+    "fr-l2-46"
+   ],
+   "lesson_count": 23,
+   "from_num": 24,
+   "to_num": 46,
+   "memos": [],
+   "questions": []
+  },
+  {
+   "id": "fr-l3",
+   "lang": "fr",
+   "num": 3,
+   "title": "المستوى الثالث",
+   "order": 3,
+   "lessons": [
+    "fr-l3-47",
+    "fr-l3-48",
+    "fr-l3-49",
+    "fr-l3-50",
+    "fr-l3-51",
+    "fr-l3-52",
+    "fr-l3-53",
+    "fr-l3-54",
+    "fr-l3-55",
+    "fr-l3-56",
+    "fr-l3-57",
+    "fr-l3-58",
+    "fr-l3-59",
+    "fr-l3-60",
+    "fr-l3-61",
+    "fr-l3-62",
+    "fr-l3-63",
+    "fr-l3-64",
+    "fr-l3-65",
+    "fr-l3-66",
+    "fr-l3-67",
+    "fr-l3-68",
+    "fr-l3-69"
+   ],
+   "lesson_count": 23,
+   "from_num": 47,
+   "to_num": 69,
+   "memos": [],
+   "questions": []
+  },
+  {
+   "id": "fr-l4",
+   "lang": "fr",
+   "num": 4,
+   "title": "المستوى الرابع",
+   "order": 4,
+   "lessons": [
+    "fr-l4-70",
+    "fr-l4-71",
+    "fr-l4-72",
+    "fr-l4-73",
+    "fr-l4-74",
+    "fr-l4-75",
+    "fr-l4-76",
+    "fr-l4-77",
+    "fr-l4-78",
+    "fr-l4-79",
+    "fr-l4-80",
+    "fr-l4-81",
+    "fr-l4-82",
+    "fr-l4-83",
+    "fr-l4-84",
+    "fr-l4-85",
+    "fr-l4-86",
+    "fr-l4-87",
+    "fr-l4-88",
+    "fr-l4-89",
+    "fr-l4-90",
+    "fr-l4-91",
+    "fr-l4-92"
+   ],
+   "lesson_count": 23,
+   "from_num": 70,
+   "to_num": 92,
+   "memos": [],
+   "questions": []
   }
  ],
  "lessons": [
@@ -1311,6 +1453,926 @@
     "m111"
    ],
    "source": "https://t.me/swahiligroup/594"
+  },
+  {
+   "id": "fr-l1-01",
+   "lang": "fr",
+   "level": 1,
+   "num": 1,
+   "title": "Message de bienvenue",
+   "chars": 828,
+   "files": [],
+   "source": "https://t.me/c/3945804359/6"
+  },
+  {
+   "id": "fr-l1-02",
+   "lang": "fr",
+   "level": 1,
+   "num": 2,
+   "title": "Explication du Témoignage \"Lā ilāha illa Allāh\" (Il n'y a de divinité digne d'adoration qu'Allah) 🌸🌿",
+   "chars": 3922,
+   "files": [],
+   "source": "https://t.me/c/3945804359/9"
+  },
+  {
+   "id": "fr-l1-03",
+   "lang": "fr",
+   "level": 1,
+   "num": 3,
+   "title": "Ce site, qui contient une énorme quantité de ressources, a été développé pour les nouveaux musulmans (hommes et femmes) et toute personne souhaitant acquérir des connaissances.",
+   "chars": 567,
+   "files": [],
+   "source": "https://t.me/c/3945804359/12"
+  },
+  {
+   "id": "fr-l1-04",
+   "lang": "fr",
+   "level": 1,
+   "num": 4,
+   "title": "Ô délégation du Miséricordieux ! Le Tawhid est le noyau de l'adoration et son but final. S'il est retiré, l'adoration perd sa valeur, même si elle est abondante.",
+   "chars": 925,
+   "files": [],
+   "source": "https://t.me/c/3945804359/17"
+  },
+  {
+   "id": "fr-l1-05",
+   "lang": "fr",
+   "level": 1,
+   "num": 5,
+   "title": "Thème : Les Cinq Piliers de l'Islam",
+   "chars": 3270,
+   "files": [],
+   "source": "https://t.me/c/3945804359/21"
+  },
+  {
+   "id": "fr-l1-06",
+   "lang": "fr",
+   "level": 1,
+   "num": 6,
+   "title": "Thème : La Prière (As-Salah) et la Pureté (At-Taharah) 🌸🌿",
+   "chars": 3290,
+   "files": [],
+   "source": "https://t.me/c/3945804359/23"
+  },
+  {
+   "id": "fr-l1-07",
+   "lang": "fr",
+   "level": 1,
+   "num": 7,
+   "title": "Questions sur l'Istinja (Purification)",
+   "chars": 3390,
+   "files": [],
+   "source": "https://t.me/c/3945804359/194"
+  },
+  {
+   "id": "fr-l1-08",
+   "lang": "fr",
+   "level": 1,
+   "num": 8,
+   "title": "Description du Wudu (Ablution Islamique) ✨",
+   "chars": 3219,
+   "files": [],
+   "source": "https://t.me/c/3945804359/36"
+  },
+  {
+   "id": "fr-l1-09",
+   "lang": "fr",
+   "level": 1,
+   "num": 9,
+   "title": "Questions sur l'Ablution (Wudu) 🌿",
+   "chars": 3857,
+   "files": [],
+   "source": "https://t.me/c/3945804359/40"
+  },
+  {
+   "id": "fr-l1-10",
+   "lang": "fr",
+   "level": 1,
+   "num": 10,
+   "title": "Questions à choix multiples (QCM) 🌿",
+   "chars": 4405,
+   "files": [],
+   "source": "https://t.me/c/3945804359/206"
+  },
+  {
+   "id": "fr-l1-11",
+   "lang": "fr",
+   "level": 1,
+   "num": 11,
+   "title": "Questionnaire à Choix Multiples sur la Pureté et les Règles du Ghusl ✨",
+   "chars": 3946,
+   "files": [],
+   "source": "https://t.me/c/3945804359/208"
+  },
+  {
+   "id": "fr-l1-12",
+   "lang": "fr",
+   "level": 1,
+   "num": 12,
+   "title": "Dans la Bible (doctrine chrétienne) et les conceptions de la divinité :",
+   "chars": 3569,
+   "files": [],
+   "source": "https://t.me/c/3945804359/211"
+  },
+  {
+   "id": "fr-l1-13",
+   "lang": "fr",
+   "level": 1,
+   "num": 13,
+   "title": "Les messagers ont été envoyés pour enseigner ce droit, instruire sur ce qui est obligatoire et ce qui est interdit, afin que personne ne dise:",
+   "chars": 3567,
+   "files": [],
+   "source": "https://t.me/c/3945804359/60"
+  },
+  {
+   "id": "fr-l1-14",
+   "lang": "fr",
+   "level": 1,
+   "num": 14,
+   "title": "Sa bonté envers son père : il l’appela à adorer Dieu, mais son père le menaça de le lapider.",
+   "chars": 4172,
+   "files": [],
+   "source": "https://t.me/c/3945804359/216"
+  },
+  {
+   "id": "fr-l1-15",
+   "lang": "fr",
+   "level": 1,
+   "num": 15,
+   "title": "Les Signes de la Prophétie du Prophète Muhammad ✨",
+   "chars": 78,
+   "files": [],
+   "source": "https://t.me/c/3945804359/62"
+  },
+  {
+   "id": "fr-l1-16",
+   "lang": "fr",
+   "level": 1,
+   "num": 16,
+   "title": "Questions sur les Menstrues et leurs Règles",
+   "chars": 4642,
+   "files": [],
+   "source": "https://t.me/c/3945804359/230"
+  },
+  {
+   "id": "fr-l1-17",
+   "lang": "fr",
+   "level": 1,
+   "num": 17,
+   "title": "1. Laver les traces de sang et utiliser une barrière : Avant le Wudu, elle doit laver les traces de sang de la région intime et placer une barrière (comme du coton, un tissu ou des serviettes hygiéniq",
+   "chars": 3337,
+   "files": [],
+   "source": "https://t.me/c/3945804359/73"
+  },
+  {
+   "id": "fr-l1-18",
+   "lang": "fr",
+   "level": 1,
+   "num": 18,
+   "title": "17. Quelle est la règle pour le jeûne manqué pendant les lochies ?",
+   "chars": 289,
+   "files": [],
+   "source": "https://t.me/c/3945804359/86"
+  },
+  {
+   "id": "fr-l1-19",
+   "lang": "fr",
+   "level": 1,
+   "num": 19,
+   "title": "Conditions de la Prière (Shurūṭ as-Ṣalāh)",
+   "chars": 5525,
+   "files": [],
+   "source": "https://t.me/c/3945804359/287"
+  },
+  {
+   "id": "fr-l1-20",
+   "lang": "fr",
+   "level": 1,
+   "num": 20,
+   "title": "14. Quand commence l'heure de la prière de Isha ?",
+   "chars": 2037,
+   "files": [],
+   "source": "https://t.me/c/3945804359/94"
+  },
+  {
+   "id": "fr-l1-21",
+   "lang": "fr",
+   "level": 1,
+   "num": 21,
+   "title": "Ce lien .. ⤵️",
+   "chars": 238,
+   "files": [],
+   "source": "https://t.me/c/3945804359/97"
+  },
+  {
+   "id": "fr-l1-22",
+   "lang": "fr",
+   "level": 1,
+   "num": 22,
+   "title": "Je vous remercie de votre interaction avec les cours et j'espère que vous avez bien écouté l'enregistrement de la Sourate Al-Fatiha avec la voix du Cheikh Muhammad Siddiq Al-Minshawi.",
+   "chars": 702,
+   "files": [],
+   "source": "https://t.me/c/3945804359/102"
+  },
+  {
+   "id": "fr-l1-23",
+   "lang": "fr",
+   "level": 1,
+   "num": 23,
+   "title": "Orientations pour le nouveau musulman pendant la prière 🌿",
+   "chars": 1864,
+   "files": [],
+   "source": "https://t.me/c/3945804359/106"
+  },
+  {
+   "id": "fr-l2-24",
+   "lang": "fr",
+   "level": 2,
+   "num": 24,
+   "title": "Le Tawhid al-Uluhiyyah consiste à : Unifier Allah, l'Exalté, par tous les types d'adoration, apparents et cachés, en paroles et en actes, et à nier l'adoration de tout ce qui n'est pas Allah, quel qu'",
+   "chars": 2845,
+   "files": [],
+   "source": "https://t.me/c/3945804359/124"
+  },
+  {
+   "id": "fr-l2-25",
+   "lang": "fr",
+   "level": 2,
+   "num": 25,
+   "title": "Les effets de la connaissance des Plus Beaux Noms**La connaissance que le serviteur a de son Seigneur, le Glorifié, est une obligation ; c'est l'essence de la vie et l'objectif de l'existence.Allah, l",
+   "chars": 1895,
+   "files": [],
+   "source": "https://t.me/c/3945804359/131"
+  },
+  {
+   "id": "fr-l2-26",
+   "lang": "fr",
+   "level": 2,
+   "num": 26,
+   "title": "Les Quatorze Piliers (Arkan) de la Prière 🌸🌿",
+   "chars": 4124,
+   "files": [],
+   "source": "https://t.me/c/3945804359/133"
+  },
+  {
+   "id": "fr-l2-27",
+   "lang": "fr",
+   "level": 2,
+   "num": 27,
+   "title": "Tashahhud dans la prière islamique",
+   "chars": 1379,
+   "files": [],
+   "source": "https://t.me/c/3945804359/148"
+  },
+  {
+   "id": "fr-l2-28",
+   "lang": "fr",
+   "level": 2,
+   "num": 28,
+   "title": "Les Obligations de la Prière (Wajibat as-Salah) 🌸🌿(Wajibat = obligations essentielles qui n'atteignent pas le niveau des piliers, mais qui ne peuvent être omises intentionnellement)",
+   "chars": 1564,
+   "files": [],
+   "source": "https://t.me/c/3945804359/154"
+  },
+  {
+   "id": "fr-l2-29",
+   "lang": "fr",
+   "level": 2,
+   "num": 29,
+   "title": "Je vous prie de bien vouloir mémoriser le premier Tashahhud et de m'envoyer un enregistrement de votre récitation.",
+   "chars": 356,
+   "files": [],
+   "source": "https://t.me/c/3945804359/160"
+  },
+  {
+   "id": "fr-l2-30",
+   "lang": "fr",
+   "level": 2,
+   "num": 30,
+   "title": "Comment accomplir la prière pour le nouveau musulman — étape par étape",
+   "chars": 4305,
+   "files": [],
+   "source": "https://t.me/c/3945804359/162"
+  },
+  {
+   "id": "fr-l2-31",
+   "lang": "fr",
+   "level": 2,
+   "num": 31,
+   "title": "Comment accomplir les cinq prières — Remarques importantes avant de regarder les vidéos*",
+   "chars": 995,
+   "files": [],
+   "source": "https://t.me/c/3945804359/169"
+  },
+  {
+   "id": "fr-l2-32",
+   "lang": "fr",
+   "level": 2,
+   "num": 32,
+   "title": "Règles et Étiquette de la Prière du Vendredi (Joumou'ah) 🌸🌿",
+   "chars": 2784,
+   "files": [],
+   "source": "https://t.me/c/3945804359/173"
+  },
+  {
+   "id": "fr-l2-33",
+   "lang": "fr",
+   "level": 2,
+   "num": 33,
+   "title": "Leçon sur la Zakat 🌸🌿",
+   "chars": 4976,
+   "files": [],
+   "source": "https://t.me/c/3945804359/176"
+  },
+  {
+   "id": "fr-l2-34",
+   "lang": "fr",
+   "level": 2,
+   "num": 34,
+   "title": "Le jeûne du mois de Ramadan : Règles et objectifs 🌸🌿",
+   "chars": 3984,
+   "files": [],
+   "source": "https://t.me/c/3945804359/179"
+  },
+  {
+   "id": "fr-l2-35",
+   "lang": "fr",
+   "level": 2,
+   "num": 35,
+   "title": "Le Début de la Révélation… Le Moment qui a Changé la Face de l'Histoire 🌸🌿",
+   "chars": 4792,
+   "files": [],
+   "source": "https://t.me/c/3945804359/183"
+  },
+  {
+   "id": "fr-l2-36",
+   "lang": "fr",
+   "level": 2,
+   "num": 36,
+   "title": "La Vertu du Coran 🌸🌿",
+   "chars": 4055,
+   "files": [],
+   "source": "https://t.me/c/3945804359/185"
+  },
+  {
+   "id": "fr-l2-37",
+   "lang": "fr",
+   "level": 2,
+   "num": 37,
+   "title": "Le Hajj à la Maison Sacrée d'Allah : Un Voyage de Foi et de Détachement 🌸🌿",
+   "chars": 5752,
+   "files": [],
+   "source": "https://t.me/c/3945804359/189"
+  },
+  {
+   "id": "fr-l2-38",
+   "lang": "fr",
+   "level": 2,
+   "num": 38,
+   "title": "Sourate Al-Ikhlās 🌿🌸",
+   "chars": 3891,
+   "files": [],
+   "source": "https://t.me/c/3945804359/192"
+  },
+  {
+   "id": "fr-l2-39",
+   "lang": "fr",
+   "level": 2,
+   "num": 39,
+   "title": "Sourate Al-Falaq 🌿🌸",
+   "chars": 1439,
+   "files": [],
+   "source": "https://t.me/c/3945804359/197"
+  },
+  {
+   "id": "fr-l2-40",
+   "lang": "fr",
+   "level": 2,
+   "num": 40,
+   "title": "La sourate An-Nâs 🌿🌸",
+   "chars": 1519,
+   "files": [],
+   "source": "https://t.me/c/3945804359/201"
+  },
+  {
+   "id": "fr-l2-41",
+   "lang": "fr",
+   "level": 2,
+   "num": 41,
+   "title": "Les dix annulatifs de l’islam (Nawāqiḍ al-Islām)",
+   "chars": 4933,
+   "files": [],
+   "source": "https://t.me/c/3945804359/233"
+  },
+  {
+   "id": "fr-l2-42",
+   "lang": "fr",
+   "level": 2,
+   "num": 42,
+   "title": "Le danger de l’idolâtrie (attribuer des associés à Dieu)",
+   "chars": 6397,
+   "files": [],
+   "source": "https://t.me/c/3945804359/236"
+  },
+  {
+   "id": "fr-l2-43",
+   "lang": "fr",
+   "level": 2,
+   "num": 43,
+   "title": "Les annulatifs de la prière",
+   "chars": 4551,
+   "files": [],
+   "source": "https://t.me/c/3945804359/239"
+  },
+  {
+   "id": "fr-l2-44",
+   "lang": "fr",
+   "level": 2,
+   "num": 44,
+   "title": "Chapitre sur les actes réprouvés dans la prière (Makrūhāt aṣ-Ṣalāh)",
+   "chars": 4101,
+   "files": [],
+   "source": "https://t.me/c/3945804359/242"
+  },
+  {
+   "id": "fr-l2-45",
+   "lang": "fr",
+   "level": 2,
+   "num": 45,
+   "title": "Les actes recommandés de la prière (Sunan aṣ-Ṣalāh)",
+   "chars": 5727,
+   "files": [],
+   "source": "https://t.me/c/3945804359/245"
+  },
+  {
+   "id": "fr-l2-46",
+   "lang": "fr",
+   "level": 2,
+   "num": 46,
+   "title": "LES TRÉSORS DU RAPPEL D’ALLAH",
+   "chars": 4770,
+   "files": [],
+   "source": "https://t.me/c/3945804359/248"
+  },
+  {
+   "id": "fr-l3-47",
+   "lang": "fr",
+   "level": 3,
+   "num": 47,
+   "title": "Piliers de la Foi",
+   "chars": 7596,
+   "files": [],
+   "source": "https://t.me/c/3945804359/264"
+  },
+  {
+   "id": "fr-l3-48",
+   "lang": "fr",
+   "level": 3,
+   "num": 48,
+   "title": "Le deuxième des six piliers de la foi est la foi aux anges.",
+   "chars": 6040,
+   "files": [],
+   "source": "https://t.me/c/3945804359/267"
+  },
+  {
+   "id": "fr-l3-49",
+   "lang": "fr",
+   "level": 3,
+   "num": 49,
+   "title": "Test – Le Troisième Pilier de la Foi : La Croyance aux Livres 📖🌙",
+   "chars": 2301,
+   "files": [],
+   "source": "https://t.me/c/3945804359/272"
+  },
+  {
+   "id": "fr-l3-50",
+   "lang": "fr",
+   "level": 3,
+   "num": 50,
+   "title": "Test – Le quatrième pilier de la foi : La croyance aux Messagers 📖🌙",
+   "chars": 3650,
+   "files": [],
+   "source": "https://t.me/c/3945804359/278"
+  },
+  {
+   "id": "fr-l3-51",
+   "lang": "fr",
+   "level": 3,
+   "num": 51,
+   "title": "Cherchez refuge auprès d'Allah contre le châtiment du Feu.\"",
+   "chars": 2230,
+   "files": [],
+   "source": "https://t.me/c/3945804359/282"
+  },
+  {
+   "id": "fr-l3-52",
+   "lang": "fr",
+   "level": 3,
+   "num": 52,
+   "title": "Le Sixième Pilier de la Foi 📖🌿",
+   "chars": 3316,
+   "files": [],
+   "source": "https://t.me/c/3945804359/285"
+  },
+  {
+   "id": "fr-l3-53",
+   "lang": "fr",
+   "level": 3,
+   "num": 53,
+   "title": "N'as-tu pas entendu la supplique fervente",
+   "chars": 6448,
+   "files": [],
+   "source": "https://t.me/c/3945804359/295"
+  },
+  {
+   "id": "fr-l3-54",
+   "lang": "fr",
+   "level": 3,
+   "num": 54,
+   "title": "2️⃣0️⃣ Leurs intestins sortiront de leur ventre : Usâmah ibn Zayd, qu’Allah l’agrée, a dit : J’ai entendu le Messager d’Allah — qu’Allah lui accorde Ses bénédictions et la paix — dire : « Le Jour du J",
+   "chars": 4691,
+   "files": [],
+   "source": "https://t.me/c/3945804359/301"
+  },
+  {
+   "id": "fr-l3-55",
+   "lang": "fr",
+   "level": 3,
+   "num": 55,
+   "title": "Les qualités de la Fitra (la nature originelle avec laquelle Allah a créé l’être humain) 🌸🌿",
+   "chars": 5705,
+   "files": [],
+   "source": "https://t.me/c/3945804359/305"
+  },
+  {
+   "id": "fr-l3-56",
+   "lang": "fr",
+   "level": 3,
+   "num": 56,
+   "title": "Test à choix multiple sur le Tayammum (ablution sèche – purification effectuée sans eau avec de la terre pure)",
+   "chars": 3485,
+   "files": [],
+   "source": "https://t.me/c/3945804359/327"
+  },
+  {
+   "id": "fr-l3-57",
+   "lang": "fr",
+   "level": 3,
+   "num": 57,
+   "title": "Règles relatives au passage des mains mouillées sur les khuffs (chaussons en cuir), les chaussettes ordinaires et les attelles",
+   "chars": 4323,
+   "files": [],
+   "source": "https://t.me/c/3945804359/307"
+  },
+  {
+   "id": "fr-l3-58",
+   "lang": "fr",
+   "level": 3,
+   "num": 58,
+   "title": "Dispositions relatives à l’essentiel des attelles, des bandages et des pansements",
+   "chars": 3246,
+   "files": [],
+   "source": "https://t.me/c/3945804359/309"
+  },
+  {
+   "id": "fr-l3-59",
+   "lang": "fr",
+   "level": 3,
+   "num": 59,
+   "title": "13. Regrouper les prières pour le malade 🌸🌿",
+   "chars": 1134,
+   "files": [],
+   "source": "https://t.me/c/3945804359/313"
+  },
+  {
+   "id": "fr-l3-60",
+   "lang": "fr",
+   "level": 3,
+   "num": 60,
+   "title": "Règles de la prière du voyageur et du regroupement des prières 🌸🌿",
+   "chars": 6059,
+   "files": [],
+   "source": "https://t.me/c/3945804359/316"
+  },
+  {
+   "id": "fr-l3-61",
+   "lang": "fr",
+   "level": 3,
+   "num": 61,
+   "title": "Apprenez facilement la sourate Al-Kāfirūn ! 🕌✨",
+   "chars": 75,
+   "files": [],
+   "source": "https://t.me/c/3945804359/332"
+  },
+  {
+   "id": "fr-l3-62",
+   "lang": "fr",
+   "level": 3,
+   "num": 62,
+   "title": "Apprenez facilement la sourate Al-ʿAṣr ! 🕌✨",
+   "chars": 72,
+   "files": [],
+   "source": "https://t.me/c/3945804359/335"
+  },
+  {
+   "id": "fr-l3-63",
+   "lang": "fr",
+   "level": 3,
+   "num": 63,
+   "title": "Biographie du Prophète Muhammad ibn Abdullah ibn Abd al-Muttalib ibn Hashim : une miséricorde pour les mondes et un exemple pour l’humanité",
+   "chars": 7124,
+   "files": [],
+   "source": "https://t.me/c/3945804359/319"
+  },
+  {
+   "id": "fr-l3-64",
+   "lang": "fr",
+   "level": 3,
+   "num": 64,
+   "title": "Muhammad (que la paix et les bénédictions de Dieu soient sur lui) : Le prophète que l’on ne peut ignorer",
+   "chars": 7363,
+   "files": [],
+   "source": "https://t.me/c/3945804359/338"
+  },
+  {
+   "id": "fr-l3-65",
+   "lang": "fr",
+   "level": 3,
+   "num": 65,
+   "title": "Il affronta les plus grandes épreuves et difficultés : il grandit orphelin, fut expulsé de sa ville, fut encerclé dans une vallée pendant trois ans, se cacha dans une grotte, perdit six de ses enfants",
+   "chars": 1720,
+   "files": [],
+   "source": "https://t.me/c/3945804359/342"
+  },
+  {
+   "id": "fr-l3-66",
+   "lang": "fr",
+   "level": 3,
+   "num": 66,
+   "title": "Le sentiment d’égalité entre les musulmans et la suppression des barrières sociales : ils se réunissent dans la mosquée : le riche à côté du pauvre, le gouvernant à côté du gouverné, le chef à côté du",
+   "chars": 562,
+   "files": [],
+   "source": "https://t.me/c/3945804359/346"
+  },
+  {
+   "id": "fr-l3-67",
+   "lang": "fr",
+   "level": 3,
+   "num": 67,
+   "title": "Dispositions concernant le retardataire dans la prière en groupe 🌿",
+   "chars": 7047,
+   "files": [],
+   "source": "https://t.me/c/3945804359/349"
+  },
+  {
+   "id": "fr-l3-68",
+   "lang": "fr",
+   "level": 3,
+   "num": 68,
+   "title": "Règles concernant le fidèle qui suit l’imam dans la prière en groupe et ses différentes positions 🌿",
+   "chars": 3839,
+   "files": [],
+   "source": "https://t.me/c/3945804359/352"
+  },
+  {
+   "id": "fr-l3-69",
+   "lang": "fr",
+   "level": 3,
+   "num": 69,
+   "title": "Questions à choix multiple sur le sujūd as-sahw 🌿",
+   "chars": 7156,
+   "files": [],
+   "source": "https://t.me/c/3945804359/358"
+  },
+  {
+   "id": "fr-l4-70",
+   "lang": "fr",
+   "level": 4,
+   "num": 70,
+   "title": "Les musulmans ne croient-ils pas en Jésus ?",
+   "chars": 6148,
+   "files": [],
+   "source": "https://t.me/c/3945804359/373"
+  },
+  {
+   "id": "fr-l4-71",
+   "lang": "fr",
+   "level": 4,
+   "num": 71,
+   "title": "L'histoire de la Vierge Marie dans le Saint Coran : Signes et leçons éternelles 🌿",
+   "chars": 5646,
+   "files": [],
+   "source": "https://t.me/c/3945804359/376"
+  },
+  {
+   "id": "fr-l4-72",
+   "lang": "fr",
+   "level": 4,
+   "num": 72,
+   "title": "Le concept d'Esprit Saint en Islam : une vision monothéiste authentique 🌿",
+   "chars": 4978,
+   "files": [],
+   "source": "https://t.me/c/3945804359/379"
+  },
+  {
+   "id": "fr-l4-73",
+   "lang": "fr",
+   "level": 4,
+   "num": 73,
+   "title": "Conseils précieux pour le nouveau musulman",
+   "chars": 4449,
+   "files": [],
+   "source": "https://t.me/c/3945804359/382"
+  },
+  {
+   "id": "fr-l4-74",
+   "lang": "fr",
+   "level": 4,
+   "num": 74,
+   "title": "Je voudrais t’offrir ce livre béni… 🌸🌿",
+   "chars": 880,
+   "files": [],
+   "source": "https://t.me/c/3945804359/385"
+  },
+  {
+   "id": "fr-l4-75",
+   "lang": "fr",
+   "level": 4,
+   "num": 75,
+   "title": "Prière surérogatoire (Salat at-Tatawwu’ — oração voluntária extra) 🌸🌿",
+   "chars": 6712,
+   "files": [],
+   "source": "https://t.me/c/3945804359/388"
+  },
+  {
+   "id": "fr-l4-76",
+   "lang": "fr",
+   "level": 4,
+   "num": 76,
+   "title": "Règles de la prière volontaire (Salat al-Nafilah) et surérogatoire : un guide exhaustif 🌿",
+   "chars": 7158,
+   "files": [],
+   "source": "https://t.me/c/3945804359/391"
+  },
+  {
+   "id": "fr-l4-77",
+   "lang": "fr",
+   "level": 4,
+   "num": 77,
+   "title": "Leçon : Les moments où il est interdit d’accomplir la prière 🌿",
+   "chars": 5199,
+   "files": [],
+   "source": "https://t.me/c/3945804359/394"
+  },
+  {
+   "id": "fr-l4-78",
+   "lang": "fr",
+   "level": 4,
+   "num": 78,
+   "title": "Règles de la prière funéraire (Salat al-Janazah) 🌸🌿",
+   "chars": 4450,
+   "files": [],
+   "source": "https://t.me/c/3945804359/397"
+  },
+  {
+   "id": "fr-l4-79",
+   "lang": "fr",
+   "level": 4,
+   "num": 79,
+   "title": "Règles du jeûne (Sawm)",
+   "chars": 6590,
+   "files": [],
+   "source": "https://t.me/c/3945804359/400"
+  },
+  {
+   "id": "fr-l4-80",
+   "lang": "fr",
+   "level": 4,
+   "num": 80,
+   "title": "Questionnaire à choix multiples sur les actes qui invalident le jeûne (Mubṭilāt Aṣ-Ṣiyām)",
+   "chars": 5100,
+   "files": [],
+   "source": "https://t.me/c/3945804359/408"
+  },
+  {
+   "id": "fr-l4-81",
+   "lang": "fr",
+   "level": 4,
+   "num": 81,
+   "title": "Explication simple et complète de : la Zakat al-Fitr",
+   "chars": 3530,
+   "files": [],
+   "source": "https://t.me/c/3945804359/411"
+  },
+  {
+   "id": "fr-l4-82",
+   "lang": "fr",
+   "level": 4,
+   "num": 82,
+   "title": "Dispositions pour la prière de l'Eid",
+   "chars": 5399,
+   "files": [],
+   "source": "https://t.me/c/3945804359/414"
+  },
+  {
+   "id": "fr-l4-83",
+   "lang": "fr",
+   "level": 4,
+   "num": 83,
+   "title": "Aliments et Sacrifices dans l'Islam 🌿🌸📖",
+   "chars": 7188,
+   "files": [],
+   "source": "https://t.me/c/3945804359/417"
+  },
+  {
+   "id": "fr-l4-84",
+   "lang": "fr",
+   "level": 4,
+   "num": 84,
+   "title": "Chapitre sur le polythéisme : Porter des bagues, des fils et semblables pour éloigner ou prévenir les calamités 🌸🌿",
+   "chars": 6847,
+   "files": [],
+   "source": "https://t.me/c/3945804359/420"
+  },
+  {
+   "id": "fr-l4-85",
+   "lang": "fr",
+   "level": 4,
+   "num": 85,
+   "title": "sorcellerie et sorciers",
+   "chars": 6867,
+   "files": [],
+   "source": "https://t.me/c/3945804359/423"
+  },
+  {
+   "id": "fr-l4-86",
+   "lang": "fr",
+   "level": 4,
+   "num": 86,
+   "title": "Introduction à al-tatayyur",
+   "chars": 4902,
+   "files": [],
+   "source": "https://t.me/c/3945804359/426"
+  },
+  {
+   "id": "fr-l4-87",
+   "lang": "fr",
+   "level": 4,
+   "num": 87,
+   "title": "L’Ostentation (Ar-Riyâ’)",
+   "chars": 7093,
+   "files": [],
+   "source": "https://t.me/c/3945804359/429"
+  },
+  {
+   "id": "fr-l4-88",
+   "lang": "fr",
+   "level": 4,
+   "num": 88,
+   "title": "Attention à ne pas t’égarer après avoir été guidé — Un avertissement aux nouveaux musulmans au sujet des groupes égarés",
+   "chars": 4998,
+   "files": [],
+   "source": "https://t.me/c/3945804359/432"
+  },
+  {
+   "id": "fr-l4-89",
+   "lang": "fr",
+   "level": 4,
+   "num": 89,
+   "title": "La nation *(Ummah)* a un consensus absolu et certain qu'il n'y a pas de prophète après Muhammad *(que la paix et les bénédictions de Dieu soient sur lui)*, et toute prétention de prophétie après lui e",
+   "chars": 1197,
+   "files": [],
+   "source": "https://t.me/c/3945804359/446"
+  },
+  {
+   "id": "fr-l4-90",
+   "lang": "fr",
+   "level": 4,
+   "num": 90,
+   "title": "Une Leçon d'Avertissement Contre le Soufisme 🌿",
+   "chars": 6624,
+   "files": [],
+   "source": "https://t.me/c/3945804359/435"
+  },
+  {
+   "id": "fr-l4-91",
+   "lang": "fr",
+   "level": 4,
+   "num": 91,
+   "title": "Le véritable da’i n'informe pas seulement — il sauve des âmes, empêche des tragédies éternelles.",
+   "chars": 2551,
+   "files": [],
+   "source": "https://t.me/c/3945804359/439"
+  },
+  {
+   "id": "fr-l4-92",
+   "lang": "fr",
+   "level": 4,
+   "num": 92,
+   "title": "Le Sermon Final: Se préparer à la Vie Éternelle",
+   "chars": 3467,
+   "files": [],
+   "source": "https://t.me/c/3945804359/442"
   }
  ],
  "files": [
@@ -2991,8 +4053,8 @@
   }
  ],
  "stats": {
-  "levels": 4,
-  "lessons": 90,
+  "levels": 8,
+  "lessons": 182,
   "missing_lessons": [
    60
   ],
@@ -3002,7 +4064,7 @@
   "txt": 57,
   "images": 2,
   "extras": 3,
-  "chars": 553671,
+  "chars": 909599,
   "video": 6
  }
 }
