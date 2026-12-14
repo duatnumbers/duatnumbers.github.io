@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فهرس المنهج | منصة تعليم المسلم الجديد</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="curriculum">
+<main class="wrap">
+  <section class="hero" style="padding-bottom:0">
+    <div class="crumbs"><a href="index.html">تغيير اللغة</a></div>
+    <h1 id="langname">الفهرس</h1>
+    <p class="muted" id="cstats"></p>
+  </section>
+  <form class="searchbar" action="search.html" method="get">
+    <input type="hidden" name="l" id="langinput">
+    <input name="q" type="search" placeholder="ابحث في الدروس والمذكرات والملفات…" aria-label="بحث">
+    <button class="btn primary" type="submit">بحث</button>
+  </form>
+  <div id="levels"><div class="empty">جارٍ التحميل…</div></div>
+</main>
+<script src="app.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+  var l=new URLSearchParams(location.search).get('l')||localStorage.getItem('nme.lang')||'sw';
+  document.getElementById('langinput').value=l;
+});
+</script>
+</body>
+</html>
