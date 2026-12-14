@@ -236,7 +236,8 @@
         ab.innerHTML=audio.map(function(f){
           if(f.url) return '<div class="card pad audiocard" style="margin-bottom:10px"><div class="audiotitle">'+esc(f.label||f.name)+'</div>'+
             '<audio class="audio" controls preload="none" src="'+esc(f.url)+'"></audio>'+
-            '<a class="btn primary" style="margin-top:10px" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||'audio.mp3')+'">تنزيل الصوتية</a></div>';
+            '<div class="toolbar" style="margin:10px 0 0"><a class="btn primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||'audio.mp3')+'">تنزيل الصوتية</a>'+
+            '<button class="btn" data-share-file="'+esc(f.url)+'" data-share-name="'+esc(f.file_name||'audio.mp3')+'">مشاركة الصوتية</button></div></div>';
           return '<div class="card pad" style="margin-bottom:10px"><div class="muted">'+esc(f.name)+'</div>'+
             '<div class="notice">التسجيل موجود في المصدر ولم يُنسخ إلى المنصة بعد. '+
             '<a href="'+esc(f.source)+'" target="_blank" rel="noopener">فتح في تيليجرام</a></div></div>';
