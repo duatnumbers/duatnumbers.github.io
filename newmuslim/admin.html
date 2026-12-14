@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم | منصة تعليم المسلم الجديد</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="style.css">
+<style>
+ body{background:#f2f5f3}
+ .login{max-width:420px;margin:12vh auto;padding:26px 22px}
+ .login h1{font-size:20px;text-align:center}
+ .login p{color:var(--ink-3);text-align:center;margin-top:0}
+ .login input{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--gray-2);padding:10px 14px;font:inherit;margin:12px 0}
+ .adminbar{background:linear-gradient(135deg,var(--green),var(--green-dark));color:#fff;padding:10px 0}
+ .adminbar .inner{display:flex;align-items:center;gap:10px}
+ .adminbar .btn{background:rgba(255,255,255,.16);border-color:transparent;color:#fff;min-height:38px}
+ .tabs{display:flex;gap:6px;overflow:auto;padding:12px 0}
+ .tabs button{white-space:nowrap;border:1px solid var(--gray-2);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+ .tabs button.on{background:var(--green);border-color:var(--green);color:#fff}
+ .pane{display:none}.pane.on{display:block}
+ .row{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--gray-2);border-radius:12px;background:#fff;margin-bottom:8px}
+ .row .g{flex:1;min-width:0}
+ .row .nm{font-weight:600;direction:auto}
+ .row .mt{font-size:12px;color:var(--ink-3)}
+ .drag{cursor:grab;color:var(--ink-3);font-size:18px;user-select:none}
+ .row.dragover{outline:2px dashed var(--green)}
+ textarea,input[type=text]{width:100%;border:1px solid var(--gray-2);border-radius:10px;padding:10px;font:inherit;background:#fbfcfb}
+ textarea{min-height:220px;line-height:1.8;direction:auto}
+ label.f{display:block;font-size:13px;font-weight:700;color:var(--ink-2);margin:12px 0 4px}
+ .msg{margin-top:10px;font-size:14px;border-radius:10px;padding:10px;display:none}
+ .msg.ok{display:block;background:#e8f5ee;color:#0b5c3f}
+ .msg.err{display:block;background:#fdecea;color:#b3261e}
+</style>
+</head>
+<body>
+<div class="adminbar" id="bar" hidden><div class="wrap inner">
+  <strong>لوحة التحكم</strong><span class="spacer"></span>
+  <a class="btn sm" href="index.html" target="_blank">عرض الموقع</a>
+  <button class="btn sm" id="logout">خروج</button>
+</div></div>
+
+<div class="wrap">
+  <section class="login card" id="login">
+    <h1>لوحة تحكم المنصة</h1>
+    <p>الدخول بكلمة مرور المدير</p>
+    <input type="password" id="pw" placeholder="كلمة المرور" autocomplete="current-password">
+    <button class="btn primary" id="loginBtn" style="width:100%">دخول</button>
+    <div class="msg" id="loginMsg"></div>
+  </section>
+
+  <section id="app" hidden>
+    <div class="tabs">
+      <button data-tab="lessons" class="on">الدروس</button>
+      <button data-tab="levels">المستويات</button>
+      <button data-tab="files">الملفات</button>
+      <button data-tab="langs">اللغات</button>
+      <button data-tab="stats">الأرقام</button>
+    </div>
+
+    <div class="pane on" id="pane-lessons">
+      <div class="row" style="background:#fff">
+        <label class="f" style="margin:0">المستوى:</label>
+        <select id="levelSel" style="min-height:40px;border-radius:10px;border:1px solid var(--gray-2);padding:6px 10px;font:inherit"></select>
+        <span class="spacer"></span>
+        <button class="btn sm primary" id="newLesson">+ درس جديد</button>
+      </div>
+      <div id="lessonList"></div>
+      <div class="card pad" id="editor" hidden>
+        <h2 id="edTitle">تعديل الدرس</h2>
+        <label class="f">العنوان</label>
+        <input type="text" id="edName" dir="auto">
+        <label class="f">النص الكامل</label>
+        <textarea id="edText" dir="auto"></textarea>
+        <div class="toolbar">
+          <button class="btn primary" id="saveLesson">حفظ الدرس</button>
+          <button class="btn" id="cancelLesson">إلغاء</button>
+          <button class="btn" id="deleteLesson" style="color:#b3261e">حذف الدرس</button>
+        </div>
+        <div class="msg" id="lessonMsg"></div>
+      </div>
+    </div>
+
+    <div class="pane" id="pane-levels">
+      <div id="levelList"></div>
+      <p class="muted">اسحب المستويات لإعادة الترتيب، ثم اضغط حفظ الترتيب.</p>
+      <button class="btn primary" id="saveLevels">حفظ الترتيب والأسماء</button>
+      <div class="msg" id="levelMsg"></div>
+    </div>
+
+    <div class="pane" id="pane-files">
+      <div class="row" style="background:#fff">
+        <label class="f" style="margin:0">الملفات المرتبطة بـ:</label>
+        <select id="fileScope" style="min-height:40px;border-radius:10px;border:1px solid var(--gray-2);padding:6px 10px;font:inherit"></select>
+      </div>
+      <div id="fileList"></div>
+      <div class="card pad" style="margin-top:10px">
+        <h3>رفع ملف جديد</h3>
+        <input type="file" id="upFile">
+        <button class="btn primary" id="upBtn" style="margin-top:8px">رفع وربط</button>
+        <div class="msg" id="fileMsg"></div>
+      </div>
+    </div>
+
+    <div class="pane" id="pane-langs">
+      <div id="langList"></div>
+      <button class="btn primary" id="saveLangs">حفظ اللغات</button>
+      <div class="msg" id="langMsg"></div>
+    </div>
+
+    <div class="pane" id="pane-stats">
+      <div class="card pad"><pre id="statsOut" style="white-space:pre-wrap;direction:ltr;text-align:left;font-size:13px"></pre></div>
+    </div>
+  </section>
+</div>
+<script src="admin.js"></script>
+</body>
+</html>
