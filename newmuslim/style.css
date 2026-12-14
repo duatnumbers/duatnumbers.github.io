@@ -224,3 +224,6 @@ body, .lbody, #lbody, .tt, .nm, .audiotitle{font-family:system-ui,-apple-system,
 .addrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
 .addrow input,.addrow select{padding:8px;border:1px solid #d7e5e0;border-radius:10px;font:inherit}
 @media(max-width:520px){#edText{min-height:260px}.savebar{position:static}}
+[dir="ltr"]{text-align:left;unicode-bidi:isolate}
+input[dir="ltr"],textarea[dir="ltr"]{text-align:left;direction:ltr}
+.nm[dir="ltr"],.fn .nm[dir="ltr"]{text-align:left}
