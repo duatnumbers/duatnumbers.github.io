@@ -167,3 +167,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .level>summary span{min-width:0;overflow-wrap:anywhere}
 .searchbar{min-width:0}
 .searchbar input{min-width:0}
+
+.audiocard .audiotitle{font-weight:800;color:var(--green-dark);margin-bottom:6px;font-size:15px}
+.audirow{align-items:flex-start;flex-wrap:wrap}
+.audirow .fn .audio{margin-top:8px;max-width:100%}
