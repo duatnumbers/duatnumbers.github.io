@@ -96,6 +96,90 @@
     e.preventDefault(); saveFile(el.getAttribute('data-dl'), el.getAttribute('data-name')||'');
   });
 
+
+  function META_LANG_LABEL(code){
+    var m={sw:'SW',fr:'FR',pt:'PT'}; return m[code]||code.toUpperCase();
+  }
+  function openLangSheet(){
+    loadMeta().then(function(m){
+      var cur=getLang();
+      var wrap=document.createElement('div'); wrap.className='sheet-wrap'; wrap.id='nmeLangSheet';
+      var items=(m.languages||[]).filter(function(l){return l.enabled!==false;}).map(function(l){
+        return '<button class="langrow'+(l.id===cur?' on':'')+'" data-pick="'+esc(l.id)+'"><span class="lname">'+esc(l.name)+'</span><span class="lar">'+esc(l.name_ar||'')+'</span>'+(l.id===cur?'<span class="chk">✓</span>':'')+'</button>';
+      }).join('');
+      wrap.innerHTML='<div class="sheet-bg"></div><div class="sheet" role="dialog" aria-label="اختيار اللغة">'+
+        '<div class="sheet-head"><strong>اختر لغة المنهج</strong><button class="iconbtn" id="closeLang" aria-label="إغلاق">✕</button></div>'+
+        '<div class="langlist">'+items+'</div></div>';
+      document.body.appendChild(wrap);
+      wrap.querySelector('.sheet-bg').addEventListener('click',function(){wrap.remove();});
+      wrap.querySelector('#closeLang').addEventListener('click',function(){wrap.remove();});
+      [].forEach.call(wrap.querySelectorAll('[data-pick]'),function(b){
+        b.addEventListener('click',function(){ switchLang(b.getAttribute('data-pick')); });
+      });
+    });
+  }
+  function switchLang(code){
+    var cur=getLang(); if(code===cur){ var w=document.getElementById('nmeLangSheet'); if(w) w.remove(); return; }
+    setLang(code);
+    var page=document.body.getAttribute('data-page');
+    if(page==='lesson'){
+      var id=qp('id');
+      loadMeta().then(function(m){
+        var l=id?lessonById(m,id):null;
+        var target=l?(m.lessons||[]).filter(function(x){return x.lang===code&&x.num===l.num;})[0]:null;
+        if(target){ location.href='lesson.html?l='+encodeURIComponent(code)+'&id='+encodeURIComponent(target.id); }
+        else{
+          var last=localStorage.getItem('nme.last.'+code);
+          location.href=last?('lesson.html?l='+encodeURIComponent(code)+'&id='+encodeURIComponent(last)):('curriculum.html?l='+encodeURIComponent(code));
+        }
+      });
+      return;
+    }
+    location.href='curriculum.html?l='+encodeURIComponent(code);
+  }
+
+  /* ---------- offline audio (IndexedDB) ---------- */
+  var IDB_P=null;
+  function idbOpen(){
+    if(IDB_P) return IDB_P;
+    IDB_P=new Promise(function(res,rej){
+      var r=indexedDB.open('nme-offline',1);
+      r.onupgradeneeded=function(){ r.result.createObjectStore('files'); };
+      r.onsuccess=function(){ res(r.result); };
+      r.onerror=function(){ rej(r.error); };
+    });
+    return IDB_P;
+  }
+  function idbGet(k){ return idbOpen().then(function(db){ return new Promise(function(res){ try{ var t=db.transaction('files','readonly').objectStore('files').get(k); t.onsuccess=function(){res(t.result||null);}; t.onerror=function(){res(null);}; }catch(e){ res(null); } }); }); }
+  function idbPut(k,v){ return idbOpen().then(function(db){ return new Promise(function(res){ try{ var t=db.transaction('files','readwrite').objectStore('files').put(v,k); t.onsuccess=function(){res(true);}; t.onerror=function(){res(false);}; }catch(e){ res(false); } }); }); }
+  function markOffline(a,label){
+    var card=a.closest? (a.closest('.audiocard')||a.closest('li')) : null; if(!card) return;
+    var b=card.querySelector('[data-offline]');
+    if(b){ b.textContent=label||'محفوظ ✓ يشتغل بدون إنترنت'; b.disabled=true; b.classList.add('on'); }
+  }
+  function wireOfflineAudio(root){
+    var list=(root||document).querySelectorAll('audio.audio');
+    [].forEach.call(list,function(a){
+      var src=a.getAttribute('src')||a.src; if(!src||src.indexOf('blob:')===0) return;
+      a.setAttribute('data-src',src);
+      idbGet(src).then(function(blob){
+        if(blob){ try{ a.src=URL.createObjectURL(blob); }catch(e){} markOffline(a); }
+      });
+      var card=a.closest('.audiocard')||a.closest('li')||a.parentNode;
+      if(!card||card.querySelector('[data-offline]')) return;
+      var b=document.createElement('button'); b.type='button'; b.className='btn'; b.setAttribute('data-offline',src);
+      b.textContent='حفظ للاستخدام بدون إنترنت';
+      var bar=card.querySelector('.toolbar')||card; bar.appendChild(b);
+      b.addEventListener('click',function(){
+        b.disabled=true; b.textContent='جارٍ الحفظ…';
+        fetch(src,{mode:'cors'}).then(function(r){ if(!r.ok) throw new Error('http'); return r.blob(); })
+          .then(function(bl){ return idbPut(src,bl); })
+          .then(function(ok){ if(ok){ b.textContent='محفوظ ✓ يشتغل بدون إنترنت'; b.classList.add('on'); a.src=src; } else { b.textContent='تعذّر الحفظ'; b.disabled=false; } })
+          .catch(function(){ b.textContent='تعذّر الحفظ'; b.disabled=false; });
+      });
+    });
+  }
+
   /* ---------- shared header/footer ---------- */
   function mountChrome(active){
     var bar=document.createElement('div'); bar.className='topbar';
@@ -103,12 +187,14 @@
     bar.innerHTML='<div class="wrap inner">'+
       '<a class="brand" href="index.html"><span class="mark">☾</span><span>منصة تعليم المسلم الجديد</span></a>'+
       '<span class="spacer"></span>'+
+      '<button class="iconbtn langbtn" id="langBtn" type="button" title="تغيير اللغة" aria-label="تغيير اللغة"><span>'+(META_LANG_LABEL(lang))+'</span></button>'+
       '<a class="iconbtn" href="search.html?l='+esc(lang)+'" title="بحث" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>'+
       '<a class="iconbtn" href="curriculum.html?l='+esc(lang)+'" title="فهرس المنهج" aria-label="فهرس المنهج"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>'+
       '<button class="iconbtn" id="setBtn" type="button" title="الإعدادات" aria-label="الإعدادات"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></button>'+
       '</div>';
     document.body.insertBefore(bar,document.body.firstChild);
     var sb=document.getElementById('setBtn'); if(sb) sb.addEventListener('click',openSettings);
+    var lb=document.getElementById('langBtn'); if(lb) lb.addEventListener('click',openLangSheet);
     if(!$('footer.site')){
       var f=document.createElement('footer'); f.className='site';
       f.innerHTML='<div class="wrap">المحتوى مُستورد من قنوات المصدر كما هو، دون تغيير في الترتيب أو النص. '+
@@ -160,8 +246,11 @@
 
   function boot(){
     var dl=localStorage.getItem('nme.defaultLang');
-    if(dl && document.body.getAttribute('data-page')==='home' && !qp('stay')){
-      location.replace('curriculum.html?l='+encodeURIComponent(dl)); return true;
+    var lg=localStorage.getItem('nme.lang')||dl;
+    if(document.body.getAttribute('data-page')==='home' && !qp('stay')){
+      var last=lg?localStorage.getItem('nme.last.'+lg):null;
+      if(last){ location.replace('lesson.html?l='+encodeURIComponent(lg)+'&id='+encodeURIComponent(last)); return true; }
+      if(dl){ location.replace('curriculum.html?l='+encodeURIComponent(dl)); return true; }
     }
     return false;
   }
@@ -252,6 +341,7 @@
     var lang=getLang(); setLang(lang);
     mountChrome('lesson');
     var id=qp('id');
+    if(id){ try{ localStorage.setItem('nme.last.'+lang,id); }catch(e){} }
     if(!id){ $('#main').innerHTML='<div class="empty">لم يُحدَّد الدرس.</div>'; return; }
     loadMeta().then(function(m){
       var l=lessonById(m,id);
@@ -320,6 +410,7 @@
         window.__lessonText=(d.title?d.title+'\n\n':'')+(d.text||'');
         document.body.setAttribute('data-ready','1');
       }).catch(function(e){ $('#lbody').innerHTML='<div class="empty">تعذّر تحميل نص الدرس.</div>'; });
+      wireOfflineAudio(document);
 
       $('#copyBtn').addEventListener('click',function(){
         var txt=window.__lessonText||'';
@@ -448,6 +539,7 @@
         box.insertAdjacentHTML('beforeend',h);
       });
       if(!box.innerHTML) box.innerHTML='<div class="empty">لا توجد تسجيلات صوتية لهذه اللغة بعد.</div>';
+      wireOfflineAudio(box);
     }).catch(function(e){ $('#audios').innerHTML='<div class="empty">تعذّر التحميل: '+esc(e.message)+'</div>'; });
   }
 
