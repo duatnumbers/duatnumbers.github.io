@@ -347,7 +347,7 @@
     $("editTitle").textContent = p ? ("تعديل: " + (p.n || "")) : "إضافة رقم جديد";
     $("fName").value = p ? (p.n || "") : "";
     $("fPhone").value = p ? (p.ph || "") : "";
-    $("fCountry").value = p ? (p.c || "") : "";
+    $("eCountry").value = p ? (p.c || "") : "";
     $("fCity").value = p ? (p.city || "") : "";
     $("fOrg").value = p ? (p.org || "") : "";
     $("fFemale").checked = !!(p && p.f);
@@ -369,7 +369,7 @@
     rec.n = name;
     rec.ph = phone;
     rec.d = display(phone);
-    rec.c = $("fCountry").value.trim();
+    rec.c = $("eCountry").value.trim();
     rec.city = $("fCity").value.trim();
     rec.org = $("fOrg").value.trim();
     rec.f = $("fFemale").checked;
