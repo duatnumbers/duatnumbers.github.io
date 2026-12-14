@@ -80,7 +80,7 @@
    "from_num": 1,
    "to_num": 22,
    "memos": [
-    "f020"
+    "m120"
    ],
    "questions": []
   },
@@ -119,10 +119,10 @@
    "from_num": 23,
    "to_num": 45,
    "memos": [
-    "f052"
+    "m115"
    ],
    "questions": [
-    "f031"
+    "m126"
    ]
   },
   {
@@ -159,10 +159,10 @@
    "from_num": 46,
    "to_num": 68,
    "memos": [
-    "f051"
+    "m119"
    ],
    "questions": [
-    "f053"
+    "m125"
    ]
   },
   {
@@ -200,10 +200,10 @@
    "from_num": 69,
    "to_num": 91,
    "memos": [
-    "f017"
+    "m114"
    ],
    "questions": [
-    "f018"
+    "m127"
    ]
   }
  ],
@@ -216,7 +216,7 @@
    "title": "Ujumbe wa Kukukaribisha",
    "chars": 706,
    "files": [
-    "f061"
+    "m001"
    ],
    "source": "https://t.me/swahiligroup/7"
   },
@@ -228,7 +228,7 @@
    "title": "Jinsi ya Kuswali Rakaa Mbili: Kitabu chenye Picha",
    "chars": 3445,
    "files": [
-    "f062"
+    "m013"
    ],
    "source": "https://t.me/swahiligroup/3"
   },
@@ -240,9 +240,7 @@
    "title": "Fadhila ya Tawhid (Umoja wa Mungu)",
    "chars": 7702,
    "files": [
-    "f002",
-    "f003",
-    "f063"
+    "m024"
    ],
    "source": "https://t.me/swahiligroup/10"
   },
@@ -254,7 +252,7 @@
    "title": "Nguzo za Uislamu",
    "chars": 2950,
    "files": [
-    "f064",
+    "m032",
     "f136"
    ],
    "source": "https://t.me/swahiligroup/15"
@@ -267,7 +265,7 @@
    "title": "Mada: Swala (As-Salah) na Tohara (At-Taharah)",
    "chars": 2791,
    "files": [
-    "f065"
+    "m049"
    ],
    "source": "https://t.me/swahiligroup/19"
   },
@@ -279,7 +277,7 @@
    "title": "Sheria za Istinja (Utakatifu)",
    "chars": 6119,
    "files": [
-    "f066"
+    "m066"
    ],
    "source": "https://t.me/swahiligroup/21"
   },
@@ -291,7 +289,7 @@
    "title": "JIFUNZE KUTAWADHA KWA VITENDO",
    "chars": 3112,
    "files": [
-    "f067"
+    "m082"
    ],
    "source": "https://t.me/swahiligroup/24"
   },
@@ -303,7 +301,7 @@
    "title": "Nguzo za Udhu (Mambo ya Lazima katika Kutawadha)",
    "chars": 6600,
    "files": [
-    "f068"
+    "m098"
    ],
    "source": "https://t.me/swahiligroup/28"
   },
@@ -315,7 +313,7 @@
    "title": "Mlango Kuhusu Mambo Yanayotengua Udhu",
    "chars": 7392,
    "files": [
-    "f069"
+    "m109"
    ],
    "source": "https://t.me/swahiligroup/31"
   },
@@ -327,8 +325,7 @@
    "title": "Muumini Huwasiliana na Mola Wake",
    "chars": 9860,
    "files": [
-    "f004",
-    "f070"
+    "m002"
    ],
    "source": "https://t.me/swahiligroup/34"
   },
@@ -340,7 +337,7 @@
    "title": "Ulinganisho wa Historia ya Adamu kati ya Qur’ani na Biblia",
    "chars": 10655,
    "files": [
-    "f005"
+    "m003"
    ],
    "source": "https://t.me/swahiligroup/551"
   },
@@ -352,9 +349,7 @@
    "title": "Ukweli Kuhusu Tauhidi",
    "chars": 6908,
    "files": [
-    "f006",
-    "f007",
-    "f071"
+    "m004"
    ],
    "source": "https://t.me/swahiligroup/40"
   },
@@ -366,7 +361,7 @@
    "title": "Imani ya Tauhidi: Dini ya Baba Yetu Ibrahim (amani iwe juu yake)",
    "chars": 11329,
    "files": [
-    "f008"
+    "m005"
    ],
    "source": "https://t.me/swahiligroup/557"
   },
@@ -378,7 +373,7 @@
    "title": "Dalili za Utume wa Nabii Muhammad",
    "chars": 33,
    "files": [
-    "f072"
+    "m006"
    ],
    "source": "https://t.me/swahiligroup/45"
   },
@@ -390,10 +385,8 @@
    "title": "Maswali kuhusu Hedhi na Sheria zake",
    "chars": 13348,
    "files": [
-    "f009",
-    "f010",
-    "f011",
-    "f012"
+    "m007",
+    "m008"
    ],
    "source": "https://t.me/swahiligroup/63"
   },
@@ -405,8 +398,7 @@
    "title": "Kanuni za Mwanamke Mwenye Istihada (Kutokwa na Damu Kusikoisha)",
    "chars": 6451,
    "files": [
-    "f013",
-    "f073"
+    "m009"
    ],
    "source": "https://t.me/swahiligroup/69"
   },
@@ -418,8 +410,7 @@
    "title": "1. Maana ya Nifasi (An-Nifas)",
    "chars": 7736,
    "files": [
-    "f014",
-    "f074"
+    "m010"
    ],
    "source": "https://t.me/swahiligroup/75"
   },
@@ -431,8 +422,8 @@
    "title": "Masharti ya Swala (Shurūṭ as-Ṣalāh)",
    "chars": 4669,
    "files": [
-    "f015",
-    "f075"
+    "m011",
+    "m012"
    ],
    "source": "https://t.me/swahiligroup/102"
   },
@@ -443,9 +434,7 @@
    "num": 19,
    "title": "يوم درس  تُرسل رسالة الدرس فقط",
    "chars": 5121,
-   "files": [
-    "f016"
-   ],
+   "files": [],
    "source": "https://t.me/swahiligroup/78"
   },
   {
@@ -455,9 +444,7 @@
    "num": 20,
    "title": "Jinsi ya Kuswali",
    "chars": 17085,
-   "files": [
-    "f018"
-   ],
+   "files": [],
    "source": "https://t.me/swahiligroup/90"
   },
   {
@@ -467,7 +454,9 @@
    "num": 21,
    "title": "Hukumu ya Swala kwa asiyejua kusoma Suratul-Fatiha kwa usahihi",
    "chars": 2945,
-   "files": [],
+   "files": [
+    "m122"
+   ],
    "source": "https://t.me/swahiligroup/93"
   },
   {
@@ -478,7 +467,7 @@
    "title": "Maswali na Majibu Kuhusu Kusilimu na Swala",
    "chars": 5955,
    "files": [
-    "f076",
+    "m014",
     "f137"
    ],
    "source": "https://t.me/swahiligroup/98"
@@ -491,8 +480,8 @@
    "title": "Tangazo Muhimu kwa Wanafunzi Wetu Wapendwa",
    "chars": 8471,
    "files": [
-    "f021",
-    "f077"
+    "m015",
+    "m016"
    ],
    "source": "https://t.me/swahiligroup/106"
   },
@@ -504,8 +493,8 @@
    "title": "Majina Mema Zaidi ya Allah",
    "chars": 5063,
    "files": [
-    "f022",
-    "f078"
+    "m017",
+    "m018"
    ],
    "source": "https://t.me/swahiligroup/124"
   },
@@ -517,7 +506,7 @@
    "title": "Nguzo Kumi na Nne (Arkani) za Swala",
    "chars": 3528,
    "files": [
-    "f079"
+    "m019"
    ],
    "source": "https://t.me/swahiligroup/129"
   },
@@ -529,8 +518,8 @@
    "title": "Tashahhud ya Mwisho",
    "chars": 1804,
    "files": [
-    "f023",
-    "f080"
+    "m020",
+    "m116"
    ],
    "source": "https://t.me/swahiligroup/131"
   },
@@ -542,7 +531,7 @@
    "title": "Wajibu za Swala (Wajibat as-Salah)",
    "chars": 1459,
    "files": [
-    "f081"
+    "m021"
    ],
    "source": "https://t.me/swahiligroup/135"
   },
@@ -554,8 +543,7 @@
    "title": "Somo la Leo: Tashahhud katika Swala",
    "chars": 1558,
    "files": [
-    "f024",
-    "f082"
+    "m022"
    ],
    "source": "https://t.me/swahiligroup/138"
   },
@@ -567,7 +555,7 @@
    "title": "Jinsi ya kuswali kwa Muislamu mpya — hatua kwa hatua",
    "chars": 3971,
    "files": [
-    "f083"
+    "m023"
    ],
    "source": "https://t.me/swahiligroup/143"
   },
@@ -599,8 +587,8 @@
    "title": "Somo kuhusu Zaka",
    "chars": 4137,
    "files": [
-    "f025",
-    "f084"
+    "m025",
+    "m026"
    ],
    "source": "https://t.me/swahiligroup/157"
   },
@@ -612,7 +600,7 @@
    "title": "السلام عليكم ورحمة الله وبركاته",
    "chars": 3740,
    "files": [
-    "f085"
+    "m027"
    ],
    "source": "https://t.me/swahiligroup/170"
   },
@@ -624,8 +612,8 @@
    "title": "Mwanzo wa Ufunuo… Wakati Uliobadilisha Uso wa Historia",
    "chars": 4193,
    "files": [
-    "f026",
-    "f086"
+    "m028",
+    "m029"
    ],
    "source": "https://t.me/swahiligroup/174"
   },
@@ -637,7 +625,7 @@
    "title": "Ubora wa Qur'ani",
    "chars": 3513,
    "files": [
-    "f087"
+    "m030"
    ],
    "source": "https://t.me/swahiligroup/178"
   },
@@ -649,7 +637,7 @@
    "title": "Hijja kwenye Nyumba Tukufu ya Mwenyezi Mungu: Safari ya Imani na Kujitenga na Dunia",
    "chars": 4943,
    "files": [
-    "f088"
+    "m031"
    ],
    "source": "https://t.me/swahiligroup/180"
   },
@@ -660,7 +648,9 @@
    "num": 37,
    "title": "Mafundisho ya Surah Al-Ikhlas",
    "chars": 3374,
-   "files": [],
+   "files": [
+    "m117"
+   ],
    "source": "https://t.me/swahiligroup/183"
   },
   {
@@ -670,7 +660,9 @@
    "num": 38,
    "title": "Mafunzo ya Surah Al-Falaq",
    "chars": 1170,
-   "files": [],
+   "files": [
+    "m118"
+   ],
    "source": "https://t.me/swahiligroup/187"
   },
   {
@@ -691,8 +683,8 @@
    "title": "Mambo Kumi Yanayotengua Uislamu (Nawāqiḍ al-Islām)",
    "chars": 4271,
    "files": [
-    "f027",
-    "f089"
+    "m033",
+    "m034"
    ],
    "source": "https://t.me/swahiligroup/195"
   },
@@ -704,8 +696,8 @@
    "title": "Hatari ya Ibada ya Sanamu (Kuhusisha Washirika kwa Mungu)",
    "chars": 5529,
    "files": [
-    "f028",
-    "f090"
+    "m035",
+    "m036"
    ],
    "source": "https://t.me/swahiligroup/201"
   },
@@ -717,7 +709,7 @@
    "title": "Wabatilifu wa Maombi",
    "chars": 3789,
    "files": [
-    "f091"
+    "m037"
    ],
    "source": "https://t.me/swahiligroup/207"
   },
@@ -729,7 +721,7 @@
    "title": "Sura ya Vitendo Vinavyochukiza katika Swala (Makruhat as-Salah)",
    "chars": 3605,
    "files": [
-    "f092"
+    "m038"
    ],
    "source": "https://t.me/swahiligroup/209"
   },
@@ -741,8 +733,8 @@
    "title": "Sunna za Swala (Sunan al-Salat)",
    "chars": 5114,
    "files": [
-    "f029",
-    "f093"
+    "m039",
+    "m040"
    ],
    "source": "https://t.me/swahiligroup/211"
   },
@@ -754,8 +746,8 @@
    "title": "HAZINA ZA DHIKRI",
    "chars": 4407,
    "files": [
-    "f030",
-    "f094"
+    "m041",
+    "m042"
    ],
    "source": "https://t.me/swahiligroup/215"
   },
@@ -767,9 +759,8 @@
    "title": "Maswali ya Mtihani wa Ngazi ya Kwanza",
    "chars": 18890,
    "files": [
-    "f031",
-    "f032",
-    "f095"
+    "m043",
+    "m044"
    ],
    "source": "https://t.me/swahiligroup/247"
   },
@@ -781,8 +772,8 @@
    "title": "Nguzo ya pili kati ya nguzo sita za imani ni imani kwa Malaika",
    "chars": 5097,
    "files": [
-    "f033",
-    "f096"
+    "m045",
+    "m046"
    ],
    "source": "https://t.me/swahiligroup/267"
   },
@@ -794,7 +785,7 @@
    "title": "Nguzo ya Tatu ya Imani: Imani Katika Vitabu",
    "chars": 7682,
    "files": [
-    "f034"
+    "m047"
    ],
    "source": "https://t.me/swahiligroup/273"
   },
@@ -806,7 +797,7 @@
    "title": "يوم درس  تُرسل رسالة الدرس فقط",
    "chars": 7626,
    "files": [
-    "f035"
+    "m048"
    ],
    "source": "https://t.me/swahiligroup/277"
   },
@@ -818,8 +809,8 @@
    "title": "Mtihani – Nguzo ya Nne ya Imani: Imani kwa Wajumbe",
    "chars": 12049,
    "files": [
-    "f036",
-    "f097"
+    "m050",
+    "m051"
    ],
    "source": "https://t.me/swahiligroup/299"
   },
@@ -831,7 +822,7 @@
    "title": "Nguzo ya Sita ya Imani",
    "chars": 3127,
    "files": [
-    "f098"
+    "m052"
    ],
    "source": "https://t.me/swahiligroup/307"
   },
@@ -843,8 +834,8 @@
    "title": "Maelezo ya Pepo",
    "chars": 19801,
    "files": [
-    "f037",
-    "f099"
+    "m053",
+    "m054"
    ],
    "source": "https://t.me/swahiligroup/309"
   },
@@ -856,8 +847,7 @@
    "title": "Moto: Sifa Zake na Aina za Adhabu Ndani Yake",
    "chars": 24723,
    "files": [
-    "f038",
-    "f100"
+    "m055"
    ],
    "source": "https://t.me/swahiligroup/316"
   },
@@ -869,8 +859,8 @@
    "title": "Sifa za Fitra (Asili ambayo Mwenyezi Mungu alimuumba nayo mwanadamu)",
    "chars": 4734,
    "files": [
-    "f039",
-    "f101"
+    "m056",
+    "m057"
    ],
    "source": "https://t.me/swahiligroup/327"
   },
@@ -882,8 +872,9 @@
    "title": "Sheria za Tayammamu (utakasaji kwa udongo)",
    "chars": 7520,
    "files": [
-    "f040",
-    "f102"
+    "m058",
+    "m059",
+    "m123"
    ],
    "source": "https://t.me/swahiligroup/334"
   },
@@ -895,7 +886,7 @@
    "title": "Kanuni za kupaka mikono yenye maji juu ya Khuffs (soksi za ngozi), soksi za kawaida na bandeji",
    "chars": 3598,
    "files": [
-    "f103"
+    "m060"
    ],
    "source": "https://t.me/swahiligroup/341"
   },
@@ -907,7 +898,7 @@
    "title": "Hukumu Kuhusu Misingi ya Tala, Bandeji na Kifuniko cha Jeraha",
    "chars": 2438,
    "files": [
-    "f104"
+    "m061"
    ],
    "source": "https://t.me/swahiligroup/343"
   },
@@ -919,8 +910,8 @@
    "title": "Swala ya Mgonjwa",
    "chars": 7462,
    "files": [
-    "f041",
-    "f105"
+    "m062",
+    "m063"
    ],
    "source": "https://t.me/swahiligroup/345"
   },
@@ -932,8 +923,8 @@
    "title": "Sheria za Swala ya Msafiri na Kuunganisha Swala",
    "chars": 4855,
    "files": [
-    "f042",
-    "f106"
+    "m064",
+    "m065"
    ],
    "source": "https://t.me/swahiligroup/349"
   },
@@ -944,7 +935,9 @@
    "num": 61,
    "title": "Jifunze Surat Al-Kafirun kwa urahisi!",
    "chars": 1391,
-   "files": [],
+   "files": [
+    "m121"
+   ],
    "source": "https://t.me/swahiligroup/353"
   },
   {
@@ -955,8 +948,8 @@
    "title": "Jifunze Surah Al-‘Asr kwa urahisi!",
    "chars": 5921,
    "files": [
-    "f043",
-    "f107"
+    "m067",
+    "m068"
    ],
    "source": "https://t.me/swahiligroup/358"
   },
@@ -968,8 +961,8 @@
    "title": "Muhammad (amani na baraka za Mungu ziwe juu yake): Nabii asiyeweza kupuuzwa",
    "chars": 6356,
    "files": [
-    "f044",
-    "f108"
+    "m069",
+    "m070"
    ],
    "source": "https://t.me/swahiligroup/365"
   },
@@ -981,8 +974,8 @@
    "title": "Huyu ndiye Mtume wa Mungu (amani na baraka za Mungu ziwe juu yake)",
    "chars": 8243,
    "files": [
-    "f045",
-    "f109"
+    "m071",
+    "m072"
    ],
    "source": "https://t.me/swahiligroup/369"
   },
@@ -994,8 +987,8 @@
    "title": "Swala ya Jamaa (Salat al-Jama’ah)",
    "chars": 7361,
    "files": [
-    "f046",
-    "f110"
+    "m073",
+    "m074"
    ],
    "source": "https://t.me/swahiligroup/374"
   },
@@ -1007,8 +1000,8 @@
    "title": "Masharti ya Aliyepitwa na Swala ya Jamaa (Masbuq)",
    "chars": 5801,
    "files": [
-    "f047",
-    "f111"
+    "m075",
+    "m076"
    ],
    "source": "https://t.me/swahiligroup/378"
   },
@@ -1020,7 +1013,7 @@
    "title": "Kanuni za wafuasi katika swala ya jamaa na misimamo yao",
    "chars": 3161,
    "files": [
-    "f112"
+    "m077"
    ],
    "source": "https://t.me/swahiligroup/382"
   },
@@ -1032,9 +1025,8 @@
    "title": "Sujud As-Sahu (kusujudu kwa kusahau)",
    "chars": 11074,
    "files": [
-    "f048",
-    "f049",
-    "f113"
+    "m078",
+    "m079"
    ],
    "source": "https://t.me/swahiligroup/384"
   },
@@ -1046,8 +1038,8 @@
    "title": "Je, Waislamu hawamwamini Yesu?",
    "chars": 5853,
    "files": [
-    "f050",
-    "f114"
+    "m080",
+    "m081"
    ],
    "source": "https://t.me/swahiligroup/596"
   },
@@ -1059,9 +1051,7 @@
    "title": "Kwa neema ya Mwenyezi Mungu, tunakutumia kijitabu kamili cha masomo ya Ngazi ya Pili",
    "chars": 27763,
    "files": [
-    "f053",
-    "f054",
-    "f115"
+    "m083"
    ],
    "source": "https://t.me/swahiligroup/392"
   },
@@ -1073,8 +1063,8 @@
    "title": "⑤ Uthabiti Katika Dini na Subira Mbele ya Majaribu",
    "chars": 7589,
    "files": [
-    "f055",
-    "f116"
+    "m084",
+    "m085"
    ],
    "source": "https://t.me/swahiligroup/423"
   },
@@ -1086,8 +1076,8 @@
    "title": "Ushauri Muhimu kwa Muislamu Mpya",
    "chars": 3964,
    "files": [
-    "f056",
-    "f117"
+    "m086",
+    "m087"
    ],
    "source": "https://t.me/swahiligroup/431"
   },
@@ -1099,7 +1089,7 @@
    "title": "Ngome ya Muislamu",
    "chars": 878,
    "files": [
-    "f118"
+    "m088"
    ],
    "source": "https://t.me/swahiligroup/435"
   },
@@ -1111,8 +1101,8 @@
    "title": "Swala za Sunnah (Salat at-Tatawwu’ — Swala za hiari za ziada)",
    "chars": 5842,
    "files": [
-    "f058",
-    "f119"
+    "m089",
+    "m090"
    ],
    "source": "https://t.me/swahiligroup/438"
   },
@@ -1124,8 +1114,8 @@
    "title": "Sheria za Sala za Sunna (Salat al-Nafilah) na Sala za Hiari: Mwongozo Kamili",
    "chars": 6240,
    "files": [
-    "f059",
-    "f120"
+    "m091",
+    "m092"
    ],
    "source": "https://t.me/swahiligroup/443"
   },
@@ -1137,8 +1127,8 @@
    "title": "Husam Somo: Nyakati ambazo ni haramu kuswali",
    "chars": 4195,
    "files": [
-    "f060",
-    "f121"
+    "m093",
+    "m094"
    ],
    "source": "https://t.me/swahiligroup/448"
   },
@@ -1150,7 +1140,8 @@
    "title": "Jinsi ya kuswali Swala ya Maiti",
    "chars": 3643,
    "files": [
-    "f122"
+    "m095",
+    "m113"
    ],
    "source": "https://t.me/swahiligroup/451"
   },
@@ -1162,7 +1153,7 @@
    "title": "Sheria za Funga (Sawm)",
    "chars": 5344,
    "files": [
-    "f123"
+    "m096"
    ],
    "source": "https://t.me/swahiligroup/462"
   },
@@ -1174,7 +1165,7 @@
    "title": "Vitu Vinavyobatilisha Saumu (Mubtilāt As-Siyām)",
    "chars": 10002,
    "files": [
-    "f124"
+    "m097"
    ],
    "source": "https://t.me/swahiligroup/464"
   },
@@ -1186,7 +1177,8 @@
    "title": "Maelezo rahisi na kamili kuhusu: Zakat al-Fitr",
    "chars": 3062,
    "files": [
-    "f125"
+    "m099",
+    "m100"
    ],
    "source": "https://t.me/swahiligroup/468"
   },
@@ -1198,7 +1190,7 @@
    "title": "Kanuni za Swala ya Idi",
    "chars": 4864,
    "files": [
-    "f126"
+    "m101"
    ],
    "source": "https://t.me/swahiligroup/470"
   },
@@ -1210,7 +1202,7 @@
    "title": "Vyakula na Michango ya Dhabihu katika Uislamu",
    "chars": 6545,
    "files": [
-    "f127"
+    "m102"
    ],
    "source": "https://t.me/swahiligroup/511"
   },
@@ -1222,7 +1214,7 @@
    "title": "Sura kuhusu shirki: Kutumia pete, nyuzi na vitu vinavyofanana navyo ili kuondoa au kuzuia misiba",
    "chars": 6280,
    "files": [
-    "f128"
+    "m103"
    ],
    "source": "https://t.me/swahiligroup/543"
   },
@@ -1244,7 +1236,7 @@
    "title": "Utangulizi wa Al-Tatayyur",
    "chars": 4485,
    "files": [
-    "f129"
+    "m104"
    ],
    "source": "https://t.me/swahiligroup/575"
   },
@@ -1256,7 +1248,7 @@
    "title": "Riyā (Kujionyesha katika Ibada)",
    "chars": 5889,
    "files": [
-    "f130"
+    "m105"
    ],
    "source": "https://t.me/swahiligroup/578"
   },
@@ -1268,7 +1260,7 @@
    "title": "Jihadhari Usipotee Baada ya Kuongoka – Onyo kwa Waislamu Wapya Kuhusu Makundi Yaliyopotoka",
    "chars": 4402,
    "files": [
-    "f131"
+    "m106"
    ],
    "source": "https://t.me/swahiligroup/581"
   },
@@ -1280,7 +1272,7 @@
    "title": "Ahmadiyya Qadiania… Mawazo na Itikadi Zao",
    "chars": 7438,
    "files": [
-    "f132"
+    "m107"
    ],
    "source": "https://t.me/swahiligroup/584"
   },
@@ -1292,7 +1284,7 @@
    "title": "Somo la Onyo Dhidi ya Usufi",
    "chars": 5783,
    "files": [
-    "f133"
+    "m108"
    ],
    "source": "https://t.me/swahiligroup/587"
   },
@@ -1304,7 +1296,7 @@
    "title": "Fadhila ya Kuwalingania Watu kwenye Uislamu",
    "chars": 9950,
    "files": [
-    "f134"
+    "m110"
    ],
    "source": "https://t.me/swahiligroup/590"
   },
@@ -1316,1631 +1308,1662 @@
    "title": "Hotuba ya Mwisho: Kujitayarisha kwa Maisha ya Milele",
    "chars": 3229,
    "files": [
-    "f135"
+    "m111"
    ],
    "source": "https://t.me/swahiligroup/594"
   }
  ],
  "files": [
   {
-   "id": "f001",
-   "name": "Jinsi ya Kuswali Rakaa Mbili Kitabu chenye Picha.pdf",
-   "size": "2.4 MB",
-   "bytes": 2516582,
-   "kind": "pdf",
-   "source": "https://t.me/swahiligroup/3",
-   "url": null,
-   "level": 1,
-   "lesson": null,
-   "role": "extra"
-  },
-  {
-   "id": "f002",
-   "name": "تسجيل صوتي (الدرس 3)",
+   "id": "m001",
+   "name": "1.mp3",
    "size": "",
-   "bytes": 0,
+   "bytes": 852261,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/10",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-03",
-   "role": "audio"
-  },
-  {
-   "id": "f003",
-   "name": "3.txt",
-   "size": "7.9 KB",
-   "bytes": 8089,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/10",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-03",
-   "role": "text-file"
-  },
-  {
-   "id": "f004",
-   "name": "10.txt",
-   "size": "6.7 KB",
-   "bytes": 6860,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/34",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-10",
-   "role": "text-file"
-  },
-  {
-   "id": "f005",
-   "name": "11.txt",
-   "size": "11.3 KB",
-   "bytes": 11571,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/551",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-11",
-   "role": "text-file"
-  },
-  {
-   "id": "f006",
-   "name": "تسجيل صوتي (الدرس 12)",
-   "size": "",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/40",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-12",
-   "role": "audio"
-  },
-  {
-   "id": "f007",
-   "name": "12.txt",
-   "size": "7 KB",
-   "bytes": 7168,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/40",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-12",
-   "role": "text-file"
-  },
-  {
-   "id": "f008",
-   "name": "13.txt",
-   "size": "11.9 KB",
-   "bytes": 12185,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/557",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-13",
-   "role": "text-file"
-  },
-  {
-   "id": "f009",
-   "name": "15.txt",
-   "size": "4.1 KB",
-   "bytes": 4198,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/63",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-15",
-   "role": "text-file"
-  },
-  {
-   "id": "f010",
-   "name": "تسجيل صوتي (الدرس 15)",
-   "size": "",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/63",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-15",
-   "role": "audio"
-  },
-  {
-   "id": "f011",
-   "name": "15.txt",
-   "size": "5.5 KB",
-   "bytes": 5632,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/63",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-15",
-   "role": "text-file"
-  },
-  {
-   "id": "f012",
-   "name": "15.txt",
-   "size": "4.1 KB",
-   "bytes": 4198,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/63",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-15",
-   "role": "text-file"
-  },
-  {
-   "id": "f013",
-   "name": "16.txt",
-   "size": "6.5 KB",
-   "bytes": 6656,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/69",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-16",
-   "role": "text-file"
-  },
-  {
-   "id": "f014",
-   "name": "17.txt",
-   "size": "4.4 KB",
-   "bytes": 4505,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/75",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-17",
-   "role": "text-file"
-  },
-  {
-   "id": "f015",
-   "name": "18 .txt",
-   "size": "4.8 KB",
-   "bytes": 4915,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/102",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-18",
-   "role": "text-file"
-  },
-  {
-   "id": "f016",
-   "name": "19.txt",
-   "size": "5.2 KB",
-   "bytes": 5324,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/78",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-19",
-   "role": "text-file"
-  },
-  {
-   "id": "f017",
-   "name": "Kumbukumbu ya Ngazi ya Nne.pdf",
-   "size": "1.2 MB",
-   "bytes": 1258291,
-   "kind": "pdf",
-   "source": "https://t.me/swahiligroup/90",
-   "url": null,
-   "level": 4,
-   "lesson": null,
-   "role": "memo"
-  },
-  {
-   "id": "f018",
-   "name": "أسئلة المستوى الرابع.txt",
-   "size": "13.2 KB",
-   "bytes": 13516,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/90",
-   "url": null,
-   "level": 4,
-   "lesson": null,
-   "role": "questions"
-  },
-  {
-   "id": "f019",
-   "name": "Ukweli_Kuhusu_Tauhidi_Final.docx",
-   "size": "38.5 KB",
-   "bytes": 39424,
-   "kind": "docx",
-   "source": "https://t.me/swahiligroup/106",
-   "url": null,
-   "level": 2,
-   "lesson": null,
-   "role": "extra"
-  },
-  {
-   "id": "f020",
-   "name": "Mwongozo wa Muislamu Mpya – Ngazi ya Kwanza.pdf",
-   "size": "4.9 MB",
-   "bytes": 5138022,
-   "kind": "pdf",
-   "source": "https://t.me/swahiligroup/106",
-   "url": null,
-   "level": 1,
-   "lesson": null,
-   "role": "memo"
-  },
-  {
-   "id": "f021",
-   "name": "23.txt",
-   "size": "6.4 KB",
-   "bytes": 6553,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/106",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-23",
-   "role": "text-file"
-  },
-  {
-   "id": "f022",
-   "name": "24.txt",
-   "size": "5.4 KB",
-   "bytes": 5529,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/124",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-24",
-   "role": "text-file"
-  },
-  {
-   "id": "f023",
-   "name": "تسجيل صوتي (الدرس 26)",
-   "size": "",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/131",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-26",
-   "role": "audio"
-  },
-  {
-   "id": "f024",
-   "name": "تسجيل صوتي (الدرس 28)",
-   "size": "",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/138",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-28",
-   "role": "audio"
-  },
-  {
-   "id": "f025",
-   "name": "32.txt",
-   "size": "4.2 KB",
-   "bytes": 4300,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/157",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-32",
-   "role": "text-file"
-  },
-  {
-   "id": "f026",
-   "name": "34.txt",
-   "size": "4.4 KB",
-   "bytes": 4505,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/174",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-34",
-   "role": "text-file"
-  },
-  {
-   "id": "f027",
-   "name": "40.txt",
-   "size": "4.5 KB",
-   "bytes": 4608,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/195",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-40",
-   "role": "text-file"
-  },
-  {
-   "id": "f028",
-   "name": "41 (2).txt",
-   "size": "5.8 KB",
-   "bytes": 5939,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/201",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-41",
-   "role": "text-file"
-  },
-  {
-   "id": "f029",
-   "name": "44.txt",
-   "size": "5.6 KB",
-   "bytes": 5734,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/211",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-44",
-   "role": "text-file"
-  },
-  {
-   "id": "f030",
-   "name": "45.txt",
-   "size": "5 KB",
-   "bytes": 5120,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/215",
-   "url": null,
-   "level": 2,
-   "lesson": "sw-l2-45",
-   "role": "text-file"
-  },
-  {
-   "id": "f031",
-   "name": "أسئلة المستوى الثاني.txt",
-   "size": "7.2 KB",
-   "bytes": 7372,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/247",
-   "url": null,
-   "level": 2,
-   "lesson": null,
-   "role": "questions"
-  },
-  {
-   "id": "f032",
-   "name": "46.txt",
-   "size": "7.2 KB",
-   "bytes": 7372,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/247",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-46",
-   "role": "text-file"
-  },
-  {
-   "id": "f033",
-   "name": "47.txt",
-   "size": "5.2 KB",
-   "bytes": 5324,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/267",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-47",
-   "role": "text-file"
-  },
-  {
-   "id": "f034",
-   "name": "48.txt",
-   "size": "5.7 KB",
-   "bytes": 5836,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/273",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-48",
-   "role": "text-file"
-  },
-  {
-   "id": "f035",
-   "name": "49.txt",
-   "size": "7.8 KB",
-   "bytes": 7987,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/277",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-49",
-   "role": "text-file"
-  },
-  {
-   "id": "f036",
-   "name": "50.txt",
-   "size": "8.9 KB",
-   "bytes": 9113,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/299",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-50",
-   "role": "text-file"
-  },
-  {
-   "id": "f037",
-   "name": "52.txt",
-   "size": "20.7 KB",
-   "bytes": 21196,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/309",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-52",
-   "role": "text-file"
-  },
-  {
-   "id": "f038",
-   "name": "53.txt",
-   "size": "25.2 KB",
-   "bytes": 25804,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/316",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-53",
-   "role": "text-file"
-  },
-  {
-   "id": "f039",
-   "name": "54.txt",
-   "size": "5 KB",
-   "bytes": 5120,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/327",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-54",
-   "role": "text-file"
-  },
-  {
-   "id": "f040",
-   "name": "55.txt",
-   "size": "4.5 KB",
-   "bytes": 4608,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/334",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-55",
-   "role": "text-file"
-  },
-  {
-   "id": "f041",
-   "name": "58.txt",
-   "size": "7.8 KB",
-   "bytes": 7987,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/345",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-58",
-   "role": "text-file"
-  },
-  {
-   "id": "f042",
-   "name": "59.txt",
-   "size": "5.2 KB",
-   "bytes": 5324,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/349",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-59",
-   "role": "text-file"
-  },
-  {
-   "id": "f043",
-   "name": "62.txt",
-   "size": "6.2 KB",
-   "bytes": 6348,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/358",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-62",
-   "role": "text-file"
-  },
-  {
-   "id": "f044",
-   "name": "63.txt",
-   "size": "6.6 KB",
-   "bytes": 6758,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/365",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-63",
-   "role": "text-file"
-  },
-  {
-   "id": "f045",
-   "name": "64.txt",
-   "size": "8.6 KB",
-   "bytes": 8806,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/369",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-64",
-   "role": "text-file"
-  },
-  {
-   "id": "f046",
-   "name": "65.txt",
-   "size": "7.7 KB",
-   "bytes": 7884,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/374",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-65",
-   "role": "text-file"
-  },
-  {
-   "id": "f047",
-   "name": "66.txt",
-   "size": "6.2 KB",
-   "bytes": 6348,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/378",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-66",
-   "role": "text-file"
-  },
-  {
-   "id": "f048",
-   "name": "68.txt",
-   "size": "5.3 KB",
-   "bytes": 5427,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/384",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-68",
-   "role": "text-file"
-  },
-  {
-   "id": "f049",
-   "name": "68.txt",
-   "size": "6.1 KB",
-   "bytes": 6246,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/384",
-   "url": null,
-   "level": 3,
-   "lesson": "sw-l3-68",
-   "role": "text-file"
-  },
-  {
-   "id": "f050",
-   "name": "69.txt",
-   "size": "6.3 KB",
-   "bytes": 6451,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/596",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-69",
-   "role": "text-file"
-  },
-  {
-   "id": "f051",
-   "name": "Mudhakkira ya Ngazi ya Tatu.pdf",
-   "size": "1.5 MB",
-   "bytes": 1572864,
-   "kind": "pdf",
-   "source": "https://t.me/swahiligroup/392",
-   "url": null,
-   "level": 3,
-   "lesson": null,
-   "role": "memo"
-  },
-  {
-   "id": "f052",
-   "name": "MUDAKIRA WA KIWANGO CHA PILI.pdf",
-   "size": "113.9 KB",
-   "bytes": 116633,
-   "kind": "pdf",
-   "source": "https://t.me/swahiligroup/392",
-   "url": null,
-   "level": 2,
-   "lesson": null,
-   "role": "memo"
-  },
-  {
-   "id": "f053",
-   "name": "أسئلة المستوى الثالث.txt",
-   "size": "8.8 KB",
-   "bytes": 9011,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/392",
-   "url": null,
-   "level": 3,
-   "lesson": null,
-   "role": "questions"
-  },
-  {
-   "id": "f054",
-   "name": "80.txt",
-   "size": "4.5 KB",
-   "bytes": 4608,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/392",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-70",
-   "role": "text-file"
-  },
-  {
-   "id": "f055",
-   "name": "71.txt",
-   "size": "4.6 KB",
-   "bytes": 4710,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/423",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-71",
-   "role": "text-file"
-  },
-  {
-   "id": "f056",
-   "name": "72.txt",
-   "size": "4.1 KB",
-   "bytes": 4198,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/431",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-72",
-   "role": "text-file"
-  },
-  {
-   "id": "f057",
-   "name": "Ngome ya Muislamu.pdf",
-   "size": "66.4 MB",
-   "bytes": 69625446,
-   "kind": "pdf",
-   "source": "https://t.me/swahiligroup/435",
-   "url": null,
-   "level": 4,
-   "lesson": null,
-   "role": "extra"
-  },
-  {
-   "id": "f058",
-   "name": "74.txt",
-   "size": "6.1 KB",
-   "bytes": 6246,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/438",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-74",
-   "role": "text-file"
-  },
-  {
-   "id": "f059",
-   "name": "75.txt",
-   "size": "6.5 KB",
-   "bytes": 6656,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/443",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-75",
-   "role": "text-file"
-  },
-  {
-   "id": "f060",
-   "name": "76.txt",
-   "size": "5.1 KB",
-   "bytes": 5222,
-   "kind": "txt",
-   "source": "https://t.me/swahiligroup/448",
-   "url": null,
-   "level": 4,
-   "lesson": "sw-l4-76",
-   "role": "text-file"
-  },
-  {
-   "id": "f061",
-   "name": "صوتية الدرس 1",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/1.mp3",
    "level": 1,
    "lesson": "sw-l1-01",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f062",
-   "name": "صوتية الدرس 2",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m002",
+   "name": "10.mp3",
+   "size": "",
+   "bytes": 5900790,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-02",
-   "role": "audio"
-  },
-  {
-   "id": "f063",
-   "name": "صوتية الدرس 3",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-03",
-   "role": "audio"
-  },
-  {
-   "id": "f064",
-   "name": "صوتية الدرس 4",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-04",
-   "role": "audio"
-  },
-  {
-   "id": "f065",
-   "name": "صوتية الدرس 5",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-05",
-   "role": "audio"
-  },
-  {
-   "id": "f066",
-   "name": "صوتية الدرس 6",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-06",
-   "role": "audio"
-  },
-  {
-   "id": "f067",
-   "name": "صوتية الدرس 7",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-07",
-   "role": "audio"
-  },
-  {
-   "id": "f068",
-   "name": "صوتية الدرس 8",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-08",
-   "role": "audio"
-  },
-  {
-   "id": "f069",
-   "name": "صوتية الدرس 9",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
-   "level": 1,
-   "lesson": "sw-l1-09",
-   "role": "audio"
-  },
-  {
-   "id": "f070",
-   "name": "صوتية الدرس 10",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/10.mp3",
    "level": 1,
    "lesson": "sw-l1-10",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f071",
-   "name": "صوتية الدرس 12",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m003",
+   "name": "11.txt",
+   "size": "",
+   "bytes": 11537,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/11.txt",
+   "level": 1,
+   "lesson": "sw-l1-11",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m004",
+   "name": "12.mp3",
+   "size": "",
+   "bytes": 6298687,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/12.mp3",
    "level": 1,
    "lesson": "sw-l1-12",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f072",
-   "name": "صوتية الدرس 14",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m005",
+   "name": "13.txt",
+   "size": "",
+   "bytes": 12154,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/13.txt",
+   "level": 1,
+   "lesson": "sw-l1-13",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m006",
+   "name": "14.mp3",
+   "size": "",
+   "bytes": 5892849,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/14.mp3",
    "level": 1,
    "lesson": "sw-l1-14",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f073",
-   "name": "صوتية الدرس 16",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m007",
+   "name": "15.mp3",
+   "size": "",
+   "bytes": 3208871,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/15.mp3",
+   "level": 1,
+   "lesson": "sw-l1-15",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m008",
+   "name": "15.txt",
+   "size": "",
+   "bytes": 5641,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/15.txt",
+   "level": 1,
+   "lesson": "sw-l1-15",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m009",
+   "name": "16.mp3",
+   "size": "",
+   "bytes": 5496206,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/16.mp3",
    "level": 1,
    "lesson": "sw-l1-16",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f074",
-   "name": "صوتية الدرس 17",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m010",
+   "name": "17.mp3",
+   "size": "",
+   "bytes": 3963967,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/17.mp3",
    "level": 1,
    "lesson": "sw-l1-17",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f075",
-   "name": "صوتية الدرس 18",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "id": "m011",
+   "name": "18 .txt",
+   "size": "",
+   "bytes": 4937,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/18%20.txt",
    "level": 1,
    "lesson": "sw-l1-18",
-   "role": "audio"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f076",
-   "name": "صوتية الدرس 22",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m012",
+   "name": "18.mp3",
+   "size": "",
+   "bytes": 4605117,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/18.mp3",
+   "level": 1,
+   "lesson": "sw-l1-18",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m013",
+   "name": "2.mp3",
+   "size": "",
+   "bytes": 4238985,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/2.mp3",
+   "level": 1,
+   "lesson": "sw-l1-02",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m014",
+   "name": "22.mp3",
+   "size": "",
+   "bytes": 5694318,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/22.mp3",
    "level": 1,
    "lesson": "sw-l1-22",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f077",
-   "name": "صوتية الدرس 23",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m015",
+   "name": "23.mp3",
+   "size": "",
+   "bytes": 5622847,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/23.mp3",
    "level": 2,
    "lesson": "sw-l2-23",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f078",
-   "name": "صوتية الدرس 24",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m016",
+   "name": "23.txt",
+   "size": "",
+   "bytes": 6599,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/23.txt",
+   "level": 2,
+   "lesson": "sw-l2-23",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m017",
+   "name": "24.mp3",
+   "size": "",
+   "bytes": 5940078,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/24.mp3",
    "level": 2,
    "lesson": "sw-l2-24",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f079",
-   "name": "صوتية الدرس 25",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m018",
+   "name": "24.txt",
+   "size": "",
+   "bytes": 5560,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/24.txt",
+   "level": 2,
+   "lesson": "sw-l2-24",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m019",
+   "name": "25.mp3",
+   "size": "",
+   "bytes": 4027915,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/25.mp3",
    "level": 2,
    "lesson": "sw-l2-25",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f080",
-   "name": "صوتية الدرس 26",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m020",
+   "name": "26.mp3",
+   "size": "",
+   "bytes": 2701731,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/26.mp3",
    "level": 2,
    "lesson": "sw-l2-26",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f081",
-   "name": "صوتية الدرس 27",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m021",
+   "name": "27.mp3",
+   "size": "",
+   "bytes": 2046371,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/27.mp3",
    "level": 2,
    "lesson": "sw-l2-27",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f082",
-   "name": "صوتية الدرس 28",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m022",
+   "name": "28.mp3",
+   "size": "",
+   "bytes": 1301567,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/28.mp3",
    "level": 2,
    "lesson": "sw-l2-28",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f083",
-   "name": "صوتية الدرس 29",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m023",
+   "name": "29.mp3",
+   "size": "",
+   "bytes": 4163752,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/29.mp3",
    "level": 2,
    "lesson": "sw-l2-29",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f084",
-   "name": "صوتية الدرس 32",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m024",
+   "name": "3.mp3",
+   "size": "",
+   "bytes": 8204581,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/3.mp3",
+   "level": 1,
+   "lesson": "sw-l1-03",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m025",
+   "name": "32.mp3",
+   "size": "",
+   "bytes": 3271409,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/32.mp3",
    "level": 2,
    "lesson": "sw-l2-32",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f085",
-   "name": "صوتية الدرس 33",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m026",
+   "name": "32.txt",
+   "size": "",
+   "bytes": 4327,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/32.txt",
+   "level": 2,
+   "lesson": "sw-l2-32",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m027",
+   "name": "33.mp3",
+   "size": "",
+   "bytes": 4574606,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/33.mp3",
    "level": 2,
    "lesson": "sw-l2-33",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f086",
-   "name": "صوتية الدرس 34",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m028",
+   "name": "34.mp3",
+   "size": "",
+   "bytes": 5576872,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/34.mp3",
    "level": 2,
    "lesson": "sw-l2-34",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f087",
-   "name": "صوتية الدرس 35",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m029",
+   "name": "34.txt",
+   "size": "",
+   "bytes": 4541,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/34.txt",
+   "level": 2,
+   "lesson": "sw-l2-34",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m030",
+   "name": "35.mp3",
+   "size": "",
+   "bytes": 4596340,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/35.mp3",
    "level": 2,
    "lesson": "sw-l2-35",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f088",
-   "name": "صوتية الدرس 36",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m031",
+   "name": "36.mp3",
+   "size": "",
+   "bytes": 5846874,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/36.mp3",
    "level": 2,
    "lesson": "sw-l2-36",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f089",
-   "name": "صوتية الدرس 40",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m032",
+   "name": "4.mp3",
+   "size": "",
+   "bytes": 4108581,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/4.mp3",
+   "level": 1,
+   "lesson": "sw-l1-04",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m033",
+   "name": "40.mp3",
+   "size": "",
+   "bytes": 6220529,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/40.mp3",
    "level": 2,
    "lesson": "sw-l2-40",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f090",
-   "name": "صوتية الدرس 41",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "id": "m034",
+   "name": "40.txt",
+   "size": "",
+   "bytes": 4597,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/40.txt",
+   "level": 2,
+   "lesson": "sw-l2-40",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m035",
+   "name": "41 (2).txt",
+   "size": "",
+   "bytes": 5945,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/41%20(2).txt",
    "level": 2,
    "lesson": "sw-l2-41",
-   "role": "audio"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f091",
-   "name": "صوتية الدرس 42",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m036",
+   "name": "41.mp3",
+   "size": "",
+   "bytes": 6987484,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/41.mp3",
+   "level": 2,
+   "lesson": "sw-l2-41",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m037",
+   "name": "42.mp3",
+   "size": "",
+   "bytes": 3512154,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/42.mp3",
    "level": 2,
    "lesson": "sw-l2-42",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f092",
-   "name": "صوتية الدرس 43",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m038",
+   "name": "43.mp3",
+   "size": "",
+   "bytes": 3123034,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/43.mp3",
    "level": 2,
    "lesson": "sw-l2-43",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f093",
-   "name": "صوتية الدرس 44",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m039",
+   "name": "44.mp3",
+   "size": "",
+   "bytes": 4687037,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/44.mp3",
    "level": 2,
    "lesson": "sw-l2-44",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f094",
-   "name": "صوتية الدرس 45",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m040",
+   "name": "44.txt",
+   "size": "",
+   "bytes": 5691,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/44.txt",
+   "level": 2,
+   "lesson": "sw-l2-44",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m041",
+   "name": "45.mp3",
+   "size": "",
+   "bytes": 5912075,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/45.mp3",
    "level": 2,
    "lesson": "sw-l2-45",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f095",
-   "name": "صوتية الدرس 46",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m042",
+   "name": "45.txt",
+   "size": "",
+   "bytes": 5076,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/45.txt",
+   "level": 2,
+   "lesson": "sw-l2-45",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m043",
+   "name": "46.mp3",
+   "size": "",
+   "bytes": 7550475,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/46.mp3",
    "level": 3,
    "lesson": "sw-l3-46",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f096",
-   "name": "صوتية الدرس 47",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m044",
+   "name": "46.txt",
+   "size": "",
+   "bytes": 7335,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/46.txt",
+   "level": 3,
+   "lesson": "sw-l3-46",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m045",
+   "name": "47.mp3",
+   "size": "",
+   "bytes": 6493038,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/47.mp3",
    "level": 3,
    "lesson": "sw-l3-47",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f097",
-   "name": "صوتية الدرس 50",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m046",
+   "name": "47.txt",
+   "size": "",
+   "bytes": 5309,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/47.txt",
+   "level": 3,
+   "lesson": "sw-l3-47",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m047",
+   "name": "48.txt",
+   "size": "",
+   "bytes": 5830,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/48.txt",
+   "level": 3,
+   "lesson": "sw-l3-48",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m048",
+   "name": "49.txt",
+   "size": "",
+   "bytes": 7973,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/49.txt",
+   "level": 3,
+   "lesson": "sw-l3-49",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m049",
+   "name": "5.mp3",
+   "size": "",
+   "bytes": 3892078,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/5.mp3",
+   "level": 1,
+   "lesson": "sw-l1-05",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m050",
+   "name": "50.mp3",
+   "size": "",
+   "bytes": 8231331,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/50.mp3",
    "level": 3,
    "lesson": "sw-l3-50",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f098",
-   "name": "صوتية الدرس 51",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m051",
+   "name": "50.txt",
+   "size": "",
+   "bytes": 9127,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/50.txt",
+   "level": 3,
+   "lesson": "sw-l3-50",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m052",
+   "name": "51.mp3",
+   "size": "",
+   "bytes": 4346818,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/470",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/51.mp3",
    "level": 3,
    "lesson": "sw-l3-51",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f099",
-   "name": "صوتية الدرس 52",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m053",
+   "name": "52.mp3",
+   "size": "",
+   "bytes": 26192291,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/52.mp3",
    "level": 3,
    "lesson": "sw-l3-52",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f100",
-   "name": "صوتية الدرس 53",
-   "size": "Somo",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "id": "m054",
+   "name": "52.txt",
+   "size": "",
+   "bytes": 21202,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/52.txt",
+   "level": 3,
+   "lesson": "sw-l3-52",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m055",
+   "name": "53.txt",
+   "size": "",
+   "bytes": 25798,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/53.txt",
    "level": 3,
    "lesson": "sw-l3-53",
-   "role": "audio"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f101",
-   "name": "صوتية الدرس 54",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m056",
+   "name": "54.mp3",
+   "size": "",
+   "bytes": 6049166,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/54.mp3",
    "level": 3,
    "lesson": "sw-l3-54",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f102",
-   "name": "صوتية الدرس 55",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m057",
+   "name": "54.txt",
+   "size": "",
+   "bytes": 5147,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/54.txt",
+   "level": 3,
+   "lesson": "sw-l3-54",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m058",
+   "name": "55.mp3",
+   "size": "",
+   "bytes": 5485757,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/55.mp3",
    "level": 3,
    "lesson": "sw-l3-55",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f103",
-   "name": "صوتية الدرس 56",
-   "size": "Somo",
-   "bytes": 0,
+   "id": "m059",
+   "name": "55.txt",
+   "size": "",
+   "bytes": 4615,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/55.txt",
+   "level": 3,
+   "lesson": "sw-l3-55",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m060",
+   "name": "56.mp3",
+   "size": "",
+   "bytes": 4225192,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/56.mp3",
    "level": 3,
    "lesson": "sw-l3-56",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f104",
-   "name": "صوتية الدرس 57",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m061",
+   "name": "57.mp3",
+   "size": "",
+   "bytes": 2697969,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/57.mp3",
    "level": 3,
    "lesson": "sw-l3-57",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f105",
-   "name": "صوتية الدرس 58",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m062",
+   "name": "58.mp3",
+   "size": "",
+   "bytes": 10153943,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/58.mp3",
    "level": 3,
    "lesson": "sw-l3-58",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f106",
-   "name": "صوتية الدرس 59",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m063",
+   "name": "58.txt",
+   "size": "",
+   "bytes": 7981,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/58.txt",
+   "level": 3,
+   "lesson": "sw-l3-58",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m064",
+   "name": "59.mp3",
+   "size": "",
+   "bytes": 6195034,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/59.mp3",
    "level": 3,
    "lesson": "sw-l3-59",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f107",
-   "name": "صوتية الدرس 62",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m065",
+   "name": "59.txt",
+   "size": "",
+   "bytes": 5319,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/59.txt",
+   "level": 3,
+   "lesson": "sw-l3-59",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m066",
+   "name": "6.mp3",
+   "size": "",
+   "bytes": 3797620,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/6.mp3",
+   "level": 1,
+   "lesson": "sw-l1-06",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m067",
+   "name": "62.mp3",
+   "size": "",
+   "bytes": 7199807,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/62.mp3",
    "level": 3,
    "lesson": "sw-l3-62",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f108",
-   "name": "صوتية الدرس 63",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m068",
+   "name": "62.txt",
+   "size": "",
+   "bytes": 6331,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/62.txt",
+   "level": 3,
+   "lesson": "sw-l3-62",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m069",
+   "name": "63.mp3",
+   "size": "",
+   "bytes": 7998527,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/63.mp3",
    "level": 3,
    "lesson": "sw-l3-63",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f109",
-   "name": "صوتية الدرس 64",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m070",
+   "name": "63.txt",
+   "size": "",
+   "bytes": 6759,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/63.txt",
+   "level": 3,
+   "lesson": "sw-l3-63",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m071",
+   "name": "64.mp3",
+   "size": "",
+   "bytes": 10907941,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/64.mp3",
    "level": 3,
    "lesson": "sw-l3-64",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f110",
-   "name": "صوتية الدرس 65",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m072",
+   "name": "64.txt",
+   "size": "",
+   "bytes": 8791,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/64.txt",
+   "level": 3,
+   "lesson": "sw-l3-64",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m073",
+   "name": "65.mp3",
+   "size": "",
+   "bytes": 8934338,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/65.mp3",
    "level": 3,
    "lesson": "sw-l3-65",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f111",
-   "name": "صوتية الدرس 66",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m074",
+   "name": "65.txt",
+   "size": "",
+   "bytes": 7853,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/65.txt",
+   "level": 3,
+   "lesson": "sw-l3-65",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m075",
+   "name": "66.mp3",
+   "size": "",
+   "bytes": 7176820,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/66.mp3",
    "level": 3,
    "lesson": "sw-l3-66",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f112",
-   "name": "صوتية الدرس 67",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m076",
+   "name": "66.txt",
+   "size": "",
+   "bytes": 6336,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/66.txt",
+   "level": 3,
+   "lesson": "sw-l3-66",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m077",
+   "name": "67.mp3",
+   "size": "",
+   "bytes": 4193009,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/67.mp3",
    "level": 3,
    "lesson": "sw-l3-67",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f113",
-   "name": "صوتية الدرس 68",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m078",
+   "name": "68.mp3",
+   "size": "",
+   "bytes": 6751755,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/68.mp3",
    "level": 3,
    "lesson": "sw-l3-68",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f114",
-   "name": "صوتية الدرس 69",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m079",
+   "name": "68.txt",
+   "size": "",
+   "bytes": 6222,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/68.txt",
+   "level": 3,
+   "lesson": "sw-l3-68",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m080",
+   "name": "69.mp3",
+   "size": "",
+   "bytes": 4030423,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/69.mp3",
    "level": 4,
    "lesson": "sw-l4-69",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f115",
-   "name": "صوتية الدرس 70",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m081",
+   "name": "69.txt",
+   "size": "",
+   "bytes": 6449,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/69.txt",
+   "level": 4,
+   "lesson": "sw-l4-69",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m082",
+   "name": "7.mp3",
+   "size": "",
+   "bytes": 3867837,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/7.mp3",
+   "level": 1,
+   "lesson": "sw-l1-07",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m083",
+   "name": "70.mp3",
+   "size": "",
+   "bytes": 5608637,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/70.mp3",
    "level": 4,
    "lesson": "sw-l4-70",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f116",
-   "name": "صوتية الدرس 71",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m084",
+   "name": "71.mp3",
+   "size": "",
+   "bytes": 5406345,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/71.mp3",
    "level": 4,
    "lesson": "sw-l4-71",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f117",
-   "name": "صوتية الدرس 72",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m085",
+   "name": "71.txt",
+   "size": "",
+   "bytes": 4756,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/71.txt",
+   "level": 4,
+   "lesson": "sw-l4-71",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m086",
+   "name": "72.mp3",
+   "size": "",
+   "bytes": 5672585,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/72.mp3",
    "level": 4,
    "lesson": "sw-l4-72",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f118",
-   "name": "صوتية الدرس 73",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m087",
+   "name": "72.txt",
+   "size": "",
+   "bytes": 4160,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/72.txt",
+   "level": 4,
+   "lesson": "sw-l4-72",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m088",
+   "name": "73.mp3",
+   "size": "",
+   "bytes": 1200421,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/73.mp3",
    "level": 4,
    "lesson": "sw-l4-73",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f119",
-   "name": "صوتية الدرس 74",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m089",
+   "name": "74.mp3",
+   "size": "",
+   "bytes": 6532745,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/74.mp3",
    "level": 4,
    "lesson": "sw-l4-74",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f120",
-   "name": "صوتية الدرس 75",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m090",
+   "name": "74.txt",
+   "size": "",
+   "bytes": 6220,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/74.txt",
+   "level": 4,
+   "lesson": "sw-l4-74",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m091",
+   "name": "75.mp3",
+   "size": "",
+   "bytes": 7171804,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/75.mp3",
    "level": 4,
    "lesson": "sw-l4-75",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f121",
-   "name": "صوتية الدرس 76",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m092",
+   "name": "75.txt",
+   "size": "",
+   "bytes": 6639,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/75.txt",
+   "level": 4,
+   "lesson": "sw-l4-75",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m093",
+   "name": "76.mp3",
+   "size": "",
+   "bytes": 6238501,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/76.mp3",
    "level": 4,
    "lesson": "sw-l4-76",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f122",
-   "name": "صوتية الدرس 77",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m094",
+   "name": "76.txt",
+   "size": "",
+   "bytes": 5242,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/76.txt",
+   "level": 4,
+   "lesson": "sw-l4-76",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m095",
+   "name": "77.mp3",
+   "size": "",
+   "bytes": 5835171,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/77.mp3",
    "level": 4,
    "lesson": "sw-l4-77",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f123",
-   "name": "صوتية الدرس 78",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m096",
+   "name": "78.mp3",
+   "size": "",
+   "bytes": 8939354,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/78.mp3",
    "level": 4,
    "lesson": "sw-l4-78",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f124",
-   "name": "صوتية الدرس 79",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m097",
+   "name": "79.mp3",
+   "size": "",
+   "bytes": 8680637,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/79.mp3",
    "level": 4,
    "lesson": "sw-l4-79",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f125",
-   "name": "صوتية الدرس 80",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m098",
+   "name": "8.mp3",
+   "size": "",
+   "bytes": 4338877,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/8.mp3",
+   "level": 1,
+   "lesson": "sw-l1-08",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m099",
+   "name": "80.mp3",
+   "size": "",
+   "bytes": 5200291,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/80.mp3",
    "level": 4,
    "lesson": "sw-l4-80",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f126",
-   "name": "صوتية الدرس 81",
-   "size": "lesson",
-   "bytes": 0,
+   "id": "m100",
+   "name": "80.txt",
+   "size": "",
+   "bytes": 4576,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/80.txt",
+   "level": 4,
+   "lesson": "sw-l4-80",
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m101",
+   "name": "81.mp3",
+   "size": "",
+   "bytes": 7055194,
    "kind": "audio",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/81.mp3",
    "level": 4,
    "lesson": "sw-l4-81",
-   "role": "audio"
+   "role": "lesson-file",
+   "lang": "sw"
   },
   {
-   "id": "f127",
+   "id": "m102",
    "name": "82.txt",
-   "size": "6.7 KB",
-   "bytes": 6860,
+   "size": "",
+   "bytes": 6841,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/511",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/82.txt",
    "level": 4,
    "lesson": "sw-l4-82",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f128",
+   "id": "m103",
    "name": "83.txt",
-   "size": "6.6 KB",
-   "bytes": 6758,
+   "size": "",
+   "bytes": 6779,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/543",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/83.txt",
    "level": 4,
    "lesson": "sw-l4-83",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f129",
+   "id": "m104",
    "name": "85.txt",
-   "size": "4.6 KB",
-   "bytes": 4710,
+   "size": "",
+   "bytes": 4721,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/575",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/85.txt",
    "level": 4,
    "lesson": "sw-l4-85",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f130",
+   "id": "m105",
    "name": "86.txt",
-   "size": "6.2 KB",
-   "bytes": 6348,
+   "size": "",
+   "bytes": 6301,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/578",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/86.txt",
    "level": 4,
    "lesson": "sw-l4-86",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f131",
+   "id": "m106",
    "name": "87.txt",
-   "size": "4.6 KB",
-   "bytes": 4710,
+   "size": "",
+   "bytes": 4681,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/581",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/87.txt",
    "level": 4,
    "lesson": "sw-l4-87",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f132",
+   "id": "m107",
    "name": "88.txt",
-   "size": "7.6 KB",
-   "bytes": 7782,
+   "size": "",
+   "bytes": 7815,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/584",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/88.txt",
    "level": 4,
    "lesson": "sw-l4-88",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f133",
+   "id": "m108",
    "name": "89.txt",
-   "size": "6.1 KB",
-   "bytes": 6246,
+   "size": "",
+   "bytes": 6254,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/587",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/89.txt",
    "level": 4,
    "lesson": "sw-l4-89",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f134",
+   "id": "m109",
+   "name": "9.mp3",
+   "size": "",
+   "bytes": 5096637,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/9.mp3",
+   "level": 1,
+   "lesson": "sw-l1-09",
+   "role": "lesson-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m110",
    "name": "90.txt",
-   "size": "10.6 KB",
-   "bytes": 10854,
+   "size": "",
+   "bytes": 10899,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/590",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/90.txt",
    "level": 4,
    "lesson": "sw-l4-90",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
   },
   {
-   "id": "f135",
+   "id": "m111",
    "name": "91.txt",
-   "size": "3.4 KB",
-   "bytes": 3481,
+   "size": "",
+   "bytes": 3483,
    "kind": "txt",
-   "source": "https://t.me/swahiligroup/594",
-   "url": null,
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/91.txt",
    "level": 4,
    "lesson": "sw-l4-91",
-   "role": "text-file"
+   "role": "text-file",
+   "lang": "sw"
+  },
+  {
+   "id": "m112",
+   "name": "97.mp3",
+   "size": "",
+   "bytes": 769921,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/97.mp3",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "sw"
+  },
+  {
+   "id": "m113",
+   "name": "Jinsi ya kuswali Swala ya Maiti.mp4",
+   "size": "",
+   "bytes": 2160767,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Jinsi%20ya%20kuswali%20Swala%20ya%20Maiti.mp4",
+   "level": 4,
+   "lesson": "sw-l4-77",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "m114",
+   "name": "Kumbukumbu ya Ngazi ya Nne.pdf",
+   "size": "",
+   "bytes": 1229442,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Kumbukumbu%20ya%20Ngazi%20ya%20Nne.pdf",
+   "level": 4,
+   "lesson": null,
+   "role": "memo",
+   "lang": "sw"
+  },
+  {
+   "id": "m115",
+   "name": "MUDAKIRA WA KIWANGO CHA PILI.pdf",
+   "size": "",
+   "bytes": 116646,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/MUDAKIRA%20WA%20KIWANGO%20CHA%20PILI.pdf",
+   "level": 2,
+   "lesson": null,
+   "role": "memo",
+   "lang": "sw"
+  },
+  {
+   "id": "m116",
+   "name": "Maana ya At-Tahiyyat (Ushuhuda katika Swala ya Kiislamu).mp3",
+   "size": "",
+   "bytes": 358653,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Maana%20ya%20At-Tahiyyat%20(Ushuhuda%20katika%20Swala%20ya%20Kiislamu).mp3",
+   "level": 2,
+   "lesson": "sw-l2-26",
+   "role": "audio",
+   "lang": "sw"
+  },
+  {
+   "id": "m117",
+   "name": "Mafundisho ya Surah Al-Ikhlas.mp4",
+   "size": "",
+   "bytes": 3634071,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Mafundisho%20ya%20Surah%20Al-Ikhlas.mp4",
+   "level": 2,
+   "lesson": "sw-l2-37",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "m118",
+   "name": "Mafunzo ya Surah Al-Falaq.mp4",
+   "size": "",
+   "bytes": 25773512,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Mafunzo%20ya%20Surah%20Al-Falaq.mp4",
+   "level": 2,
+   "lesson": "sw-l2-38",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "m119",
+   "name": "Mudhakkira ya Ngazi ya Tatu.pdf",
+   "size": "",
+   "bytes": 1616043,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Mudhakkira%20ya%20Ngazi%20ya%20Tatu.pdf",
+   "level": 3,
+   "lesson": null,
+   "role": "memo",
+   "lang": "sw"
+  },
+  {
+   "id": "m120",
+   "name": "Mwongozo wa Muislamu Mpya – Ngazi ya Kwanza.pdf",
+   "size": "",
+   "bytes": 5093081,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Mwongozo%20wa%20Muislamu%20Mpya%20–%20Ngazi%20ya%20Kwanza.pdf",
+   "level": 1,
+   "lesson": null,
+   "role": "memo",
+   "lang": "sw"
+  },
+  {
+   "id": "m121",
+   "name": "Surat Al-Kafirun katika lugha ya Kiswahili.mp4",
+   "size": "",
+   "bytes": 7831393,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Surat%20Al-Kafirun%20katika%20lugha%20ya%20Kiswahili.mp4",
+   "level": 3,
+   "lesson": "sw-l3-61",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "m122",
+   "name": "Tafsiri ya Suratul Fatiha.mp4",
+   "size": "",
+   "bytes": 12585913,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Tafsiri%20ya%20Suratul%20Fatiha.mp4",
+   "level": 1,
+   "lesson": "sw-l1-21",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "m123",
+   "name": "Tayammamu_Utakasaji_bila_Maji_kwa_mujibu_wa_Mtume_Muhammad_ﷺ.mp4",
+   "size": "",
+   "bytes": 9828045,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Tayammamu_Utakasaji_bila_Maji_kwa_mujibu_wa_Mtume_Muhammad_ﷺ.mp4",
+   "level": 3,
+   "lesson": "sw-l3-55",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "m124",
+   "name": "Ukweli_Kuhusu_Tauhidi_Final.docx",
+   "size": "",
+   "bytes": 39440,
+   "kind": "docx",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/Ukweli_Kuhusu_Tauhidi_Final.docx",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "sw"
+  },
+  {
+   "id": "m125",
+   "name": "أسئلة المستوى الثالث.txt",
+   "size": "",
+   "bytes": 8981,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/أسئلة%20المستوى%20الثالث.txt",
+   "level": 3,
+   "lesson": null,
+   "role": "questions",
+   "lang": "sw"
+  },
+  {
+   "id": "m126",
+   "name": "أسئلة المستوى الثاني.txt",
+   "size": "",
+   "bytes": 7326,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/أسئلة%20المستوى%20الثاني.txt",
+   "level": 2,
+   "lesson": null,
+   "role": "questions",
+   "lang": "sw"
+  },
+  {
+   "id": "m127",
+   "name": "أسئلة المستوى الرابع.txt",
+   "size": "",
+   "bytes": 13479,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/أسئلة%20المستوى%20الرابع.txt",
+   "level": 4,
+   "lesson": null,
+   "role": "questions",
+   "lang": "sw"
   },
   {
    "id": "f136",
@@ -2973,12 +2996,13 @@
   "missing_lessons": [
    60
   ],
-  "files": 137,
-  "audio": 71,
+  "files": 129,
+  "audio": 68,
   "pdf": 6,
   "txt": 57,
   "images": 2,
   "extras": 3,
-  "chars": 553671
+  "chars": 553671,
+  "video": 6
  }
 }
