@@ -237,8 +237,13 @@
   function showApp(){
     $('#login').hidden=true; $('#bar').hidden=false; $('#app').hidden=false;
     loadAll().then(function(){
-      renderLevelSelect(); renderLessons(); renderLevels(); renderFileScope(); renderFiles(); renderLangs();
-      $('#statsOut').textContent=JSON.stringify(META.stats,null,2);
+      var errs=[];
+      [['levels',renderLevelSelect],['lessons',renderLessons],['levellist',renderLevels],['scope',renderFileScope],['files',renderFiles],['langs',renderLangs]].forEach(function(pair){
+        try{ pair[1](); }catch(e){ errs.push(pair[0]+': '+e.message); }
+      });
+      var b=document.getElementById('bootErr');
+      if(errs.length && b){ b.style.display='block'; b.textContent='أخطاء عرض: '+errs.join(' | '); }
+      try{ $('#statsOut').textContent=JSON.stringify(META.stats,null,2); }catch(e){}
     }).catch(function(e){
       sessionStorage.removeItem('nme.token'); TOK=null;
       $('#app').hidden=true; $('#bar').hidden=true; $('#login').hidden=false;
