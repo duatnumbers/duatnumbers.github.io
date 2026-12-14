@@ -17,6 +17,7 @@
       return fetch(name,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(name+' '+r.status); return r.json(); });
     });
   }
+  function dirOf(s){ return /[\u0600-\u06FF]/.test(s||'')?'rtl':'ltr'; }
   function getLang(){ var l=qp('l')||localStorage.getItem('nme.lang')||'sw'; return l; }
   function setLang(l){ try{localStorage.setItem('nme.lang',l);}catch(e){} }
   function loadMeta(){
@@ -400,11 +401,11 @@
           var has=f.url;
           var label=(KIND_LABEL[f.kind]||'ملف')+(f.bytes?' · '+fmtBytes(f.bytes):'');
           if(!has) return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'FILE')+'</span>'+
-            '<span class="fn"><span class="nm" dir="auto">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
+            '<span class="fn"><span class="nm" dir="'+dirOf(f.name)+'">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
             '<a class="btn sm" href="'+esc(f.source)+'" target="_blank" rel="noopener">المصدر</a></li>';
           var open=(f.kind==='pdf'||f.kind==='image')?('<a class="btn sm" href="'+esc(f.url)+'" target="_blank" rel="noopener">فتح</a>'):'';
           return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'FILE')+'</span>'+
-            '<span class="fn"><span class="nm" dir="auto">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
+            '<span class="fn"><span class="nm" dir="'+dirOf(f.name)+'">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
             open+'<button class="btn sm" data-share-file="'+esc(f.url)+'" data-share-name="'+esc(f.file_name||f.name)+'">مشاركة</button>'+
             '<a class="btn sm primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||f.name)+'">تنزيل</a></li>';
         }).join('')+'</ul>';
@@ -530,7 +531,7 @@
         var head=rows.length? (esc(lv.title)+' — '+rows.length+' تسجيلًا') : (extras.length? (esc(lv.title)) : esc(lv.title));
         var h='<section class="card" style="margin-bottom:16px"><div class="subhead" style="padding:16px 18px 6px"><span>'+head+'</span><span class="line"></span></div>'+(rows.length?'<ul class="files" style="padding:0 14px 14px">':'');
         rows.forEach(function(r){
-          h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(r.l.num+'. ')+esc(r.l.title)+'</span>'+
+          h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="'+dirOf(f.name)+'">'+esc(r.l.num+'. ')+esc(r.l.title)+'</span>'+
              '<span class="mt">'+esc('صوتية الدرس '+r.l.num)+(r.f.bytes?' · '+fmtBytes(r.f.bytes):'')+'</span>'+
              '<audio class="audio" controls preload="metadata" src="'+esc(r.f.url)+'"></audio></span>'+
              '<a class="btn sm primary" href="'+esc(r.f.url)+'" data-dl="'+esc(r.f.url)+'" data-name="'+esc(r.f.file_name||'audio.mp3')+'">تنزيل</a></li>';
@@ -539,7 +540,7 @@
         if(extras.length){
           h+='<div class="subhead" style="padding:6px 18px 6px"><span>تسجيلات إضافية — '+extras.length+'</span><span class="line"></span></div><ul class="files" style="padding:0 14px 14px">';
           extras.forEach(function(f){
-            h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(f.name||'تسجيل')+'</span>'+
+            h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="'+dirOf(f.name)+'">'+esc(f.name||'تسجيل')+'</span>'+
                '<span class="mt">'+esc(f.label||'')+(f.bytes?' · '+fmtBytes(f.bytes):'')+'</span>'+
                '<audio class="audio" controls preload="metadata" src="'+esc(f.url)+'"></audio></span>'+
                '<a class="btn sm primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||'audio.mp3')+'">تنزيل</a></li>';
