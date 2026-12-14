@@ -22,8 +22,37 @@
   var KIND_ICON={pdf:'PDF',audio:'MP3',txt:'TXT',docx:'DOC',image:'IMG',archive:'ZIP',file:'FILE'};
 
   /* ---------- body renderer: keep the source text, only light markdown ---------- */
+
+  /* ---------- glyph safety: replace characters the device cannot render ---------- */
+  var __gc={};
+  function glyphOK(ch){
+    if(__gc[ch]!==undefined) return __gc[ch];
+    var ok=true;
+    try{
+      var cv=document.createElement('canvas'); var cx=cv.getContext('2d');
+      cx.font='28px sans-serif';
+      var w=cx.measureText(ch).width;
+      var wn=cx.measureText('\uFFFF').width;
+      var wp=cx.measureText('\uE000').width;
+      if(w===0) ok=false;
+      else if(w===wn && w===wp) ok=false;
+    }catch(e){ ok=true; }
+    __gc[ch]=ok; return ok;
+  }
+  function deTofu(t){
+    if(!t) return t;
+    var out='';
+    for(var i=0;i<t.length;i++){
+      var cp=t.codePointAt(i);
+      var ch=String.fromCodePoint(cp);
+      if(cp>0xFFFF) i++;
+      if(cp<0x2100 || cp===0x200D || cp===0xFE0F || cp===0x20E3){ out+=ch; continue; }
+      out += glyphOK(ch)?ch:'\u2022';
+    }
+    return out;
+  }
   function renderBody(text){
-    var t=esc(text||'');
+    var t=esc(deTofu(text||''));
     t=t.replace(/^#{1,6}\s*(.+)$/gm,'<strong>$1</strong>');
     t=t.replace(/\*\*([^*\n]{1,200})\*\*/g,'<strong>$1</strong>');
     return t;
@@ -386,7 +415,13 @@
           });
         });
         rows.sort(function(a,b){return a.l.num-b.l.num;});
-        if(!rows.length) return;
+        var extras=[];
+        if(lv.num===1){
+          var used={};
+          (m.lessons||[]).forEach(function(x){ (x.files||[]).forEach(function(fid){used[fid]=1;}); });
+          extras=(m.files||[]).filter(function(f){return f.kind==='audio'&&f.url&&(f.lang||'sw')===lang&&!used[f.id];});
+        }
+        if(!rows.length && !extras.length) return;
         var h='<section class="card" style="margin-bottom:16px"><div class="subhead" style="padding:16px 18px 6px"><span>'+esc(lv.title)+' — '+rows.length+' تسجيلًا</span><span class="line"></span></div><ul class="files" style="padding:0 14px 14px">';
         rows.forEach(function(r){
           h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(r.l.num+'. ')+esc(r.l.title)+'</span>'+
@@ -394,7 +429,18 @@
              '<audio class="audio" controls preload="none" src="'+esc(r.f.url)+'"></audio></span>'+
              '<a class="btn sm primary" href="'+esc(r.f.url)+'" data-dl="'+esc(r.f.url)+'" data-name="'+esc(r.f.file_name||'audio.mp3')+'">تنزيل</a></li>';
         });
-        h+='</ul></section>';
+        h+='</ul>';
+        if(extras.length){
+          h+='<div class="subhead" style="padding:6px 18px 6px"><span>تسجيلات إضافية — '+extras.length+'</span><span class="line"></span></div><ul class="files" style="padding:0 14px 14px">';
+          extras.forEach(function(f){
+            h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(f.name||'تسجيل')+'</span>'+
+               '<span class="mt">'+esc(f.label||'')+(f.bytes?' · '+fmtBytes(f.bytes):'')+'</span>'+
+               '<audio class="audio" controls preload="none" src="'+esc(f.url)+'"></audio></span>'+
+               '<a class="btn sm primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||'audio.mp3')+'">تنزيل</a></li>';
+          });
+          h+='</ul>';
+        }
+        h+='</section>';
         box.insertAdjacentHTML('beforeend',h);
       });
       if(!box.innerHTML) box.innerHTML='<div class="empty">لا توجد تسجيلات صوتية لهذه اللغة بعد.</div>';
