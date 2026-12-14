@@ -835,9 +835,7 @@
    "chars": 5955,
    "files": [
     "m014",
-    "f137",
-    "fmxngvnzc",
-    "sw-umxngxvnt"
+    "f137"
    ],
    "source": "https://t.me/swahiligroup/98"
   },
@@ -9780,34 +9778,6 @@
    "lesson": null,
    "role": "questions",
    "lang": "pt"
-  },
-  {
-   "id": "fmxngvnzc",
-   "name": "device-upload-test.txt",
-   "label": "device-upload-test.txt",
-   "file_name": "device-upload-test.txt",
-   "size": "",
-   "bytes": 44,
-   "kind": "txt",
-   "source": "",
-   "url": "https://nme-api.pages.dev/api/file/newmuslim/files/sw/mxngvmnk-device-upload-test.txt",
-   "role": "upload",
-   "level": 1,
-   "lesson": "sw-l1-22",
-   "lang": "sw"
-  },
-  {
-   "id": "sw-umxngxvnt",
-   "name": "final-upload-test.txt",
-   "size": "",
-   "bytes": 34,
-   "kind": "txt",
-   "source": "",
-   "url": "https://nme-api.pages.dev/api/file/newmuslim/files/sw/mxngxthg-final-upload-test.txt",
-   "level": 1,
-   "lesson": "sw-l1-22",
-   "role": "lesson-file",
-   "lang": "sw"
   }
  ],
  "stats": {
