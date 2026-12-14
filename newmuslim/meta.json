@@ -234,8 +234,12 @@
    "lesson_count": 23,
    "from_num": 1,
    "to_num": 23,
-   "memos": [],
-   "questions": []
+   "memos": [
+    "fr-074"
+   ],
+   "questions": [
+    "fr-080"
+   ]
   },
   {
    "id": "fr-l2",
@@ -271,8 +275,12 @@
    "lesson_count": 23,
    "from_num": 24,
    "to_num": 46,
-   "memos": [],
-   "questions": []
+   "memos": [
+    "fr-073"
+   ],
+   "questions": [
+    "fr-082"
+   ]
   },
   {
    "id": "fr-l3",
@@ -308,8 +316,12 @@
    "lesson_count": 23,
    "from_num": 47,
    "to_num": 69,
-   "memos": [],
-   "questions": []
+   "memos": [
+    "fr-076"
+   ],
+   "questions": [
+    "fr-081"
+   ]
   },
   {
    "id": "fr-l4",
@@ -345,8 +357,12 @@
    "lesson_count": 23,
    "from_num": 70,
    "to_num": 92,
-   "memos": [],
-   "questions": []
+   "memos": [
+    "fr-067"
+   ],
+   "questions": [
+    "fr-083"
+   ]
   }
  ],
  "lessons": [
@@ -1491,7 +1507,9 @@
    "num": 4,
    "title": "Ô délégation du Miséricordieux ! Le Tawhid est le noyau de l'adoration et son but final. S'il est retiré, l'adoration perd sa valeur, même si elle est abondante.",
    "chars": 925,
-   "files": [],
+   "files": [
+    "fr-016"
+   ],
    "source": "https://t.me/c/3945804359/17"
   },
   {
@@ -1551,7 +1569,9 @@
    "num": 10,
    "title": "Questions à choix multiples (QCM) 🌿",
    "chars": 4405,
-   "files": [],
+   "files": [
+    "fr-001"
+   ],
    "source": "https://t.me/c/3945804359/206"
   },
   {
@@ -1561,7 +1581,9 @@
    "num": 11,
    "title": "Questionnaire à Choix Multiples sur la Pureté et les Règles du Ghusl ✨",
    "chars": 3946,
-   "files": [],
+   "files": [
+    "fr-002"
+   ],
    "source": "https://t.me/c/3945804359/208"
   },
   {
@@ -1571,7 +1593,9 @@
    "num": 12,
    "title": "Dans la Bible (doctrine chrétienne) et les conceptions de la divinité :",
    "chars": 3569,
-   "files": [],
+   "files": [
+    "fr-003"
+   ],
    "source": "https://t.me/c/3945804359/211"
   },
   {
@@ -1581,7 +1605,9 @@
    "num": 13,
    "title": "Les messagers ont été envoyés pour enseigner ce droit, instruire sur ce qui est obligatoire et ce qui est interdit, afin que personne ne dise:",
    "chars": 3567,
-   "files": [],
+   "files": [
+    "fr-004"
+   ],
    "source": "https://t.me/c/3945804359/60"
   },
   {
@@ -1591,7 +1617,9 @@
    "num": 14,
    "title": "Sa bonté envers son père : il l’appela à adorer Dieu, mais son père le menaça de le lapider.",
    "chars": 4172,
-   "files": [],
+   "files": [
+    "fr-005"
+   ],
    "source": "https://t.me/c/3945804359/216"
   },
   {
@@ -1601,7 +1629,9 @@
    "num": 15,
    "title": "Les Signes de la Prophétie du Prophète Muhammad ✨",
    "chars": 78,
-   "files": [],
+   "files": [
+    "fr-071"
+   ],
    "source": "https://t.me/c/3945804359/62"
   },
   {
@@ -1611,7 +1641,10 @@
    "num": 16,
    "title": "Questions sur les Menstrues et leurs Règles",
    "chars": 4642,
-   "files": [],
+   "files": [
+    "fr-006",
+    "fr-007"
+   ],
    "source": "https://t.me/c/3945804359/230"
   },
   {
@@ -1631,7 +1664,10 @@
    "num": 18,
    "title": "17. Quelle est la règle pour le jeûne manqué pendant les lochies ?",
    "chars": 289,
-   "files": [],
+   "files": [
+    "fr-008",
+    "fr-077"
+   ],
    "source": "https://t.me/c/3945804359/86"
   },
   {
@@ -1641,7 +1677,9 @@
    "num": 19,
    "title": "Conditions de la Prière (Shurūṭ as-Ṣalāh)",
    "chars": 5525,
-   "files": [],
+   "files": [
+    "fr-009"
+   ],
    "source": "https://t.me/c/3945804359/287"
   },
   {
@@ -1651,7 +1689,9 @@
    "num": 20,
    "title": "14. Quand commence l'heure de la prière de Isha ?",
    "chars": 2037,
-   "files": [],
+   "files": [
+    "fr-010"
+   ],
    "source": "https://t.me/c/3945804359/94"
   },
   {
@@ -1671,7 +1711,9 @@
    "num": 22,
    "title": "Je vous remercie de votre interaction avec les cours et j'espère que vous avez bien écouté l'enregistrement de la Sourate Al-Fatiha avec la voix du Cheikh Muhammad Siddiq Al-Minshawi.",
    "chars": 702,
-   "files": [],
+   "files": [
+    "fr-064"
+   ],
    "source": "https://t.me/c/3945804359/102"
   },
   {
@@ -1691,7 +1733,9 @@
    "num": 24,
    "title": "Le Tawhid al-Uluhiyyah consiste à : Unifier Allah, l'Exalté, par tous les types d'adoration, apparents et cachés, en paroles et en actes, et à nier l'adoration de tout ce qui n'est pas Allah, quel qu'",
    "chars": 2845,
-   "files": [],
+   "files": [
+    "fr-011"
+   ],
    "source": "https://t.me/c/3945804359/124"
   },
   {
@@ -1701,7 +1745,9 @@
    "num": 25,
    "title": "Les effets de la connaissance des Plus Beaux Noms**La connaissance que le serviteur a de son Seigneur, le Glorifié, est une obligation ; c'est l'essence de la vie et l'objectif de l'existence.Allah, l",
    "chars": 1895,
-   "files": [],
+   "files": [
+    "fr-012"
+   ],
    "source": "https://t.me/c/3945804359/131"
   },
   {
@@ -1781,7 +1827,9 @@
    "num": 33,
    "title": "Leçon sur la Zakat 🌸🌿",
    "chars": 4976,
-   "files": [],
+   "files": [
+    "fr-013"
+   ],
    "source": "https://t.me/c/3945804359/176"
   },
   {
@@ -1801,7 +1849,9 @@
    "num": 35,
    "title": "Le Début de la Révélation… Le Moment qui a Changé la Face de l'Histoire 🌸🌿",
    "chars": 4792,
-   "files": [],
+   "files": [
+    "fr-014"
+   ],
    "source": "https://t.me/c/3945804359/183"
   },
   {
@@ -1821,7 +1871,9 @@
    "num": 37,
    "title": "Le Hajj à la Maison Sacrée d'Allah : Un Voyage de Foi et de Détachement 🌸🌿",
    "chars": 5752,
-   "files": [],
+   "files": [
+    "fr-015"
+   ],
    "source": "https://t.me/c/3945804359/189"
   },
   {
@@ -1831,7 +1883,9 @@
    "num": 38,
    "title": "Sourate Al-Ikhlās 🌿🌸",
    "chars": 3891,
-   "files": [],
+   "files": [
+    "fr-068"
+   ],
    "source": "https://t.me/c/3945804359/192"
   },
   {
@@ -1841,7 +1895,9 @@
    "num": 39,
    "title": "Sourate Al-Falaq 🌿🌸",
    "chars": 1439,
-   "files": [],
+   "files": [
+    "fr-072"
+   ],
    "source": "https://t.me/c/3945804359/197"
   },
   {
@@ -1861,7 +1917,9 @@
    "num": 41,
    "title": "Les dix annulatifs de l’islam (Nawāqiḍ al-Islām)",
    "chars": 4933,
-   "files": [],
+   "files": [
+    "fr-017"
+   ],
    "source": "https://t.me/c/3945804359/233"
   },
   {
@@ -1871,7 +1929,9 @@
    "num": 42,
    "title": "Le danger de l’idolâtrie (attribuer des associés à Dieu)",
    "chars": 6397,
-   "files": [],
+   "files": [
+    "fr-018"
+   ],
    "source": "https://t.me/c/3945804359/236"
   },
   {
@@ -1881,7 +1941,9 @@
    "num": 43,
    "title": "Les annulatifs de la prière",
    "chars": 4551,
-   "files": [],
+   "files": [
+    "fr-019"
+   ],
    "source": "https://t.me/c/3945804359/239"
   },
   {
@@ -1891,7 +1953,9 @@
    "num": 44,
    "title": "Chapitre sur les actes réprouvés dans la prière (Makrūhāt aṣ-Ṣalāh)",
    "chars": 4101,
-   "files": [],
+   "files": [
+    "fr-020"
+   ],
    "source": "https://t.me/c/3945804359/242"
   },
   {
@@ -1901,7 +1965,9 @@
    "num": 45,
    "title": "Les actes recommandés de la prière (Sunan aṣ-Ṣalāh)",
    "chars": 5727,
-   "files": [],
+   "files": [
+    "fr-021"
+   ],
    "source": "https://t.me/c/3945804359/245"
   },
   {
@@ -1911,7 +1977,9 @@
    "num": 46,
    "title": "LES TRÉSORS DU RAPPEL D’ALLAH",
    "chars": 4770,
-   "files": [],
+   "files": [
+    "fr-022"
+   ],
    "source": "https://t.me/c/3945804359/248"
   },
   {
@@ -1921,7 +1989,9 @@
    "num": 47,
    "title": "Piliers de la Foi",
    "chars": 7596,
-   "files": [],
+   "files": [
+    "fr-023"
+   ],
    "source": "https://t.me/c/3945804359/264"
   },
   {
@@ -1931,7 +2001,9 @@
    "num": 48,
    "title": "Le deuxième des six piliers de la foi est la foi aux anges.",
    "chars": 6040,
-   "files": [],
+   "files": [
+    "fr-024"
+   ],
    "source": "https://t.me/c/3945804359/267"
   },
   {
@@ -1941,7 +2013,9 @@
    "num": 49,
    "title": "Test – Le Troisième Pilier de la Foi : La Croyance aux Livres 📖🌙",
    "chars": 2301,
-   "files": [],
+   "files": [
+    "fr-025"
+   ],
    "source": "https://t.me/c/3945804359/272"
   },
   {
@@ -1951,7 +2025,9 @@
    "num": 50,
    "title": "Test – Le quatrième pilier de la foi : La croyance aux Messagers 📖🌙",
    "chars": 3650,
-   "files": [],
+   "files": [
+    "fr-026"
+   ],
    "source": "https://t.me/c/3945804359/278"
   },
   {
@@ -1961,7 +2037,9 @@
    "num": 51,
    "title": "Cherchez refuge auprès d'Allah contre le châtiment du Feu.\"",
    "chars": 2230,
-   "files": [],
+   "files": [
+    "fr-027"
+   ],
    "source": "https://t.me/c/3945804359/282"
   },
   {
@@ -1971,7 +2049,9 @@
    "num": 52,
    "title": "Le Sixième Pilier de la Foi 📖🌿",
    "chars": 3316,
-   "files": [],
+   "files": [
+    "fr-028"
+   ],
    "source": "https://t.me/c/3945804359/285"
   },
   {
@@ -1981,7 +2061,9 @@
    "num": 53,
    "title": "N'as-tu pas entendu la supplique fervente",
    "chars": 6448,
-   "files": [],
+   "files": [
+    "fr-029"
+   ],
    "source": "https://t.me/c/3945804359/295"
   },
   {
@@ -1991,7 +2073,9 @@
    "num": 54,
    "title": "2️⃣0️⃣ Leurs intestins sortiront de leur ventre : Usâmah ibn Zayd, qu’Allah l’agrée, a dit : J’ai entendu le Messager d’Allah — qu’Allah lui accorde Ses bénédictions et la paix — dire : « Le Jour du J",
    "chars": 4691,
-   "files": [],
+   "files": [
+    "fr-030"
+   ],
    "source": "https://t.me/c/3945804359/301"
   },
   {
@@ -2001,7 +2085,9 @@
    "num": 55,
    "title": "Les qualités de la Fitra (la nature originelle avec laquelle Allah a créé l’être humain) 🌸🌿",
    "chars": 5705,
-   "files": [],
+   "files": [
+    "fr-031"
+   ],
    "source": "https://t.me/c/3945804359/305"
   },
   {
@@ -2011,7 +2097,11 @@
    "num": 56,
    "title": "Test à choix multiple sur le Tayammum (ablution sèche – purification effectuée sans eau avec de la terre pure)",
    "chars": 3485,
-   "files": [],
+   "files": [
+    "fr-032",
+    "fr-078",
+    "fr-086"
+   ],
    "source": "https://t.me/c/3945804359/327"
   },
   {
@@ -2041,7 +2131,9 @@
    "num": 59,
    "title": "13. Regrouper les prières pour le malade 🌸🌿",
    "chars": 1134,
-   "files": [],
+   "files": [
+    "fr-033"
+   ],
    "source": "https://t.me/c/3945804359/313"
   },
   {
@@ -2051,7 +2143,9 @@
    "num": 60,
    "title": "Règles de la prière du voyageur et du regroupement des prières 🌸🌿",
    "chars": 6059,
-   "files": [],
+   "files": [
+    "fr-034"
+   ],
    "source": "https://t.me/c/3945804359/316"
   },
   {
@@ -2081,7 +2175,9 @@
    "num": 63,
    "title": "Biographie du Prophète Muhammad ibn Abdullah ibn Abd al-Muttalib ibn Hashim : une miséricorde pour les mondes et un exemple pour l’humanité",
    "chars": 7124,
-   "files": [],
+   "files": [
+    "fr-035"
+   ],
    "source": "https://t.me/c/3945804359/319"
   },
   {
@@ -2091,7 +2187,9 @@
    "num": 64,
    "title": "Muhammad (que la paix et les bénédictions de Dieu soient sur lui) : Le prophète que l’on ne peut ignorer",
    "chars": 7363,
-   "files": [],
+   "files": [
+    "fr-036"
+   ],
    "source": "https://t.me/c/3945804359/338"
   },
   {
@@ -2101,7 +2199,9 @@
    "num": 65,
    "title": "Il affronta les plus grandes épreuves et difficultés : il grandit orphelin, fut expulsé de sa ville, fut encerclé dans une vallée pendant trois ans, se cacha dans une grotte, perdit six de ses enfants",
    "chars": 1720,
-   "files": [],
+   "files": [
+    "fr-037"
+   ],
    "source": "https://t.me/c/3945804359/342"
   },
   {
@@ -2111,7 +2211,9 @@
    "num": 66,
    "title": "Le sentiment d’égalité entre les musulmans et la suppression des barrières sociales : ils se réunissent dans la mosquée : le riche à côté du pauvre, le gouvernant à côté du gouverné, le chef à côté du",
    "chars": 562,
-   "files": [],
+   "files": [
+    "fr-038"
+   ],
    "source": "https://t.me/c/3945804359/346"
   },
   {
@@ -2121,7 +2223,9 @@
    "num": 67,
    "title": "Dispositions concernant le retardataire dans la prière en groupe 🌿",
    "chars": 7047,
-   "files": [],
+   "files": [
+    "fr-039"
+   ],
    "source": "https://t.me/c/3945804359/349"
   },
   {
@@ -2131,7 +2235,9 @@
    "num": 68,
    "title": "Règles concernant le fidèle qui suit l’imam dans la prière en groupe et ses différentes positions 🌿",
    "chars": 3839,
-   "files": [],
+   "files": [
+    "fr-040"
+   ],
    "source": "https://t.me/c/3945804359/352"
   },
   {
@@ -2141,7 +2247,10 @@
    "num": 69,
    "title": "Questions à choix multiple sur le sujūd as-sahw 🌿",
    "chars": 7156,
-   "files": [],
+   "files": [
+    "fr-041",
+    "fr-079"
+   ],
    "source": "https://t.me/c/3945804359/358"
   },
   {
@@ -2151,7 +2260,9 @@
    "num": 70,
    "title": "Les musulmans ne croient-ils pas en Jésus ?",
    "chars": 6148,
-   "files": [],
+   "files": [
+    "fr-084"
+   ],
    "source": "https://t.me/c/3945804359/373"
   },
   {
@@ -2161,7 +2272,9 @@
    "num": 71,
    "title": "L'histoire de la Vierge Marie dans le Saint Coran : Signes et leçons éternelles 🌿",
    "chars": 5646,
-   "files": [],
+   "files": [
+    "fr-042"
+   ],
    "source": "https://t.me/c/3945804359/376"
   },
   {
@@ -2171,7 +2284,9 @@
    "num": 72,
    "title": "Le concept d'Esprit Saint en Islam : une vision monothéiste authentique 🌿",
    "chars": 4978,
-   "files": [],
+   "files": [
+    "fr-043"
+   ],
    "source": "https://t.me/c/3945804359/379"
   },
   {
@@ -2181,7 +2296,9 @@
    "num": 73,
    "title": "Conseils précieux pour le nouveau musulman",
    "chars": 4449,
-   "files": [],
+   "files": [
+    "fr-044"
+   ],
    "source": "https://t.me/c/3945804359/382"
   },
   {
@@ -2201,7 +2318,9 @@
    "num": 75,
    "title": "Prière surérogatoire (Salat at-Tatawwu’ — oração voluntária extra) 🌸🌿",
    "chars": 6712,
-   "files": [],
+   "files": [
+    "fr-045"
+   ],
    "source": "https://t.me/c/3945804359/388"
   },
   {
@@ -2211,7 +2330,9 @@
    "num": 76,
    "title": "Règles de la prière volontaire (Salat al-Nafilah) et surérogatoire : un guide exhaustif 🌿",
    "chars": 7158,
-   "files": [],
+   "files": [
+    "fr-046"
+   ],
    "source": "https://t.me/c/3945804359/391"
   },
   {
@@ -2221,7 +2342,9 @@
    "num": 77,
    "title": "Leçon : Les moments où il est interdit d’accomplir la prière 🌿",
    "chars": 5199,
-   "files": [],
+   "files": [
+    "fr-047"
+   ],
    "source": "https://t.me/c/3945804359/394"
   },
   {
@@ -2231,7 +2354,9 @@
    "num": 78,
    "title": "Règles de la prière funéraire (Salat al-Janazah) 🌸🌿",
    "chars": 4450,
-   "files": [],
+   "files": [
+    "fr-066"
+   ],
    "source": "https://t.me/c/3945804359/397"
   },
   {
@@ -2241,7 +2366,9 @@
    "num": 79,
    "title": "Règles du jeûne (Sawm)",
    "chars": 6590,
-   "files": [],
+   "files": [
+    "fr-048"
+   ],
    "source": "https://t.me/c/3945804359/400"
   },
   {
@@ -2251,7 +2378,10 @@
    "num": 80,
    "title": "Questionnaire à choix multiples sur les actes qui invalident le jeûne (Mubṭilāt Aṣ-Ṣiyām)",
    "chars": 5100,
-   "files": [],
+   "files": [
+    "fr-049",
+    "fr-050"
+   ],
    "source": "https://t.me/c/3945804359/408"
   },
   {
@@ -2261,7 +2391,9 @@
    "num": 81,
    "title": "Explication simple et complète de : la Zakat al-Fitr",
    "chars": 3530,
-   "files": [],
+   "files": [
+    "fr-051"
+   ],
    "source": "https://t.me/c/3945804359/411"
   },
   {
@@ -2271,7 +2403,9 @@
    "num": 82,
    "title": "Dispositions pour la prière de l'Eid",
    "chars": 5399,
-   "files": [],
+   "files": [
+    "fr-052"
+   ],
    "source": "https://t.me/c/3945804359/414"
   },
   {
@@ -2281,7 +2415,9 @@
    "num": 83,
    "title": "Aliments et Sacrifices dans l'Islam 🌿🌸📖",
    "chars": 7188,
-   "files": [],
+   "files": [
+    "fr-053"
+   ],
    "source": "https://t.me/c/3945804359/417"
   },
   {
@@ -2291,7 +2427,9 @@
    "num": 84,
    "title": "Chapitre sur le polythéisme : Porter des bagues, des fils et semblables pour éloigner ou prévenir les calamités 🌸🌿",
    "chars": 6847,
-   "files": [],
+   "files": [
+    "fr-054"
+   ],
    "source": "https://t.me/c/3945804359/420"
   },
   {
@@ -2301,7 +2439,9 @@
    "num": 85,
    "title": "sorcellerie et sorciers",
    "chars": 6867,
-   "files": [],
+   "files": [
+    "fr-055"
+   ],
    "source": "https://t.me/c/3945804359/423"
   },
   {
@@ -2311,7 +2451,9 @@
    "num": 86,
    "title": "Introduction à al-tatayyur",
    "chars": 4902,
-   "files": [],
+   "files": [
+    "fr-056"
+   ],
    "source": "https://t.me/c/3945804359/426"
   },
   {
@@ -2321,7 +2463,9 @@
    "num": 87,
    "title": "L’Ostentation (Ar-Riyâ’)",
    "chars": 7093,
-   "files": [],
+   "files": [
+    "fr-057"
+   ],
    "source": "https://t.me/c/3945804359/429"
   },
   {
@@ -2331,7 +2475,9 @@
    "num": 88,
    "title": "Attention à ne pas t’égarer après avoir été guidé — Un avertissement aux nouveaux musulmans au sujet des groupes égarés",
    "chars": 4998,
-   "files": [],
+   "files": [
+    "fr-058"
+   ],
    "source": "https://t.me/c/3945804359/432"
   },
   {
@@ -2341,7 +2487,9 @@
    "num": 89,
    "title": "La nation *(Ummah)* a un consensus absolu et certain qu'il n'y a pas de prophète après Muhammad *(que la paix et les bénédictions de Dieu soient sur lui)*, et toute prétention de prophétie après lui e",
    "chars": 1197,
-   "files": [],
+   "files": [
+    "fr-059"
+   ],
    "source": "https://t.me/c/3945804359/446"
   },
   {
@@ -2351,7 +2499,9 @@
    "num": 90,
    "title": "Une Leçon d'Avertissement Contre le Soufisme 🌿",
    "chars": 6624,
-   "files": [],
+   "files": [
+    "fr-060"
+   ],
    "source": "https://t.me/c/3945804359/435"
   },
   {
@@ -2361,7 +2511,9 @@
    "num": 91,
    "title": "Le véritable da’i n'informe pas seulement — il sauve des âmes, empêche des tragédies éternelles.",
    "chars": 2551,
-   "files": [],
+   "files": [
+    "fr-061"
+   ],
    "source": "https://t.me/c/3945804359/439"
   },
   {
@@ -2371,7 +2523,9 @@
    "num": 92,
    "title": "Le Sermon Final: Se préparer à la Vie Éternelle",
    "chars": 3467,
-   "files": [],
+   "files": [
+    "fr-062"
+   ],
    "source": "https://t.me/c/3945804359/442"
   }
  ],
@@ -4050,6 +4204,1124 @@
    "level": 1,
    "lesson": "sw-l1-22",
    "role": "image"
+  },
+  {
+   "id": "fr-001",
+   "name": "10.txt",
+   "size": "",
+   "bytes": 4755,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/10.txt",
+   "level": 1,
+   "lesson": "fr-l1-10",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-002",
+   "name": "11.txt",
+   "size": "",
+   "bytes": 7836,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/11.txt",
+   "level": 1,
+   "lesson": "fr-l1-11",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-003",
+   "name": "12.txt",
+   "size": "",
+   "bytes": 13123,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/12.txt",
+   "level": 1,
+   "lesson": "fr-l1-12",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-004",
+   "name": "13.txt",
+   "size": "",
+   "bytes": 8090,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/13.txt",
+   "level": 1,
+   "lesson": "fr-l1-13",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-005",
+   "name": "14.txt",
+   "size": "",
+   "bytes": 13525,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/14.txt",
+   "level": 1,
+   "lesson": "fr-l1-14",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-006",
+   "name": "16 (2).txt",
+   "size": "",
+   "bytes": 4999,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/16%20%282%29.txt",
+   "level": 1,
+   "lesson": "fr-l1-16",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-007",
+   "name": "16.txt",
+   "size": "",
+   "bytes": 4999,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/16.txt",
+   "level": 1,
+   "lesson": "fr-l1-16",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-008",
+   "name": "18.txt",
+   "size": "",
+   "bytes": 5235,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/18.txt",
+   "level": 1,
+   "lesson": "fr-l1-18",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-009",
+   "name": "19.txt",
+   "size": "",
+   "bytes": 5939,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/19.txt",
+   "level": 1,
+   "lesson": "fr-l1-19",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-010",
+   "name": "20.txt",
+   "size": "",
+   "bytes": 6516,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/20.txt",
+   "level": 1,
+   "lesson": "fr-l1-20",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-011",
+   "name": "24.txt",
+   "size": "",
+   "bytes": 7491,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/24.txt",
+   "level": 2,
+   "lesson": "fr-l2-24",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-012",
+   "name": "25.txt",
+   "size": "",
+   "bytes": 6323,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/25.txt",
+   "level": 2,
+   "lesson": "fr-l2-25",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-013",
+   "name": "33.txt",
+   "size": "",
+   "bytes": 5258,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/33.txt",
+   "level": 2,
+   "lesson": "fr-l2-33",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-014",
+   "name": "35.txt",
+   "size": "",
+   "bytes": 5219,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/35.txt",
+   "level": 2,
+   "lesson": "fr-l2-35",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-015",
+   "name": "37.txt",
+   "size": "",
+   "bytes": 6100,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/37.txt",
+   "level": 2,
+   "lesson": "fr-l2-37",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-016",
+   "name": "4.txt",
+   "size": "",
+   "bytes": 8906,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/4.txt",
+   "level": 1,
+   "lesson": "fr-l1-04",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-017",
+   "name": "41.txt",
+   "size": "",
+   "bytes": 5414,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/41.txt",
+   "level": 2,
+   "lesson": "fr-l2-41",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-018",
+   "name": "42.txt",
+   "size": "",
+   "bytes": 7202,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/42.txt",
+   "level": 2,
+   "lesson": "fr-l2-42",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-019",
+   "name": "43.txt",
+   "size": "",
+   "bytes": 5084,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/43.txt",
+   "level": 2,
+   "lesson": "fr-l2-43",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-020",
+   "name": "44.txt",
+   "size": "",
+   "bytes": 4660,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/44.txt",
+   "level": 2,
+   "lesson": "fr-l2-44",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-021",
+   "name": "45.txt",
+   "size": "",
+   "bytes": 6690,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/45.txt",
+   "level": 2,
+   "lesson": "fr-l2-45",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-022",
+   "name": "46.txt",
+   "size": "",
+   "bytes": 5483,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/46.txt",
+   "level": 2,
+   "lesson": "fr-l2-46",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-023",
+   "name": "47.txt",
+   "size": "",
+   "bytes": 8343,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/47.txt",
+   "level": 3,
+   "lesson": "fr-l3-47",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-024",
+   "name": "48.txt",
+   "size": "",
+   "bytes": 6325,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/48.txt",
+   "level": 3,
+   "lesson": "fr-l3-48",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-025",
+   "name": "49.txt",
+   "size": "",
+   "bytes": 6724,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/49.txt",
+   "level": 3,
+   "lesson": "fr-l3-49",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-026",
+   "name": "50.txt",
+   "size": "",
+   "bytes": 9952,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/50.txt",
+   "level": 3,
+   "lesson": "fr-l3-50",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-027",
+   "name": "51.txt",
+   "size": "",
+   "bytes": 11030,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/51.txt",
+   "level": 3,
+   "lesson": "fr-l3-51",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-028",
+   "name": "52.txt",
+   "size": "",
+   "bytes": 3586,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/52.txt",
+   "level": 3,
+   "lesson": "fr-l3-52",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-029",
+   "name": "53.txt",
+   "size": "",
+   "bytes": 24572,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/53.txt",
+   "level": 3,
+   "lesson": "fr-l3-53",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-030",
+   "name": "54.txt",
+   "size": "",
+   "bytes": 31229,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/54.txt",
+   "level": 3,
+   "lesson": "fr-l3-54",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-031",
+   "name": "55.txt",
+   "size": "",
+   "bytes": 6324,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/55.txt",
+   "level": 3,
+   "lesson": "fr-l3-55",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-032",
+   "name": "56.txt",
+   "size": "",
+   "bytes": 5733,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/56.txt",
+   "level": 3,
+   "lesson": "fr-l3-56",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-033",
+   "name": "59.txt",
+   "size": "",
+   "bytes": 9861,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/59.txt",
+   "level": 3,
+   "lesson": "fr-l3-59",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-034",
+   "name": "60.txt",
+   "size": "",
+   "bytes": 6750,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/60.txt",
+   "level": 3,
+   "lesson": "fr-l3-60",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-035",
+   "name": "63.txt",
+   "size": "",
+   "bytes": 7943,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/63.txt",
+   "level": 3,
+   "lesson": "fr-l3-63",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-036",
+   "name": "64.txt",
+   "size": "",
+   "bytes": 8046,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/64.txt",
+   "level": 3,
+   "lesson": "fr-l3-64",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-037",
+   "name": "65.txt",
+   "size": "",
+   "bytes": 10574,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/65.txt",
+   "level": 3,
+   "lesson": "fr-l3-65",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-038",
+   "name": "66.txt",
+   "size": "",
+   "bytes": 9714,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/66.txt",
+   "level": 3,
+   "lesson": "fr-l3-66",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-039",
+   "name": "67.txt",
+   "size": "",
+   "bytes": 7879,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/67.txt",
+   "level": 3,
+   "lesson": "fr-l3-67",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-040",
+   "name": "68.txt",
+   "size": "",
+   "bytes": 4372,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/68.txt",
+   "level": 3,
+   "lesson": "fr-l3-68",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-041",
+   "name": "69.txt",
+   "size": "",
+   "bytes": 7263,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/69.txt",
+   "level": 3,
+   "lesson": "fr-l3-69",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-042",
+   "name": "71.txt",
+   "size": "",
+   "bytes": 5921,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/71.txt",
+   "level": 4,
+   "lesson": "fr-l4-71",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-043",
+   "name": "72.txt",
+   "size": "",
+   "bytes": 5365,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/72.txt",
+   "level": 4,
+   "lesson": "fr-l4-72",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-044",
+   "name": "73.txt",
+   "size": "",
+   "bytes": 4724,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/73.txt",
+   "level": 4,
+   "lesson": "fr-l4-73",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-045",
+   "name": "75.txt",
+   "size": "",
+   "bytes": 7306,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/75.txt",
+   "level": 4,
+   "lesson": "fr-l4-75",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-046",
+   "name": "76.txt",
+   "size": "",
+   "bytes": 7843,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/76.txt",
+   "level": 4,
+   "lesson": "fr-l4-76",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-047",
+   "name": "77.txt",
+   "size": "",
+   "bytes": 6055,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/77.txt",
+   "level": 4,
+   "lesson": "fr-l4-77",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-048",
+   "name": "79.txt",
+   "size": "",
+   "bytes": 7389,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/79.txt",
+   "level": 4,
+   "lesson": "fr-l4-79",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-049",
+   "name": "80 (2).txt",
+   "size": "",
+   "bytes": 7985,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/80%20%282%29.txt",
+   "level": 4,
+   "lesson": "fr-l4-80",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-050",
+   "name": "80.txt",
+   "size": "",
+   "bytes": 7985,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/80.txt",
+   "level": 4,
+   "lesson": "fr-l4-80",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-051",
+   "name": "81.txt",
+   "size": "",
+   "bytes": 3909,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/81.txt",
+   "level": 4,
+   "lesson": "fr-l4-81",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-052",
+   "name": "82.txt",
+   "size": "",
+   "bytes": 5982,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/82.txt",
+   "level": 4,
+   "lesson": "fr-l4-82",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-053",
+   "name": "83.txt",
+   "size": "",
+   "bytes": 7587,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/83.txt",
+   "level": 4,
+   "lesson": "fr-l4-83",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-054",
+   "name": "84.txt",
+   "size": "",
+   "bytes": 7472,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/84.txt",
+   "level": 4,
+   "lesson": "fr-l4-84",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-055",
+   "name": "85.txt",
+   "size": "",
+   "bytes": 7451,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/85.txt",
+   "level": 4,
+   "lesson": "fr-l4-85",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-056",
+   "name": "86.txt",
+   "size": "",
+   "bytes": 5208,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/86.txt",
+   "level": 4,
+   "lesson": "fr-l4-86",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-057",
+   "name": "87.txt",
+   "size": "",
+   "bytes": 7750,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/87.txt",
+   "level": 4,
+   "lesson": "fr-l4-87",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-058",
+   "name": "88.txt",
+   "size": "",
+   "bytes": 5483,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/88.txt",
+   "level": 4,
+   "lesson": "fr-l4-88",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-059",
+   "name": "89.txt",
+   "size": "",
+   "bytes": 8835,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/89.txt",
+   "level": 4,
+   "lesson": "fr-l4-89",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-060",
+   "name": "90.txt",
+   "size": "",
+   "bytes": 7219,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/90.txt",
+   "level": 4,
+   "lesson": "fr-l4-90",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-061",
+   "name": "91.txt",
+   "size": "",
+   "bytes": 11813,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/91.txt",
+   "level": 4,
+   "lesson": "fr-l4-91",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-062",
+   "name": "92.txt",
+   "size": "",
+   "bytes": 3769,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/92.txt",
+   "level": 4,
+   "lesson": "fr-l4-92",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-063",
+   "name": "97.mp3",
+   "size": "",
+   "bytes": 769921,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/97.mp3",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-064",
+   "name": "Apprends la Sourate Al-Fatiha ! 🕌.mp4",
+   "size": "",
+   "bytes": 12609653,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Apprends%20la%20Sourate%20Al-Fatiha%20%21%20%F0%9F%95%8C.mp4",
+   "level": 1,
+   "lesson": "fr-l1-22",
+   "role": "lesson-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-065",
+   "name": "Comment prier deux unités (rak‘ahs) — livre illustré.pdf",
+   "size": "",
+   "bytes": 2879551,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Comment%20prier%20deux%20unit%C3%A9s%20%28rak%E2%80%98ahs%29%20%E2%80%94%20livre%20illustr%C3%A9.pdf",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-066",
+   "name": "Description de la prière funéraire.mp4",
+   "size": "",
+   "bytes": 10409491,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Description%20de%20la%20pri%C3%A8re%20fun%C3%A9raire.mp4",
+   "level": 4,
+   "lesson": "fr-l4-78",
+   "role": "lesson-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-067",
+   "name": "Dossier du quatrième niveau.pdf",
+   "size": "",
+   "bytes": 7005465,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Dossier%20du%20quatri%C3%A8me%20niveau.pdf",
+   "level": 4,
+   "lesson": null,
+   "role": "memo",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-068",
+   "name": "Enseignement de la sourate Al-Ikhlās.mp4",
+   "size": "",
+   "bytes": 3666239,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Enseignement%20de%20la%20sourate%20Al-Ikhl%C4%81s.mp4",
+   "level": 2,
+   "lesson": "fr-l2-38",
+   "role": "lesson-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-069",
+   "name": "La citadelle du musulman.pdf",
+   "size": "",
+   "bytes": 1902439,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/La%20citadelle%20du%20musulman.pdf",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-070",
+   "name": "La_signification_de_l'At_Tahiyyat_Le_témoignage_dans_la_prière_islamique.mp3",
+   "size": "",
+   "bytes": 358653,
+   "kind": "audio",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/La_signification_de_l%27At_Tahiyyat_Le_t%C3%A9moignage_dans_la_pri%C3%A8re_islamique.mp3",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-071",
+   "name": "Les Signes de la Prophétie du Prophète Muhammad .mp4",
+   "size": "",
+   "bytes": 4125722,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Les%20Signes%20de%20la%20Proph%C3%A9tie%20du%20Proph%C3%A8te%20Muhammad%20.mp4",
+   "level": 1,
+   "lesson": "fr-l1-15",
+   "role": "lesson-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-072",
+   "name": "Leçon sur la sourate Al-Falaq.mp4",
+   "size": "",
+   "bytes": 25980919,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Le%C3%A7on%20sur%20la%20sourate%20Al-Falaq.mp4",
+   "level": 2,
+   "lesson": "fr-l2-39",
+   "role": "lesson-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-073",
+   "name": "Manuel du deuxième niveau.pdf",
+   "size": "",
+   "bytes": 496050,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Manuel%20du%20deuxi%C3%A8me%20niveau.pdf",
+   "level": 2,
+   "lesson": null,
+   "role": "memo",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-074",
+   "name": "Mémorandum des cours du premier niveau.pdf",
+   "size": "",
+   "bytes": 1244655,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/M%C3%A9morandum%20des%20cours%20du%20premier%20niveau.pdf",
+   "level": 1,
+   "lesson": null,
+   "role": "memo",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-075",
+   "name": "Sahih-al-Adhkar-le-rappel-authentique-Shaykh-Al-Albani.pdf",
+   "size": "",
+   "bytes": 23403139,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/Sahih-al-Adhkar-le-rappel-authentique-Shaykh-Al-Albani.pdf",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-076",
+   "name": "« Support de cours du troisième niveau ».pdf",
+   "size": "",
+   "bytes": 1386321,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%C2%AB%20Support%20de%20cours%20du%20troisi%C3%A8me%20niveau%20%C2%BB.pdf",
+   "level": 3,
+   "lesson": null,
+   "role": "memo",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-077",
+   "name": "أسئلة الدرس 18.txt",
+   "size": "",
+   "bytes": 4531,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2018.txt",
+   "level": 1,
+   "lesson": "fr-l1-18",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-078",
+   "name": "أسئلة الدرس 56.txt",
+   "size": "",
+   "bytes": 3865,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2056.txt",
+   "level": 3,
+   "lesson": "fr-l3-56",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-079",
+   "name": "أسئلة الدرس 69.txt",
+   "size": "",
+   "bytes": 7800,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2069.txt",
+   "level": 3,
+   "lesson": "fr-l3-69",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-080",
+   "name": "أسئلة المستوى الأول.txt",
+   "size": "",
+   "bytes": 4694,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%A3%D9%88%D9%84.txt",
+   "level": 1,
+   "lesson": null,
+   "role": "questions",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-081",
+   "name": "أسئلة المستوى الثالث.txt",
+   "size": "",
+   "bytes": 11135,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB.txt",
+   "level": 3,
+   "lesson": null,
+   "role": "questions",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-082",
+   "name": "أسئلة المستوى الثاني.txt",
+   "size": "",
+   "bytes": 9462,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.txt",
+   "level": 2,
+   "lesson": null,
+   "role": "questions",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-083",
+   "name": "أسئلة المستوى الرابع.txt",
+   "size": "",
+   "bytes": 16466,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A3%D8%B3%D8%A6%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89%20%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9.txt",
+   "level": 4,
+   "lesson": null,
+   "role": "questions",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-084",
+   "name": "الدرس 70.txt",
+   "size": "",
+   "bytes": 7014,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%D8%A7%D9%84%D8%AF%D8%B1%D8%B3%2070.txt",
+   "level": 4,
+   "lesson": "fr-l4-70",
+   "role": "text-file",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-085",
+   "name": "“Aprenda a Surata Al-Káfirún facilmente! 🕌✨.mp4",
+   "size": "",
+   "bytes": 8152891,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%E2%80%9CAprenda%20a%20Surata%20Al-K%C3%A1fir%C3%BAn%20facilmente%21%20%F0%9F%95%8C%E2%9C%A8.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "fr"
+  },
+  {
+   "id": "fr-086",
+   "name": "🕌_Le_Tayammum_La_purification_sans_eau_selon_le_Prophète_Muhammad.mp4",
+   "size": "",
+   "bytes": 17242939,
+   "kind": "video",
+   "source": "",
+   "url": "https://nme-media-files.pages.dev/fr/%F0%9F%95%8C_Le_Tayammum_La_purification_sans_eau_selon_le_Proph%C3%A8te_Muhammad.mp4",
+   "level": 3,
+   "lesson": "fr-l3-56",
+   "role": "lesson-file",
+   "lang": "fr"
   }
  ],
  "stats": {
@@ -4058,7 +5330,7 @@
   "missing_lessons": [
    60
   ],
-  "files": 129,
+  "files": 215,
   "audio": 68,
   "pdf": 6,
   "txt": 57,
