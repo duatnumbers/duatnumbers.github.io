@@ -10,7 +10,9 @@
     opts=opts||{}; opts.headers=opts.headers||{};
     if(TOK) opts.headers['authorization']='Bearer '+TOK;
     if(opts.body && typeof opts.body!=='string'){opts.headers['content-type']='application/json';opts.body=JSON.stringify(opts.body);}
-    return fetch(API+path,opts).then(function(r){return r.json().then(function(j){ if(!r.ok) throw new Error(j.error&&(j.error.message||j.error)||('HTTP '+r.status)); return j;});});
+    return fetch(API+path,opts).then(function(r){return r.json().then(function(j){
+      if(r.status===401 && path!=='/api/login'){ sessionStorage.removeItem('nme.token'); TOK=null; location.reload(); }
+      if(!r.ok) throw new Error(j.error&&(j.error.message||j.error)||('HTTP '+r.status)); return j;});});
   }
   function readFile(p){return api('/api/read?path='+encodeURIComponent(p)).then(function(r){return r.text;});}
   function writeFile(p,text,message){return api('/api/write',{method:'POST',body:{path:p,text:text,message:message}});}
