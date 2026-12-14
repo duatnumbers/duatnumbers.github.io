@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدرس | منصة تعليم المسلم الجديد</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="lesson">
+<main class="wrap" id="main">
+  <section class="lessonhead">
+    <div class="crumbs" id="crumbs"></div>
+    <h1 id="ltitle" dir="auto">…</h1>
+    <div id="lmeta" class="muted"></div>
+    <div class="toolbar">
+      <button class="btn primary" id="copyBtn" type="button">نسخ النص</button>
+      <button class="btn" id="shareBtn" type="button">مشاركة</button>
+      <button class="btn" id="printBtn" type="button">طباعة</button>
+      <a class="btn" id="dlBtn" hidden href="#">تنزيل PDF</a>
+      <a class="btn ghost sm" id="lsource" href="#" target="_blank" rel="noopener">المصدر في تيليجرام</a>
+    </div>
+    <div id="sharemenu" class="sharemenu" hidden>
+      <a class="btn sm" id="waShare" href="#" target="_blank" rel="noopener">واتساب</a>
+      <a class="btn sm" id="tgShare" href="#" target="_blank" rel="noopener">تيليجرام</a>
+      <button class="btn sm" id="copyLink" type="button">نسخ الرابط</button>
+    </div>
+  </section>
+  <div id="audio"></div>
+  <article class="reader"><div class="body" id="lbody"><div class="empty">جارٍ تحميل النص…</div></div></article>
+  <section id="files"></section>
+  <nav class="pager" id="pager"></nav>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
