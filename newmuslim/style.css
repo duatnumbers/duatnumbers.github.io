@@ -203,3 +203,24 @@ body, .lbody, #lbody, .tt, .nm, .audiotitle{font-family:system-ui,-apple-system,
 .langrow .chk{margin-inline-start:auto;color:#0f6b4f;font-weight:800}
 .langrow.on{border-color:#0f6b4f;background:#f2f9f6}
 .btn.on{background:#e8f5ee;border-color:#0f6b4f;color:#0f6b4f}
+
+/* admin editor */
+.editor .edhead{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.editor .edhead h2{margin:0;font-size:18px}
+.chip{font-size:12px;padding:4px 10px;border-radius:999px;background:#eef3f1;color:#41615a;border:1px solid #d7e5e0}
+.chip.saving{background:#fff7e6;border-color:#f0d9a8;color:#8a6a1f}
+.chip.saved{background:#e8f5ee;border-color:#bfe3d1;color:#0f6b4f}
+.frow{display:flex;justify-content:space-between;align-items:baseline}
+.small{font-size:12px}
+#edText{min-height:320px;width:100%;font:inherit;line-height:1.7;padding:12px;border:1px solid #d7e5e0;border-radius:12px;resize:vertical}
+.savebar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;position:sticky;bottom:0;background:linear-gradient(to top,#fff 70%,rgba(255,255,255,.6));padding:8px 0}
+#edFiles .fileblk{border:1px solid #e3ede9;border-radius:12px;padding:10px;margin-bottom:8px;background:#fbfdfc}
+#edFiles .fileblk .nm{display:flex;align-items:center;gap:8px;font-weight:600;margin-bottom:6px}
+#edFiles .fileblk .badge{font-size:11px;padding:2px 8px;border-radius:999px;background:#eef3f1;color:#41615a}
+#edFiles .finputs{display:flex;gap:8px;flex-wrap:wrap}
+#edFiles input{flex:1;min-width:150px;padding:8px;border:1px solid #d7e5e0;border-radius:10px;font:inherit}
+#edFiles .fbtns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.addfile{margin-top:10px;border-top:1px dashed #d7e5e0;padding-top:10px}
+.addrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.addrow input,.addrow select{padding:8px;border:1px solid #d7e5e0;border-radius:10px;font:inherit}
+@media(max-width:520px){#edText{min-height:260px}.savebar{position:static}}
