@@ -17,7 +17,12 @@
       if(r.status===401 && path!=='/api/login'){ sessionStorage.removeItem('nme.token'); TOK=null; location.reload(); }
       if(!r.ok) throw new Error(j.error&&(j.error.message||j.error)||('HTTP '+r.status)); return j;});});
   }
-  function readFile(p){return api('/api/read?path='+encodeURIComponent(p)).then(function(r){return r.text;});}
+  var SITE='https://duatnumbers.github.io/newmuslim/';
+  function readFile(p){
+    return fetch(SITE+p+(p.indexOf('?')<0?'?':'&')+'t='+Date.now(),{cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.text(); })
+      .catch(function(){ return api('/api/read?path='+encodeURIComponent(p)).then(function(r){return r.text;}); });
+  }
   function writeFile(p,text,message){return api('/api/write',{method:'POST',body:{path:p,text:text,message:message}});}
 
   function loadAll(){
