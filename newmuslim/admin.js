@@ -436,6 +436,7 @@
   $('#attachBtn').addEventListener('click',attachToLesson);
   $('#newLevel').addEventListener('click',newLevel);
   $('#saveLangs').addEventListener('click',saveLangs);
+  var _alb=document.getElementById('addLangBtn'); if(_alb) _alb.addEventListener('click',addLanguage);
   $('#fileScope').addEventListener('change',renderFiles);
   $('#upBtn').addEventListener('click',uploadFile);
   if(TOK) showApp();
