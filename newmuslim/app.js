@@ -29,6 +29,21 @@
     return t;
   }
 
+  function saveFile(url,name){
+    toast('بدأ التنزيل…');
+    fetch(url,{mode:'cors'}).then(function(r){ if(!r.ok) throw new Error('http'); return r.blob(); })
+      .then(function(b){
+        var a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=name||'file';
+        document.body.appendChild(a); a.click(); document.body.removeChild(a);
+        setTimeout(function(){URL.revokeObjectURL(a.href);},8000);
+      }).catch(function(){ window.open(url,'_blank'); });
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest?e.target.closest('[data-dl]'):null;
+    if(!el) return;
+    e.preventDefault(); saveFile(el.getAttribute('data-dl'), el.getAttribute('data-name')||'');
+  });
+
   /* ---------- shared header/footer ---------- */
   function mountChrome(active){
     var bar=document.createElement('div'); bar.className='topbar';
@@ -146,7 +161,7 @@
         ab.innerHTML=audio.map(function(f){
           if(f.url) return '<div class="card pad" style="margin-bottom:10px"><div class="muted">'+esc(f.name)+'</div>'+
             '<audio class="audio" controls preload="none" src="'+esc(f.url)+'"></audio>'+
-            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" download>تنزيل التسجيل</a></div>';
+            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.name)+'">تنزيل التسجيل</a></div>';
           return '<div class="card pad" style="margin-bottom:10px"><div class="muted">'+esc(f.name)+'</div>'+
             '<div class="notice">التسجيل موجود في المصدر ولم يُنسخ إلى المنصة بعد. '+
             '<a href="'+esc(f.source)+'" target="_blank" rel="noopener">فتح في تيليجرام</a></div></div>';
@@ -159,7 +174,7 @@
         var vh=vids.map(function(f){
           return '<div class="card pad" style="margin-bottom:10px"><div class="muted" dir="auto">'+esc(f.name)+'</div>'+
             '<video class="audio" controls preload="none" playsinline src="'+esc(f.url)+'"></video>'+
-            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" download>تنزيل الفيديو</a></div>';
+            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.name)+'">تنزيل الفيديو</a></div>';
         }).join('');
         fb.innerHTML='<h2>المرفقات</h2>'+vh+'<ul class="files">'+rest.map(function(f){
           var has=f.url;
@@ -170,7 +185,7 @@
           var open=(f.kind==='pdf'||f.kind==='image')?('<a class="btn sm" href="'+esc(f.url)+'" target="_blank" rel="noopener">فتح</a>'):'';
           return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'FILE')+'</span>'+
             '<span class="fn"><span class="nm" dir="auto">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
-            open+'<a class="btn sm primary" href="'+esc(f.url)+'" download>تنزيل</a></li>';
+            open+'<a class="btn sm primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.name)+'">تنزيل</a></li>';
         }).join('')+'</ul>';
       } else fb.innerHTML='';
       $('#pager').innerHTML=
