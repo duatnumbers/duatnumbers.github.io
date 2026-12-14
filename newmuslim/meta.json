@@ -836,7 +836,8 @@
    "files": [
     "m014",
     "f137",
-    "fmxngvnzc"
+    "fmxngvnzc",
+    "sw-umxngxvnt"
    ],
    "source": "https://t.me/swahiligroup/98"
   },
@@ -9789,10 +9790,23 @@
    "bytes": 44,
    "kind": "txt",
    "source": "",
-   "url": "files/sw/mxngvmnk-device-upload-test.txt",
+   "url": "https://nme-api.pages.dev/api/file/newmuslim/files/sw/mxngvmnk-device-upload-test.txt",
    "role": "upload",
    "level": 1,
    "lesson": "sw-l1-22",
+   "lang": "sw"
+  },
+  {
+   "id": "sw-umxngxvnt",
+   "name": "final-upload-test.txt",
+   "size": "",
+   "bytes": 34,
+   "kind": "txt",
+   "source": "",
+   "url": "https://nme-api.pages.dev/api/file/newmuslim/files/sw/mxngxthg-final-upload-test.txt",
+   "level": 1,
+   "lesson": "sw-l1-22",
+   "role": "lesson-file",
    "lang": "sw"
   }
  ],
