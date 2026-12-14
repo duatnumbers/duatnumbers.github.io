@@ -9,8 +9,10 @@
   function qp(k){ return new URLSearchParams(location.search).get(k); }
 
   var DATA_API='https://nme-api.pages.dev/api/data/';
+  var APIFAIL=(location.search.indexOf('apifail=1')>=0);
   function dataJson(name){
-    return fetch(DATA_API+name,{cache:'no-store'}).then(function(r){
+    var u=DATA_API+name+(APIFAIL?'?down=1':'');
+    return fetch(u,{cache:'no-store'}).then(function(r){
       if(!r.ok) throw new Error('api '+r.status);
       return r.json();
     }).catch(function(){
