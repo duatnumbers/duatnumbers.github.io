@@ -165,9 +165,15 @@
     META.lessons.sort(function(a,b){return order.indexOf(a.id)-order.indexOf(b.id);});
     writeFile('meta.json',JSON.stringify(META,null,1),'reorder lessons').then(function(){ msg('#levelMsg','تم حفظ الترتيب',true); }).catch(function(e){msg('#levelMsg','خطأ: '+e.message);});
   }
+
+  function edState(txt,cls){ var el=$('#edState'); if(!el) return; el.textContent=txt; el.className='chip'+(cls?(' '+cls):''); }
+  function edCount(){ var t=$('#edText'); if(!t) return; var c=$('#edCount'); if(c) c.textContent=(t.value.length).toLocaleString('en-US')+' حرف'; t.style.height='auto'; t.style.height=Math.max(320,t.scrollHeight+4)+'px'; }
   function openLesson(id){
     var m=lessonMeta(id); if(!m) return;
     state.lesson=id; $('#editor').hidden=false; $('#edTitle').textContent='تعديل: '+m.title;
+    $('#edName').value=m.title||'';
+    $('#edText').value=(bundle(m.lang,m.level)||{})[id]?(bundle(m.lang,m.level)[id].text||''):'';
+    edState('جاهز'); edCount(); renderEditorFiles(m);
     var bar=$('#moveBar');
     if(!bar){
       bar=document.createElement('div'); bar.id='moveBar'; bar.className='row'; bar.style.margin='0 0 10px';
@@ -190,6 +196,7 @@
     var title=$('#edName').value.trim()||m.title, text=$('#edText').value;
     bundle(m.lang,m.level)[id]={title:title,text:text};
     m.title=title; m.chars=text.length;
+    edState('جارٍ الحفظ…','saving'); edCount();
     var chain=writeFile('lessons-'+m.lang+'-l'+m.level+'.json',JSON.stringify(bundle(m.lang,m.level)),'update lesson '+id)
       .then(function(){return writeFile('meta.json',JSON.stringify(META,null,1),'update meta '+id);});
     chain.then(function(){return readFile('search-index.json').then(function(t){
@@ -198,7 +205,8 @@
         if(found){found.title=title;found.text=text.slice(0,20000);}
         return writeFile('search-index.json',JSON.stringify(idx),'update search '+id);
       });}).then(function(){
-        msg('#lessonMsg','تم الحفظ والنشر. الصفحة تتحدّث خلال دقيقة تقريبًا.',true);
+        edState('تم الحفظ','saved');
+        msg('#lessonMsg','تم الحفظ — التعديل ظاهر على الموقع فورًا.',true);
         renderLessons();
       }).catch(function(e){msg('#lessonMsg','خطأ: '+e.message);});
   }
@@ -213,6 +221,78 @@
       .then(function(){return writeFile('meta.json',JSON.stringify(META,null,1),'add lesson meta');})
       .then(function(){ msg('#lessonMsg','أُضيف درس جديد. عدّل عنوانه ونصه ثم احفظ.',true); renderLessons(); openLesson(id); })
       .catch(function(e){msg('#lessonMsg','خطأ: '+e.message);});
+  }
+
+  /* ---------- lesson files inside the editor ---------- */
+  function fileKind(name){
+    var n=(name||'').toLowerCase();
+    if(/\.(mp3|m4a|ogg|wav|opus)$/.test(n)) return 'audio';
+    if(/\.(mp4|mov|webm)$/.test(n)) return 'video';
+    if(/\.pdf$/.test(n)) return 'pdf';
+    if(/\.txt$/.test(n)) return 'txt';
+    if(/\.(jpg|jpeg|png|webp)$/.test(n)) return 'image';
+    return 'file';
+  }
+  var KIND_AR={audio:'صوت',video:'فيديو',pdf:'PDF',txt:'نص',image:'صورة',file:'ملف'};
+  function renderEditorFiles(m){
+    var box=$('#edFiles'); if(!box) return; box.innerHTML='';
+    var fs=(m.files||[]).map(function(id){return (META.files||[]).filter(function(f){return f.id===id;})[0];}).filter(Boolean);
+    if(!fs.length){ box.innerHTML='<div class="muted small">لا ملفات مرتبطة بهذا الدرس بعد.</div>'; return; }
+    fs.forEach(function(f){
+      var d=document.createElement('div'); d.className='fileblk';
+      d.innerHTML='<div class="nm"><span class="badge">'+(KIND_AR[f.kind]||'ملف')+'</span><span dir="auto">'+esc(f.name||'')+'</span></div>'+
+        '<div class="finputs"><input class="fname" value="'+esc(f.name||'')+'" placeholder="اسم الملف" style="direction:auto">'+
+        '<input class="furl" value="'+esc(f.url||'')+'" placeholder="اللينك" style="direction:ltr"></div>'+
+        '<div class="fbtns">'+
+          (f.url?'<a class="btn sm" target="_blank" href="'+esc(f.url)+'">فتح</a>':'')+
+          '<button class="btn sm" data-fsave="'+esc(f.id)+'">حفظ التعديل</button>'+
+          '<label class="btn sm" style="cursor:pointer">استبدال بالرفع<input type="file" data-frep="'+esc(f.id)+'" hidden></label>'+
+          '<button class="btn sm" data-fdel="'+esc(f.id)+'" style="color:#b3261e">حذف الملف</button>'+
+        '</div>';
+      box.appendChild(d);
+      d.querySelector('[data-fsave]').addEventListener('click',function(){
+        var nm=d.querySelector('.fname').value.trim(), u=d.querySelector('.furl').value.trim();
+        if(u && !/^https?:\/\//.test(u)){ msg('#lessonMsg','اللينك لازم يبدأ بـ https://'); return; }
+        if(nm) f.name=nm;
+        if(u) f.url=u;
+        edState('جارٍ الحفظ…','saving');
+        writeFile('meta.json',JSON.stringify(META,null,1),'edit file '+f.id).then(function(){
+          edState('تم الحفظ','saved'); msg('#lessonMsg','تم حفظ تعديل الملف — ظاهر على الموقع فورًا.',true); renderEditorFiles(m);
+        }).catch(function(e){ edState('خطأ'); msg('#lessonMsg','خطأ: '+e.message); });
+      });
+      d.querySelector('[data-fdel]').addEventListener('click',function(){
+        var b=d.querySelector('[data-fdel]');
+        if(b.getAttribute('data-armed')!=='1'){ b.setAttribute('data-armed','1'); b.textContent='تأكيد الحذف'; setTimeout(function(){ b.removeAttribute('data-armed'); b.textContent='حذف الملف'; },4000); return; }
+        m.files=(m.files||[]).filter(function(x){return x!==f.id;});
+        META.files=(META.files||[]).filter(function(x){return x.id!==f.id;});
+        edState('جارٍ الحفظ…','saving');
+        writeFile('meta.json',JSON.stringify(META,null,1),'delete file '+f.id).then(function(){
+          edState('تم الحفظ','saved'); msg('#lessonMsg','تم حذف الملف من الدرس — اختفى من الموقع فورًا.',true); renderEditorFiles(m);
+        }).catch(function(e){ edState('خطأ'); msg('#lessonMsg','خطأ: '+e.message); });
+      });
+      var rep=d.querySelector('[data-frep]');
+      rep.addEventListener('change',function(){ if(rep.files&&rep.files[0]) uploadLessonFile(m,rep.files[0],f); });
+    });
+  }
+  function b64(file){ return new Promise(function(res,rej){ var r=new FileReader(); r.onload=function(){ res(String(r.result).split(',')[1]); }; r.onerror=rej; r.readAsDataURL(file); }); }
+  function safeName(n){ return (n||'file').replace(/[^\w.\-\u0600-\u06FF]+/g,'_').slice(-80); }
+  function uploadLessonFile(m, file, replaceOf){
+    edState('جارٍ الرفع…','saving');
+    b64(file).then(function(data){
+      var path='files/'+m.lang+'/'+Date.now().toString(36)+'-'+safeName(file.name);
+      return api('/api/upload',{method:'POST',body:{path:path,base64:data,message:'upload '+path}}).then(function(r){
+        var url='https://nme-api.pages.dev/api/file/newmuslim/'+path;
+        if(replaceOf){ replaceOf.url=url; replaceOf.name=file.name; replaceOf.kind=fileKind(file.name); }
+        else{
+          var id=m.lang+'-u'+Date.now().toString(36);
+          META.files.push({id:id,name:file.name,size:'',bytes:file.size,kind:fileKind(file.name),source:'',url:url,level:m.level,lesson:m.id,role:'lesson-file',lang:m.lang});
+          m.files=(m.files||[]).concat([id]);
+        }
+        return writeFile('meta.json',JSON.stringify(META,null,1),'upload file to '+m.id);
+      });
+    }).then(function(){
+      edState('تم الحفظ','saved'); msg('#lessonMsg', replaceOf?'تم استبدال الملف — ظاهر على الموقع فورًا.':'تمت إضافة الملف — ظاهر على الموقع فورًا.',true); renderEditorFiles(m);
+    }).catch(function(e){ edState('خطأ'); msg('#lessonMsg','خطأ في الرفع: '+e.message); });
   }
   function moveLessonToLevel(){
     var id=state.lesson, m=lessonMeta(id); if(!m) return;
@@ -471,6 +551,22 @@
   $('#saveLesson').addEventListener('click',saveLesson);
   $('#deleteLesson').addEventListener('click',deleteLesson);
   $('#cancelLesson').addEventListener('click',function(){ $('#editor').hidden=true; });
+  var _lb=document.getElementById('linkAddBtn');
+  if(_lb) _lb.addEventListener('click',function(){
+    var m=lessonMeta(state.lesson); if(!m) return;
+    var u=(document.getElementById('edLinkUrl').value||'').trim(), nm=(document.getElementById('edLinkName').value||'').trim(), k=document.getElementById('edLinkKind').value;
+    if(!/^https?:\/\//.test(u)){ msg('#lessonMsg','اللينك لازم يبدأ بـ https://'); return; }
+    var id=m.lang+'-l'+Date.now().toString(36);
+    META.files.push({id:id,name:nm||(u.split('/').pop()||'ملف'),size:'',bytes:0,kind:k,source:'',url:u,level:m.level,lesson:m.id,role:'lesson-file',lang:m.lang});
+    m.files=(m.files||[]).concat([id]);
+    edState('جارٍ الحفظ…','saving');
+    writeFile('meta.json',JSON.stringify(META,null,1),'add link file '+m.id).then(function(){
+      edState('تم الحفظ','saved'); document.getElementById('edLinkUrl').value=''; document.getElementById('edLinkName').value='';
+      msg('#lessonMsg','تمت إضافة الملف باللينك — ظاهر على الموقع فورًا.',true); renderEditorFiles(m);
+    }).catch(function(e){ edState('خطأ'); msg('#lessonMsg','خطأ: '+e.message); });
+  });
+  var _et=document.getElementById('edText');
+  if(_et){ _et.addEventListener('input',function(){ edCount(); edState('تعديلات غير محفوظة'); }); }
   $('#saveLevels').addEventListener('click',saveLevels);
   $('#attachBtn').addEventListener('click',attachToLesson);
   $('#newLevel').addEventListener('click',newLevel);
