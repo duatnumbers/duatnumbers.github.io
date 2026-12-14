@@ -129,7 +129,7 @@
       });
       var st=$('#cstats'); if(st) st.textContent=levels.length+' مستويات · '+
         (m.lessons||[]).filter(function(x){return x.lang===lang;}).length+' درسًا · '+
-        (m.files||[]).filter(function(f){return f.url;}).length+' ملفًا منسوخًا محليًا';
+        (m.files||[]).filter(function(f){return f.url && (f.lang||'sw')===lang;}).length+' ملفًا مستضافًا على المنصة';
     }).catch(function(e){ $('#levels').innerHTML='<div class="empty">تعذّر تحميل الفهرس: '+esc(e.message)+'</div>'; });
   }
 
