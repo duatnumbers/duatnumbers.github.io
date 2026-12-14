@@ -46,42 +46,14 @@
 </header>
 
 <main class="wrap">
-  <!-- 1. first-run setup -->
-  <section id="setup" class="panel hidden">
-    <h2>إعداد أول مرة</h2>
-    <p class="muted">هتحتاج توكن GitHub بصلاحية الكتابة على محتوى ريبو الموقع بس (Contents: Read and write). التوكن بيتخزن في المتصفح ده لوحده ومش بيتبعت لأي حد.</p>
-    <div class="row">
-      <div>
-        <label for="suPw">كلمة السر الجديدة (٨ حروف على الأقل)</label>
-        <input id="suPw" type="password" autocomplete="new-password">
-      </div>
-      <div>
-        <label for="suPw2">تأكيد كلمة السر</label>
-        <input id="suPw2" type="password" autocomplete="new-password">
-      </div>
-    </div>
-    <label for="suToken">توكن GitHub</label>
-    <input id="suToken" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false">
-    <div style="margin-top:14px"><button id="suBtn" class="btn btn-primary">حفظ الإعداد وفتح اللوحة</button></div>
-    <div id="suMsg" class="msg"></div>
-  </section>
-
   <!-- 2. login -->
   <section id="login" class="panel hidden">
     <h2>تسجيل الدخول</h2>
-    <label for="pw">كلمة السر</label>
+    <p class="muted">باسورد واحد بس.</p>
+    <label for="pw">الباسورد</label>
     <input id="pw" type="password" autocomplete="current-password">
     <div style="margin-top:14px"><button id="pwBtn" class="btn btn-primary">دخول</button></div>
     <div id="pwMsg" class="msg"></div>
-  </section>
-
-  <!-- 3. token missing -->
-  <section id="tokenBox" class="panel hidden">
-    <h2>توكن GitHub</h2>
-    <p class="muted">التوكن مش محفوظ في المتصفح ده. الصقه هنا (صلاحية الكتابة على محتوى الريبو بس).</p>
-    <input id="tk" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false">
-    <div style="margin-top:14px"><button id="tkBtn" class="btn btn-primary">حفظ وفتح اللوحة</button></div>
-    <div id="tkMsg" class="msg"></div>
   </section>
 
   <!-- 4. editor -->
@@ -134,14 +106,13 @@
     </form>
 
     <div style="margin-top:22px;border-top:1px solid var(--line);padding-top:14px">
-      <button id="pwChangeBtn" class="btn btn-ghost">تغيير كلمة السر</button>
       <button id="logoutBtn" class="btn btn-ghost">خروج</button>
-      <span class="muted" style="margin-inline-start:8px">التوكن محفوظ في المتصفح ده بس.</span>
+      <span class="muted" style="margin-inline-start:8px">لو نسيت الباسورد كلّم الإنستنكت.</span>
     </div>
   </section>
 </main>
 
-<footer class="site-footer"><div class="wrap"><p class="muted">التعديلات بتتحفظ في الريبو مباشرة وتظهر لكل الزوار بعد تحديث الموقع (حوالي دقيقة).</p></div></footer>
+<footer class="site-footer"><div class="wrap"><p class="muted">التعديلات بتتحفظ على الموقع مباشرة وتظهر لكل الزوار بعد تحديث الصفحة (حوالي دقيقة).</p></div></footer>
 <script src="assets/admin.js"></script>
 </body>
 </html>
