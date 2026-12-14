@@ -158,3 +158,12 @@ footer.site{border-top:1px solid var(--gray-2);margin-top:40px;padding:22px 0 40
 .btn.big{min-height:56px;font-size:17px;font-weight:800;padding:12px 22px;border-radius:14px;flex:1}
 .mainacts{display:flex;gap:10px;margin:6px 0 18px}
 @media(min-width:700px){.mainacts .btn.big{flex:0 0 auto;min-width:220px}}
+
+html,body{max-width:100%;overflow-x:hidden}
+.lessonlist li a{min-width:0}
+.lessonlist .tt{min-width:0;overflow-wrap:anywhere}
+.lessonlist .meta{min-width:0}
+.level>summary{min-width:0}
+.level>summary span{min-width:0;overflow-wrap:anywhere}
+.searchbar{min-width:0}
+.searchbar input{min-width:0}
