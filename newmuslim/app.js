@@ -422,14 +422,15 @@
           extras=(m.files||[]).filter(function(f){return f.kind==='audio'&&f.url&&(f.lang||'sw')===lang&&!used[f.id];});
         }
         if(!rows.length && !extras.length) return;
-        var h='<section class="card" style="margin-bottom:16px"><div class="subhead" style="padding:16px 18px 6px"><span>'+esc(lv.title)+' — '+rows.length+' تسجيلًا</span><span class="line"></span></div><ul class="files" style="padding:0 14px 14px">';
+        var head=rows.length? (esc(lv.title)+' — '+rows.length+' تسجيلًا') : (extras.length? (esc(lv.title)) : esc(lv.title));
+        var h='<section class="card" style="margin-bottom:16px"><div class="subhead" style="padding:16px 18px 6px"><span>'+head+'</span><span class="line"></span></div>'+(rows.length?'<ul class="files" style="padding:0 14px 14px">':'');
         rows.forEach(function(r){
           h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(r.l.num+'. ')+esc(r.l.title)+'</span>'+
              '<span class="mt">'+esc(r.f.label||'')+(r.f.bytes?' · '+fmtBytes(r.f.bytes):'')+'</span>'+
              '<audio class="audio" controls preload="none" src="'+esc(r.f.url)+'"></audio></span>'+
              '<a class="btn sm primary" href="'+esc(r.f.url)+'" data-dl="'+esc(r.f.url)+'" data-name="'+esc(r.f.file_name||'audio.mp3')+'">تنزيل</a></li>';
         });
-        h+='</ul>';
+        h+=(rows.length?'</ul>':'');
         if(extras.length){
           h+='<div class="subhead" style="padding:6px 18px 6px"><span>تسجيلات إضافية — '+extras.length+'</span><span class="line"></span></div><ul class="files" style="padding:0 14px 14px">';
           extras.forEach(function(f){
