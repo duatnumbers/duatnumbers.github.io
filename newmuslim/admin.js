@@ -225,6 +225,11 @@
   }
 
   /* ---------- lesson files inside the editor ---------- */
+  function absFileUrl(u){
+    if(!u) return u;
+    if(/^https?:\/\//.test(u)) return u;
+    return 'https://nme-api.pages.dev/api/file/newmuslim/'+u.replace(/^\/+/,'');
+  }
   function fileKind(name){
     var n=(name||'').toLowerCase();
     if(/\.(mp3|m4a|ogg|wav|opus)$/.test(n)) return 'audio';
@@ -240,6 +245,7 @@
     var fs=(m.files||[]).map(function(id){return (META.files||[]).filter(function(f){return f.id===id;})[0];}).filter(Boolean);
     if(!fs.length){ box.innerHTML='<div class="muted small">لا ملفات مرتبطة بهذا الدرس بعد.</div>'; return; }
     fs.forEach(function(f){
+      if(f.url && !/^https?:\/\//.test(f.url)) f.url=absFileUrl(f.url);
       var d=document.createElement('div'); d.className='fileblk';
       d.innerHTML='<div class="nm"><span class="badge">'+(KIND_AR[f.kind]||'ملف')+'</span><span dir="'+dirOf(f.name)+'">'+esc(f.name||'')+'</span></div>'+
         '<div class="finputs"><input class="fname" dir="'+dirOf(f.name)+'" value="'+esc(f.name||'')+'" placeholder="اسم الملف" style="text-align:'+(dirOf(f.name)==='rtl'?'right':'left')+'">'+
@@ -569,7 +575,13 @@
   var _et=document.getElementById('edText');
   if(_et){ _et.addEventListener('input',function(){ edCount(); edState('تعديلات غير محفوظة'); }); }
   $('#saveLevels').addEventListener('click',saveLevels);
-  $('#attachBtn').addEventListener('click',attachToLesson);
+  var _attBtn=document.getElementById('attachBtn');
+  if(_attBtn) _attBtn.addEventListener('click',function(){
+    var inp=document.getElementById('edFile'); var m=lessonMeta(state.lesson); if(!m){ msg('#lessonMsg','افتح درسًا أولًا'); return; }
+    if(!inp.files||!inp.files[0]){ msg('#lessonMsg','اختر ملفًا أولًا'); return; }
+    if(inp.files[0].size>45*1024*1024){ msg('#lessonMsg','الحد 45 ميجا للملف الواحد'); return; }
+    uploadLessonFile(m,inp.files[0],null);
+  });
   $('#newLevel').addEventListener('click',newLevel);
   $('#saveLangs').addEventListener('click',saveLangs);
   var _alb=document.getElementById('addLangBtn'); if(_alb) _alb.addEventListener('click',addLanguage);
