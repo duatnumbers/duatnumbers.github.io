@@ -2,7 +2,10 @@
   'use strict';
   var API='https://nme-api.pages.dev';
   var TOK=sessionStorage.getItem('nme.token');
-  var META=null, BUNDLES={}, state={level:1, lesson:null};
+  var META=null, BUNDLES={}, state={level:1, lesson:null, lang:'sw'};
+  function bkey(l,n){return l+'-'+n;}
+  function bundle(l,n){return BUNDLES[bkey(l,n)];}
+  function langLevels(l){return (META.levels||[]).filter(function(x){return x.lang===l;});}
   function $(s){return document.querySelector(s);}
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function msg(el,text,ok){var m=$(el);m.textContent=text;m.className='msg '+(ok?'ok':'err');setTimeout(function(){m.className='msg';},6000);}
@@ -20,18 +23,23 @@
   function loadAll(){
     return readFile('meta.json').then(function(t){
       META=JSON.parse(t);
-      var lv=META.levels.filter(function(l){return l.lang==='sw';});
-      var ps=lv.map(function(l){return readFile('lessons-sw-l'+l.num+'.json').then(function(x){BUNDLES[l.num]=JSON.parse(x);});});
+      var lv=(META.levels||[]).slice();
+      var ps=lv.map(function(l){return readFile('lessons-'+l.lang+'-l'+l.num+'.json').then(function(x){BUNDLES[bkey(l.lang,l.num)]=JSON.parse(x);}).catch(function(){});});
       return Promise.all(ps);
     });
   }
 
   /* ---------- lessons ---------- */
   function lessonMeta(id){return (META.lessons||[]).filter(function(l){return l.id===id;})[0];}
-  function levelObj(num){return (META.levels||[]).filter(function(l){return l.num===num;})[0];}
+  function levelObj(num){return (META.levels||[]).filter(function(l){return l.num===num&&l.lang===state.lang;})[0];}
+  function renderLangSelect(){
+    var s=$('#langSel'); if(!s) return; s.innerHTML='';
+    (META.languages||[]).forEach(function(l){ var o=document.createElement('option'); o.value=l.id; o.textContent=l.name+(l.enabled?'':' (مقفولة)'); s.appendChild(o); });
+    s.value=state.lang;
+  }
   function renderLevelSelect(){
     var s=$('#levelSel'); s.innerHTML='';
-    META.levels.filter(function(l){return l.lang==='sw';}).sort(function(a,b){return a.order-b.order;}).forEach(function(l){
+    langLevels(state.lang).sort(function(a,b){return a.order-b.order;}).forEach(function(l){
       var o=document.createElement('option'); o.value=l.num; o.textContent=l.title+' ('+l.lessons.length+' درسًا)'; s.appendChild(o);
     });
     s.value=state.level;
@@ -78,15 +86,15 @@
   function openLesson(id){
     var m=lessonMeta(id); if(!m) return;
     state.lesson=id; $('#editor').hidden=false; $('#edTitle').textContent='تعديل: '+m.title;
-    $('#edName').value=m.title; $('#edText').value=(BUNDLES[m.level]||{})[id]?BUNDLES[m.level][id].text:'';
+    $('#edName').value=m.title; $('#edText').value=(bundle(m.lang,m.level)||{})[id]?bundle(m.lang,m.level)[id].text:'';
     $('#editor').scrollIntoView({behavior:'smooth',block:'start'});
   }
   function saveLesson(){
     var id=state.lesson; var m=lessonMeta(id); if(!m) return;
     var title=$('#edName').value.trim()||m.title, text=$('#edText').value;
-    BUNDLES[m.level][id]={title:title,text:text};
+    bundle(m.lang,m.level)[id]={title:title,text:text};
     m.title=title; m.chars=text.length;
-    var chain=writeFile('lessons-sw-l'+m.level+'.json',JSON.stringify(BUNDLES[m.level]),'update lesson '+id)
+    var chain=writeFile('lessons-'+m.lang+'-l'+m.level+'.json',JSON.stringify(bundle(m.lang,m.level)),'update lesson '+id)
       .then(function(){return writeFile('meta.json',JSON.stringify(META,null,1),'update meta '+id);});
     chain.then(function(){return readFile('search-index.json').then(function(t){
         var idx=JSON.parse(t);
@@ -101,11 +109,11 @@
   function newLesson(){
     var lv=levelObj(state.level);
     var maxNum=0; META.lessons.forEach(function(l){ if(l.num>maxNum) maxNum=l.num; });
-    var num=maxNum+1, id='sw-l'+lv.num+'-'+String(num).padStart(2,'0');
-    BUNDLES[lv.num][id]={title:'درس جديد '+num,text:''};
-    META.lessons.push({id:id,lang:'sw',level:lv.num,num:num,title:'درس جديد '+num,chars:0,files:[],source:''});
+    var num=maxNum+1, id=state.lang+'-l'+lv.num+'-'+String(num).padStart(2,'0');
+    bundle(state.lang,lv.num)[id]={title:'درس جديد '+num,text:''};
+    META.lessons.push({id:id,lang:state.lang,level:lv.num,num:num,title:'درس جديد '+num,chars:0,files:[],source:''});
     lv.lessons.push(id);
-    writeFile('lessons-sw-l'+lv.num+'.json',JSON.stringify(BUNDLES[lv.num]),'add lesson '+id)
+    writeFile('lessons-'+state.lang+'-l'+lv.num+'.json',JSON.stringify(bundle(state.lang,lv.num)),'add lesson '+id)
       .then(function(){return writeFile('meta.json',JSON.stringify(META,null,1),'add lesson meta');})
       .then(function(){ msg('#lessonMsg','أُضيف درس جديد. عدّل عنوانه ونصه ثم احفظ.',true); renderLessons(); openLesson(id); })
       .catch(function(e){msg('#lessonMsg','خطأ: '+e.message);});
@@ -113,10 +121,10 @@
   function deleteLesson(){
     var id=state.lesson; var m=lessonMeta(id); if(!m) return;
     if(!confirm('حذف الدرس «'+m.title+'» نهائيًا؟')) return;
-    delete BUNDLES[m.level][id];
+    delete bundle(m.lang,m.level)[id];
     META.lessons=META.lessons.filter(function(l){return l.id!==id;});
     var lv=levelObj(m.level); lv.lessons=lv.lessons.filter(function(x){return x!==id;});
-    writeFile('lessons-sw-l'+m.level+'.json',JSON.stringify(BUNDLES[m.level]),'delete lesson '+id)
+    writeFile('lessons-'+m.lang+'-l'+m.level+'.json',JSON.stringify(bundle(m.lang,m.level)),'delete lesson '+id)
       .then(function(){return writeFile('meta.json',JSON.stringify(META,null,1),'delete lesson meta');})
       .then(function(){ $('#editor').hidden=true; msg('#lessonMsg','تم حذف الدرس.',true); renderLessons(); })
       .catch(function(e){msg('#lessonMsg','خطأ: '+e.message);});
@@ -125,7 +133,7 @@
   /* ---------- levels ---------- */
   function renderLevels(){
     var box=$('#levelList'); box.innerHTML='';
-    META.levels.sort(function(a,b){return a.order-b.order;}).forEach(function(l){
+    langLevels(state.lang).sort(function(a,b){return a.order-b.order;}).forEach(function(l){
       var d=document.createElement('div'); d.className='row'; d.draggable=true; d.dataset.num=l.num;
       d.innerHTML='<span class="drag">⋮⋮</span><span class="g"><input type="text" data-name="'+l.num+'" value="'+esc(l.title)+'" style="direction:auto"></span>'+
         '<span class="mt">'+l.lessons.length+' درسًا</span>';
@@ -156,7 +164,7 @@
   /* ---------- files ---------- */
   function renderFileScope(){
     var s=$('#fileScope'); s.innerHTML='';
-    META.levels.filter(function(l){return l.lang==='sw';}).forEach(function(l){
+    langLevels(state.lang).forEach(function(l){
       var g=document.createElement('optgroup'); g.label=l.title;
       var o=document.createElement('option'); o.value='level:'+l.num; o.textContent='— مذكرات/أسئلة '+l.title; g.appendChild(o);
       l.lessons.forEach(function(id){ var m=lessonMeta(id); if(!m)return;
@@ -266,6 +274,7 @@
     });
   });
   $('#levelSel').addEventListener('change',function(){ state.level=+this.value; $('#editor').hidden=true; renderLessons(); });
+  var lsEl=$('#langSel'); if(lsEl) lsEl.addEventListener('change',function(){ state.lang=this.value; var lv=langLevels(state.lang)[0]; state.level=lv?lv.num:1; $('#editor').hidden=true; renderLevelSelect(); renderLessons(); renderLevels(); renderFileScope(); renderFiles(); });
   $('#newLesson').addEventListener('click',newLesson);
   $('#saveLesson').addEventListener('click',saveLesson);
   $('#deleteLesson').addEventListener('click',deleteLesson);
