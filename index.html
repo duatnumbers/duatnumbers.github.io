@@ -38,9 +38,21 @@
         <input id="q" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="searchPh" aria-label="search">
         <button id="qClear" class="q-clear" type="button" hidden aria-label="clear">&times;</button>
       </div>
-      <div class="selects">
-        <select id="fLang" aria-label="language filter"></select>
-        <select id="fCountry" aria-label="country filter"></select>
+      <div class="filters">
+        <div class="dd" id="ddLang">
+          <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="dd-value">كل اللغات</span>
+            <svg class="chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dd-menu" role="listbox" hidden></div>
+        </div>
+        <div class="dd" id="ddCountry">
+          <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false">
+            <span class="dd-value">كل البلدان</span>
+            <svg class="chev" viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dd-menu" role="listbox" hidden></div>
+        </div>
       </div>
     </div>
     <p class="shown" id="shown"></p>

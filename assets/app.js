@@ -8,7 +8,7 @@
       shortTitle: "دليل الدعاة",
       h1: "أرقام واتساب للدعوة إلى الله",
       tagline: "اختر اللغة أو ابحث بالاسم، ثم تواصل مباشرة على واتساب.",
-      searchPh: "ابحث بالاسم أو الرقم",
+      searchPh: "ابحث بالاسم أو الرقم أو اللغة",
       allLangs: "كل اللغات",
       allCountries: "كل البلدان",
       shown: "يظهر {a} من {b}",
@@ -16,9 +16,6 @@
       more: "المزيد",
       none: "لا توجد نتائج مطابقة.",
       female: "نساء",
-      indexTitle: "فهرس اللغات",
-      hide: "إخفاء",
-      show: "إظهار",
       clear: "مسح",
       stats: "{n} رقم · {l} لغة",
       noName: "بدون اسم",
@@ -33,7 +30,7 @@
       shortTitle: "Duat Numbers",
       h1: "WhatsApp numbers of du'at calling people to Islam",
       tagline: "Choose a language or search by name, then message directly on WhatsApp.",
-      searchPh: "Search by name or number",
+      searchPh: "Search by name, number or language",
       allLangs: "All languages",
       allCountries: "All countries",
       shown: "Showing {a} of {b}",
@@ -41,9 +38,6 @@
       more: "Load more",
       none: "No matching results.",
       female: "Women",
-      indexTitle: "Languages index",
-      hide: "Hide",
-      show: "Show",
       clear: "Clear",
       stats: "{n} numbers · {l} languages",
       noName: "Unnamed",
@@ -58,7 +52,7 @@
       shortTitle: "دعاۃ نمبرز",
       h1: "اللہ کی طرف دعوت کے لیے واٹس ایپ نمبرز",
       tagline: "زبان منتخب کریں یا نام سے تلاش کریں، پھر واٹس ایپ پر رابطہ کریں۔",
-      searchPh: "نام یا نمبر سے تلاش کریں",
+      searchPh: "نام، نمبر یا زبان سے تلاش کریں",
       allLangs: "تمام زبانیں",
       allCountries: "تمام ممالک",
       shown: "{b} میں سے {a} دکھائے جا رہے ہیں",
@@ -66,9 +60,6 @@
       more: "مزید دکھائیں",
       none: "کوئی نتیجہ نہیں ملا۔",
       female: "خواتین",
-      indexTitle: "زبانوں کی فہرست",
-      hide: "چھپائیں",
-      show: "دکھائیں",
       clear: "صاف کریں",
       stats: "{n} نمبر · {l} زبانیں",
       noName: "بغیر نام",
@@ -116,11 +107,7 @@
     "الألمانية": { en: "German", ur: "جرمن" },
     "البرتغالية": { en: "Portuguese", ur: "پرتگالی" },
     "العربية": { en: "Arabic", ur: "عربی" },
-    "خطوط عامة": { en: "General lines", ur: "عمومی لائنیں" },
-    "الدرية": { en: "Dari", ur: "دری" },
-    "الطاجيكية": { en: "Tajik", ur: "تاجک" },
-    "البخارية": { en: "Bukharian", ur: "بخاری" },
-    "لغات أخرى": { en: "Other languages", ur: "دیگر زبانیں" }
+    "خطوط عامة": { en: "General lines", ur: "عمومی لائنیں" }
   };
 
   var NAME_I18N = {
@@ -138,7 +125,7 @@
 
   var PAGE = 48;
   var state = { lang: "ar", q: "", langF: "", countryF: "", shown: PAGE };
-  var DATA = null, list = [], filtered = [];
+  var DATA = null, list = [], filtered = [], LANG_HUE = {};
 
   function t(key, vars) {
     var s = (I18N[state.lang] && I18N[state.lang][key]) || I18N.ar[key] || key;
@@ -174,7 +161,6 @@
       .trim();
   }
   function digits(s) { return (s || "").replace(/\D/g, ""); }
-
   function el(tag, cls, text) {
     var e = document.createElement(tag);
     if (cls) e.className = cls;
@@ -182,9 +168,7 @@
     return e;
   }
 
-  var WA_ICON = '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>';
-
-  var LANG_HUE = {};
+  /* ---------- language colours (stable, evenly spread) ---------- */
   function buildHues() {
     var i = 0;
     (DATA.langs || []).forEach(function (l) { LANG_HUE[l.ar] = (i * 137.508) % 360; i++; });
@@ -200,6 +184,8 @@
     if (h === undefined) return "";
     return "background:hsl(" + Math.round(h) + ",74%,44%)";
   }
+
+  /* ---------- clipboard ---------- */
   function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       return navigator.clipboard.writeText(text);
@@ -215,62 +201,135 @@
     });
   }
   function flash(btn, label) {
-    var span = btn.querySelector(".lbl");
-    var old = span ? span.textContent : "";
-    if (span) span.textContent = label;
+    if (!btn._title) btn._title = btn.title;
+    btn.title = label;
     btn.classList.add("done");
     clearTimeout(btn._t);
     btn._t = setTimeout(function () {
-      if (span) span.textContent = old;
+      btn.title = btn._title;
       btn.classList.remove("done");
     }, 1600);
   }
 
-  function renderStats() {
-    var langs = DATA.meta.langs;
-    document.getElementById("stats").textContent = t("stats", { n: DATA.people.length, l: langs });
-    document.getElementById("fLang").options[0].textContent = t("allLangs");
-    document.getElementById("fCountry").options[0].textContent = t("allCountries");
-    document.getElementById("q").placeholder = t("searchPh");
-    document.querySelectorAll("[data-i18n]").forEach(function (n) {
-      var k = n.getAttribute("data-i18n");
-      n.textContent = t(k);
+  /* ---------- filters ---------- */
+  function langItems() {
+    return (DATA.langs || []).filter(function (l) { return l.n > 0; }).map(function (l) {
+      return { v: l.ar, label: langName(l.ar), n: l.n, dot: true };
     });
-    var qc = document.getElementById("qClear");
-    if (qc) qc.setAttribute("aria-label", t("clear"));
-    render();
   }
-
-  function buildSelects() {
-    var fl = document.getElementById("fLang");
-    fl.appendChild(new Option(t("allLangs"), ""));
-    DATA.langs.forEach(function (l) {
-      if (!l.n) return;
-      fl.appendChild(new Option(langName(l.ar) + " (" + l.n + ")", l.ar));
-    });
-    var fc = document.getElementById("fCountry");
-    fc.appendChild(new Option(t("allCountries"), ""));
+  function countryItems() {
     var counts = {};
     DATA.people.forEach(function (p) { if (p.c) counts[p.c] = (counts[p.c] || 0) + 1; });
-    Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).forEach(function (c) {
-      fc.appendChild(new Option(countryName(c) + " (" + counts[c] + ")", c));
+    return Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; })
+      .map(function (c) { return { v: c, label: countryName(c), n: counts[c] }; });
+  }
+
+  function renderDD(id, field, allKey, items) {
+    var dd = document.getElementById(id);
+    if (!dd) return;
+    var val = dd.querySelector(".dd-value");
+    var menu = dd.querySelector(".dd-menu");
+    var cur = state[field] || "";
+    var allLabel = t(allKey);
+    var curItem = null;
+    items.forEach(function (i) { if (i.v === cur) curItem = i; });
+
+    val.textContent = "";
+    if (curItem) {
+      val.classList.add("is-active");
+      if (curItem.dot) {
+        var d = el("span", "langdot");
+        d.setAttribute("style", langDot(curItem.v));
+        val.appendChild(d);
+      }
+      val.appendChild(document.createTextNode(curItem.label));
+    } else {
+      val.classList.remove("is-active");
+      val.textContent = allLabel;
+    }
+
+    menu.textContent = "";
+    function addItem(item) {
+      var b = el("button", "dd-item" + ((item.v || "") === cur ? " on" : ""));
+      b.type = "button";
+      b.setAttribute("role", "option");
+      b.setAttribute("aria-selected", (item.v || "") === cur ? "true" : "false");
+      if (item.dot) {
+        var dot = el("span", "langdot");
+        dot.setAttribute("style", langDot(item.v));
+        b.appendChild(dot);
+      }
+      b.appendChild(document.createTextNode(item.label));
+      if (item.n != null) b.appendChild(el("span", "n", String(item.n)));
+      b.addEventListener("click", function () {
+        state[field] = item.v || "";
+        state.shown = PAGE;
+        closeAll();
+        renderDD(id, field, allKey, items);
+        render();
+      });
+      menu.appendChild(b);
+    }
+    addItem({ v: "", label: allLabel });
+    items.forEach(addItem);
+  }
+
+  function renderFilters() {
+    renderDD("ddLang", "langF", "allLangs", langItems());
+    renderDD("ddCountry", "countryF", "allCountries", countryItems());
+  }
+
+  function closeAll() {
+    document.querySelectorAll(".dd").forEach(function (dd) {
+      dd.querySelector(".dd-menu").hidden = true;
+      dd.querySelector(".dd-btn").setAttribute("aria-expanded", "false");
     });
+  }
+  function wireDD() {
+    document.querySelectorAll(".dd").forEach(function (dd) {
+      var btn = dd.querySelector(".dd-btn");
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var open = dd.querySelector(".dd-menu").hidden;
+        closeAll();
+        if (open) {
+          dd.querySelector(".dd-menu").hidden = false;
+          btn.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+    document.addEventListener("click", closeAll);
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeAll(); });
+  }
+
+  /* ---------- search ---------- */
+  function indexPerson(p) {
+    var parts = [p.n, (p.alt || []).join(" "), p.city, p.org, p.c];
+    (p.l || []).forEach(function (l) {
+      parts.push(l);
+      var m = LANG_LABEL[l];
+      if (m) parts.push(m.en, m.ur);
+    });
+    p._s = normText(parts.join(" "));
+    p._d = digits(p.ph);
+    return p;
   }
 
   function applyFilter() {
     var q = normText(state.q);
     var qd = digits(state.q);
     filtered = list.filter(function (p) {
-      if (state.langF && p.l.indexOf(state.langF) === -1) return false;
+      if (state.langF && (p.l || []).indexOf(state.langF) === -1) return false;
       if (state.countryF && p.c !== state.countryF) return false;
       if (!q) return true;
-      if (p._n.indexOf(q) !== -1) return true;
+      if (p._s.indexOf(q) !== -1) return true;
       if (qd && p._d.indexOf(qd) !== -1) return true;
-      if (p.city && p.city.indexOf(state.q.trim()) !== -1) return true;
       return false;
     });
   }
 
+  /* ---------- cards ---------- */
+  var WA_ICON = '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>';
   var COPY_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>';
   var SHARE_ICON = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="M8.3 10.8 15.7 6.2M8.3 13.2l7.4 4.6"/></svg>';
 
@@ -293,7 +352,7 @@
     copyBtn.type = "button";
     copyBtn.title = t("copy");
     copyBtn.setAttribute("aria-label", t("copy") + " " + p.d);
-    copyBtn.innerHTML = COPY_ICON + '<span class="lbl">' + t("copy") + "</span>";
+    copyBtn.innerHTML = COPY_ICON;
     copyBtn.addEventListener("click", function () {
       copyText(p.ph).then(function () { flash(copyBtn, t("copied")); })
         .catch(function () { flash(copyBtn, "!"); });
@@ -304,7 +363,7 @@
     shareBtn.type = "button";
     shareBtn.title = t("share");
     shareBtn.setAttribute("aria-label", t("share") + " " + nm);
-    shareBtn.innerHTML = SHARE_ICON + '<span class="lbl">' + t("share") + "</span>";
+    shareBtn.innerHTML = SHARE_ICON;
     shareBtn.addEventListener("click", function () {
       var text = nm + "\n" + p.d + "\nhttps://wa.me/" + digits(p.ph);
       if (navigator.share) {
@@ -358,20 +417,30 @@
     document.getElementById("more").hidden = filtered.length <= state.shown;
   }
 
+  function renderStats() {
+    document.getElementById("stats").textContent = t("stats", { n: DATA.people.length, l: DATA.meta.langs });
+    document.querySelectorAll("[data-i18n]").forEach(function (n) {
+      n.textContent = t(n.getAttribute("data-i18n"));
+    });
+    document.querySelectorAll("[data-i18n-ph]").forEach(function (n) {
+      n.setAttribute("placeholder", t(n.getAttribute("data-i18n-ph")));
+    });
+    var qc = document.getElementById("qClear");
+    if (qc) qc.setAttribute("aria-label", t("clear"));
+  }
+
   function setLang(lang) {
     state.lang = lang;
     document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
+    document.documentElement.dir = (lang === "ar" || lang === "ur") ? "rtl" : "ltr";
     document.title = t("title");
     document.querySelectorAll(".lang-switch button").forEach(function (b) {
       b.classList.toggle("active", b.getAttribute("data-lang") === lang);
     });
     try { localStorage.setItem("duat_lang", lang); } catch (e) {}
-    var fl = document.getElementById("fLang"), fc = document.getElementById("fCountry");
-    fl.textContent = ""; fc.textContent = "";
-    buildSelects();
-    fl.value = state.langF; fc.value = state.countryF;
     renderStats();
+    renderFilters();
+    render();
   }
 
   function init() {
@@ -389,40 +458,28 @@
       .then(function (d) {
         DATA = d;
         buildHues();
-        list = d.people.map(function (p) {
-          p._n = normText(p.n + " " + (p.alt || []).join(" "));
-          p._d = digits(p.ph);
-          return p;
-        });
-        document.querySelectorAll(".lang-switch button").forEach(function (b) {
-          b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
-        });
+        list = d.people.map(indexPerson);
+
         var q = document.getElementById("q");
         var qc = document.getElementById("qClear");
-        var timer = null;
+        if (state.q) { q.value = state.q; qc.hidden = false; }
         q.addEventListener("input", function () {
-          clearTimeout(timer);
-          timer = setTimeout(function () {
-            state.q = q.value;
-            state.shown = PAGE;
-            qc.hidden = !q.value;
-            render();
-          }, 90);
+          state.q = q.value;
+          state.shown = PAGE;
+          qc.hidden = !q.value;
+          render();
         });
         qc.addEventListener("click", function () {
           q.value = ""; state.q = ""; qc.hidden = true; state.shown = PAGE; render(); q.focus();
         });
-        document.getElementById("fLang").addEventListener("change", function (e) {
-          state.langF = e.target.value; state.shown = PAGE; render();
-        });
-        document.getElementById("fCountry").addEventListener("change", function (e) {
-          state.countryF = e.target.value; state.shown = PAGE; render();
-        });
         document.getElementById("more").addEventListener("click", function () {
           state.shown += PAGE; render();
         });
+        document.querySelectorAll(".lang-switch button").forEach(function (b) {
+          b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+        });
+        wireDD();
         setLang(state.lang);
-        if (state.q) { var qi = document.getElementById("q"); qi.value = state.q; document.getElementById("qClear").hidden = false; render(); }
       })
       .catch(function () {
         document.getElementById("results").innerHTML = '<p class="empty">تعذر تحميل البيانات.</p>';
