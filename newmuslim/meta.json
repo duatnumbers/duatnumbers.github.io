@@ -47,8 +47,8 @@
    "title": "المستوى الأول",
    "order": 1,
    "lessons": [
-    "sw-l1-01",
     "sw-l1-02",
+    "sw-l1-01",
     "sw-l1-03",
     "sw-l1-04",
     "sw-l1-05",
@@ -207,8 +207,8 @@
    "title": "المستوى الأول",
    "order": 1,
    "lessons": [
-    "sw-l1-01",
     "sw-l1-02",
+    "sw-l1-01",
     "sw-l1-03",
     "sw-l1-04",
     "sw-l1-05",
@@ -622,18 +622,6 @@
    "source": "https://t.me/c/3945804359/106"
   },
   {
-   "id": "sw-l1-01",
-   "lang": "sw",
-   "level": 1,
-   "num": 1,
-   "title": "Ujumbe wa Kukukaribisha",
-   "chars": 706,
-   "files": [
-    "m001"
-   ],
-   "source": "https://t.me/swahiligroup/7"
-  },
-  {
    "id": "sw-l1-02",
    "lang": "sw",
    "level": 1,
@@ -644,6 +632,18 @@
     "m013"
    ],
    "source": "https://t.me/swahiligroup/3"
+  },
+  {
+   "id": "sw-l1-01",
+   "lang": "sw",
+   "level": 1,
+   "num": 1,
+   "title": "Ujumbe wa Kukukaribisha",
+   "chars": 706,
+   "files": [
+    "m001"
+   ],
+   "source": "https://t.me/swahiligroup/7"
   },
   {
    "id": "sw-l1-03",
