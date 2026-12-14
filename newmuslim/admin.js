@@ -23,7 +23,13 @@
       .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.text(); })
       .catch(function(){ return api('/api/read?path='+encodeURIComponent(p)).then(function(r){return r.text;}); });
   }
-  function writeFile(p,text,message){return api('/api/write',{method:'POST',body:{path:p,text:text,message:message}});}
+  var WQ=Promise.resolve();
+  function writeFile(p,text,message){
+    var run=function(){ return api('/api/write',{method:'POST',body:{path:p,text:text,message:message}}); };
+    var next=WQ.then(run,run);
+    WQ=next.catch(function(){});
+    return next;
+  }
 
   function loadAll(force){
     var CK='nme.cache.v1';
