@@ -190,3 +190,6 @@ html,body{max-width:100%;overflow-x:hidden}
   .brand span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
   .topbar .inner{gap:8px}
 }
+
+/* emoji + symbol fallback so source glyphs render instead of empty boxes */
+body, .lbody, #lbody, .tt, .nm, .audiotitle{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Naskh Arabic","Noto Sans Arabic","Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji","Twemoji Mozilla",sans-serif}
