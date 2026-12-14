@@ -82,10 +82,21 @@
         '<span class="mt">الدرس '+m.num+' · '+(m.files||[]).length+' ملف</span></span>'+
         '<button class="btn sm" data-up="'+esc(id)+'" title="لأعلى">▲</button>'+
         '<button class="btn sm" data-down="'+esc(id)+'" title="لأسفل">▼</button>'+
-        '<button class="btn sm" data-edit="'+esc(id)+'">تعديل</button>';
+        '<button class="btn sm" data-edit="'+esc(id)+'">تعديل</button>'+
+        '<button class="btn sm" data-cleartitle="'+esc(id)+'" title="حذف عنوان الدرس">حذف العنوان</button>';
       box.appendChild(d);
     });
     box.querySelectorAll('[data-edit]').forEach(function(b){b.addEventListener('click',function(){openLesson(b.getAttribute('data-edit'));});});
+    box.querySelectorAll('[data-cleartitle]').forEach(function(b){b.addEventListener('click',function(){
+      var id=b.getAttribute('data-cleartitle'); var m=lessonMeta(id); if(!m) return;
+      if(!confirm('حذف عنوان الدرس «'+m.title+'»؟ (النص هيفضل زي ما هو)')) return;
+      var bd=bundle(m.lang,m.level); if(bd[id]) bd[id].title='';
+      m.title='';
+      writeFile('lessons-'+m.lang+'-l'+m.level+'.json',JSON.stringify(bd),'clear title '+id)
+        .then(function(){return writeFile('meta.json',JSON.stringify(META,null,1),'clear title meta');})
+        .then(function(){ msg('#lessonMsg','تم حذف العنوان.',true); renderLessons(); })
+        .catch(function(e){ msg('#lessonMsg','خطأ: '+e.message); });
+    });});
     box.querySelectorAll('[data-up]').forEach(function(b){b.addEventListener('click',function(){moveLesson(b.getAttribute('data-up'),-1);});});
     box.querySelectorAll('[data-down]').forEach(function(b){b.addEventListener('click',function(){moveLesson(b.getAttribute('data-down'),1);});});
     enableDrag(box);
@@ -159,7 +170,7 @@
       bar.innerHTML='<span class="mt">نقل إلى قسم:</span><select id="moveSel" class="sel" style="max-width:220px"></select>'+
         '<button class="btn sm" id="moveBtn">نقل</button>';
       var ed=$('#editor'); ed.insertBefore(bar, ed.querySelector('label')||ed.firstChild.nextSibling);
-      $('#moveBtn').addEventListener('click',function(){ moveLesson(); });
+      $('#moveBtn').addEventListener('click',function(){ moveLessonToLevel(); });
     }
     var sel=$('#moveSel'); sel.innerHTML='';
     langLevels(m.lang).sort(function(a,b){return a.order-b.order;}).forEach(function(l){
@@ -199,7 +210,7 @@
       .then(function(){ msg('#lessonMsg','أُضيف درس جديد. عدّل عنوانه ونصه ثم احفظ.',true); renderLessons(); openLesson(id); })
       .catch(function(e){msg('#lessonMsg','خطأ: '+e.message);});
   }
-  function moveLesson(){
+  function moveLessonToLevel(){
     var id=state.lesson, m=lessonMeta(id); if(!m) return;
     var sel=$('#moveSel'); if(!sel||!sel.value) return;
     var to=+sel.value; if(to===m.level) return;
@@ -327,12 +338,14 @@
       d.innerHTML='<span class="g"><span class="nm">'+esc(f.name)+'</span><span class="mt">'+(f.kind||'')+' · '+(f.bytes||0)+' بايت · '+(f.url?'منسوخ':'في المصدر فقط')+'</span></span>'+
         (f.url?'<a class="btn sm" target="_blank" href="'+esc(f.url)+'">فتح</a>':'')+
         '<button class="btn sm" data-rename="'+esc(f.id)+'">تعديل الاسم</button>'+
+        '<button class="btn sm" data-replace="'+esc(f.id)+'">استبدال</button>'+
         '<button class="btn sm" data-del="'+esc(f.id)+'" style="color:#b3261e">حذف</button>'+
         '<button class="btn sm" data-unlink="'+esc(f.id)+'">فصل</button>';
       box.appendChild(d);
     });
     box.querySelectorAll('[data-unlink]').forEach(function(b){b.addEventListener('click',function(){unlinkFile(b.getAttribute('data-unlink'));});});
     box.querySelectorAll('[data-rename]').forEach(function(b){b.addEventListener('click',function(){renameFile(b.getAttribute('data-rename'));});});
+    box.querySelectorAll('[data-replace]').forEach(function(b){b.addEventListener('click',function(){replaceFile(b.getAttribute('data-replace'));});});
     box.querySelectorAll('[data-del]').forEach(function(b){b.addEventListener('click',function(){deleteFile(b.getAttribute('data-del'));});});
   }
   function unlinkFile(fid){
@@ -341,6 +354,19 @@
     else { var lv=levelObj(+v.slice(6)); lv.memos=(lv.memos||[]).filter(function(x){return x!==fid;}); lv.questions=(lv.questions||[]).filter(function(x){return x!==fid;}); }
     writeFile('meta.json',JSON.stringify(META,null,1),'unlink file').then(function(){renderFiles();msg('#fileMsg','تم فصل الملف',true);})
       .catch(function(e){msg('#fileMsg','خطأ: '+e.message);});
+  }
+  function replaceFile(fid){
+    var f=(META.files||[]).filter(function(x){return x.id===fid;})[0]; if(!f) return;
+    var u=prompt('اللينك الجديد للملف (https://…):\nالملف الحالي: '+(f.name||''),f.url||'');
+    if(u===null) return;
+    u=u.trim();
+    if(!/^https?:\/\//.test(u)){ msg('#fileMsg','لازم لينك يبدأ بـ https://'); return; }
+    var nm=prompt('اسم الملف المعروض:',f.name||'');
+    if(nm!==null && nm.trim()) f.name=nm.trim();
+    f.url=u;
+    writeFile('meta.json',JSON.stringify(META,null,1),'replace file '+fid)
+      .then(function(){ msg('#fileMsg','تم استبدال الملف — ظاهر على الموقع فورًا.',true); renderFiles(); })
+      .catch(function(e){ msg('#fileMsg','خطأ: '+e.message); });
   }
   function uploadFile(){
     var inp=$('#upFile'); if(!inp.files||!inp.files[0]){msg('#fileMsg','اختر ملفًا أولًا');return;}
