@@ -2541,7 +2541,9 @@
    "level": 1,
    "lesson": "sw-l1-01",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 1",
+   "file_name": "1.mp3"
   },
   {
    "id": "m002",
@@ -2554,7 +2556,9 @@
    "level": 1,
    "lesson": "sw-l1-10",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 10",
+   "file_name": "10.mp3"
   },
   {
    "id": "m003",
@@ -2580,7 +2584,9 @@
    "level": 1,
    "lesson": "sw-l1-12",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 12",
+   "file_name": "12.mp3"
   },
   {
    "id": "m005",
@@ -2606,7 +2612,9 @@
    "level": 1,
    "lesson": "sw-l1-14",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 14",
+   "file_name": "14.mp3"
   },
   {
    "id": "m007",
@@ -2619,7 +2627,9 @@
    "level": 1,
    "lesson": "sw-l1-15",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 15",
+   "file_name": "15.mp3"
   },
   {
    "id": "m008",
@@ -2645,7 +2655,9 @@
    "level": 1,
    "lesson": "sw-l1-16",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 16",
+   "file_name": "16.mp3"
   },
   {
    "id": "m010",
@@ -2658,7 +2670,9 @@
    "level": 1,
    "lesson": "sw-l1-17",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 17",
+   "file_name": "17.mp3"
   },
   {
    "id": "m011",
@@ -2684,7 +2698,9 @@
    "level": 1,
    "lesson": "sw-l1-18",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 18",
+   "file_name": "18.mp3"
   },
   {
    "id": "m013",
@@ -2697,7 +2713,9 @@
    "level": 1,
    "lesson": "sw-l1-02",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 2",
+   "file_name": "2.mp3"
   },
   {
    "id": "m014",
@@ -2710,7 +2728,9 @@
    "level": 1,
    "lesson": "sw-l1-22",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 22",
+   "file_name": "22.mp3"
   },
   {
    "id": "m015",
@@ -2723,7 +2743,9 @@
    "level": 2,
    "lesson": "sw-l2-23",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 23",
+   "file_name": "23.mp3"
   },
   {
    "id": "m016",
@@ -2749,7 +2771,9 @@
    "level": 2,
    "lesson": "sw-l2-24",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 24",
+   "file_name": "24.mp3"
   },
   {
    "id": "m018",
@@ -2775,7 +2799,9 @@
    "level": 2,
    "lesson": "sw-l2-25",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 25",
+   "file_name": "25.mp3"
   },
   {
    "id": "m020",
@@ -2788,7 +2814,9 @@
    "level": 2,
    "lesson": "sw-l2-26",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 26",
+   "file_name": "26.mp3"
   },
   {
    "id": "m021",
@@ -2801,7 +2829,9 @@
    "level": 2,
    "lesson": "sw-l2-27",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 27",
+   "file_name": "27.mp3"
   },
   {
    "id": "m022",
@@ -2814,7 +2844,9 @@
    "level": 2,
    "lesson": "sw-l2-28",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 28",
+   "file_name": "28.mp3"
   },
   {
    "id": "m023",
@@ -2827,7 +2859,9 @@
    "level": 2,
    "lesson": "sw-l2-29",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 29",
+   "file_name": "29.mp3"
   },
   {
    "id": "m024",
@@ -2840,7 +2874,9 @@
    "level": 1,
    "lesson": "sw-l1-03",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 3",
+   "file_name": "3.mp3"
   },
   {
    "id": "m025",
@@ -2853,7 +2889,9 @@
    "level": 2,
    "lesson": "sw-l2-32",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 32",
+   "file_name": "32.mp3"
   },
   {
    "id": "m026",
@@ -2879,7 +2917,9 @@
    "level": 2,
    "lesson": "sw-l2-33",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 33",
+   "file_name": "33.mp3"
   },
   {
    "id": "m028",
@@ -2892,7 +2932,9 @@
    "level": 2,
    "lesson": "sw-l2-34",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 34",
+   "file_name": "34.mp3"
   },
   {
    "id": "m029",
@@ -2918,7 +2960,9 @@
    "level": 2,
    "lesson": "sw-l2-35",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 35",
+   "file_name": "35.mp3"
   },
   {
    "id": "m031",
@@ -2931,7 +2975,9 @@
    "level": 2,
    "lesson": "sw-l2-36",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 36",
+   "file_name": "36.mp3"
   },
   {
    "id": "m032",
@@ -2944,7 +2990,9 @@
    "level": 1,
    "lesson": "sw-l1-04",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 4",
+   "file_name": "4.mp3"
   },
   {
    "id": "m033",
@@ -2957,7 +3005,9 @@
    "level": 2,
    "lesson": "sw-l2-40",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 40",
+   "file_name": "40.mp3"
   },
   {
    "id": "m034",
@@ -2996,7 +3046,9 @@
    "level": 2,
    "lesson": "sw-l2-41",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 41",
+   "file_name": "41.mp3"
   },
   {
    "id": "m037",
@@ -3009,7 +3061,9 @@
    "level": 2,
    "lesson": "sw-l2-42",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 42",
+   "file_name": "42.mp3"
   },
   {
    "id": "m038",
@@ -3022,7 +3076,9 @@
    "level": 2,
    "lesson": "sw-l2-43",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 43",
+   "file_name": "43.mp3"
   },
   {
    "id": "m039",
@@ -3035,7 +3091,9 @@
    "level": 2,
    "lesson": "sw-l2-44",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 44",
+   "file_name": "44.mp3"
   },
   {
    "id": "m040",
@@ -3061,7 +3119,9 @@
    "level": 2,
    "lesson": "sw-l2-45",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 45",
+   "file_name": "45.mp3"
   },
   {
    "id": "m042",
@@ -3087,7 +3147,9 @@
    "level": 3,
    "lesson": "sw-l3-46",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 46",
+   "file_name": "46.mp3"
   },
   {
    "id": "m044",
@@ -3113,7 +3175,9 @@
    "level": 3,
    "lesson": "sw-l3-47",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 47",
+   "file_name": "47.mp3"
   },
   {
    "id": "m046",
@@ -3165,7 +3229,9 @@
    "level": 1,
    "lesson": "sw-l1-05",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 5",
+   "file_name": "5.mp3"
   },
   {
    "id": "m050",
@@ -3178,7 +3244,9 @@
    "level": 3,
    "lesson": "sw-l3-50",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 50",
+   "file_name": "50.mp3"
   },
   {
    "id": "m051",
@@ -3204,7 +3272,9 @@
    "level": 3,
    "lesson": "sw-l3-51",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 51",
+   "file_name": "51.mp3"
   },
   {
    "id": "m053",
@@ -3217,7 +3287,9 @@
    "level": 3,
    "lesson": "sw-l3-52",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 52",
+   "file_name": "52.mp3"
   },
   {
    "id": "m054",
@@ -3256,7 +3328,9 @@
    "level": 3,
    "lesson": "sw-l3-54",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 54",
+   "file_name": "54.mp3"
   },
   {
    "id": "m057",
@@ -3282,7 +3356,9 @@
    "level": 3,
    "lesson": "sw-l3-55",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 55",
+   "file_name": "55.mp3"
   },
   {
    "id": "m059",
@@ -3308,7 +3384,9 @@
    "level": 3,
    "lesson": "sw-l3-56",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 56",
+   "file_name": "56.mp3"
   },
   {
    "id": "m061",
@@ -3321,7 +3399,9 @@
    "level": 3,
    "lesson": "sw-l3-57",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 57",
+   "file_name": "57.mp3"
   },
   {
    "id": "m062",
@@ -3334,7 +3414,9 @@
    "level": 3,
    "lesson": "sw-l3-58",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 58",
+   "file_name": "58.mp3"
   },
   {
    "id": "m063",
@@ -3360,7 +3442,9 @@
    "level": 3,
    "lesson": "sw-l3-59",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 59",
+   "file_name": "59.mp3"
   },
   {
    "id": "m065",
@@ -3386,7 +3470,9 @@
    "level": 1,
    "lesson": "sw-l1-06",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 6",
+   "file_name": "6.mp3"
   },
   {
    "id": "m067",
@@ -3399,7 +3485,9 @@
    "level": 3,
    "lesson": "sw-l3-62",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 62",
+   "file_name": "62.mp3"
   },
   {
    "id": "m068",
@@ -3425,7 +3513,9 @@
    "level": 3,
    "lesson": "sw-l3-63",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 63",
+   "file_name": "63.mp3"
   },
   {
    "id": "m070",
@@ -3451,7 +3541,9 @@
    "level": 3,
    "lesson": "sw-l3-64",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 64",
+   "file_name": "64.mp3"
   },
   {
    "id": "m072",
@@ -3477,7 +3569,9 @@
    "level": 3,
    "lesson": "sw-l3-65",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 65",
+   "file_name": "65.mp3"
   },
   {
    "id": "m074",
@@ -3503,7 +3597,9 @@
    "level": 3,
    "lesson": "sw-l3-66",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 66",
+   "file_name": "66.mp3"
   },
   {
    "id": "m076",
@@ -3529,7 +3625,9 @@
    "level": 3,
    "lesson": "sw-l3-67",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 67",
+   "file_name": "67.mp3"
   },
   {
    "id": "m078",
@@ -3542,7 +3640,9 @@
    "level": 3,
    "lesson": "sw-l3-68",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 68",
+   "file_name": "68.mp3"
   },
   {
    "id": "m079",
@@ -3568,7 +3668,9 @@
    "level": 4,
    "lesson": "sw-l4-69",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 69",
+   "file_name": "69.mp3"
   },
   {
    "id": "m081",
@@ -3594,7 +3696,9 @@
    "level": 1,
    "lesson": "sw-l1-07",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 7",
+   "file_name": "7.mp3"
   },
   {
    "id": "m083",
@@ -3607,7 +3711,9 @@
    "level": 4,
    "lesson": "sw-l4-70",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 70",
+   "file_name": "70.mp3"
   },
   {
    "id": "m084",
@@ -3620,7 +3726,9 @@
    "level": 4,
    "lesson": "sw-l4-71",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 71",
+   "file_name": "71.mp3"
   },
   {
    "id": "m085",
@@ -3646,7 +3754,9 @@
    "level": 4,
    "lesson": "sw-l4-72",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 72",
+   "file_name": "72.mp3"
   },
   {
    "id": "m087",
@@ -3672,7 +3782,9 @@
    "level": 4,
    "lesson": "sw-l4-73",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 73",
+   "file_name": "73.mp3"
   },
   {
    "id": "m089",
@@ -3685,7 +3797,9 @@
    "level": 4,
    "lesson": "sw-l4-74",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 74",
+   "file_name": "74.mp3"
   },
   {
    "id": "m090",
@@ -3711,7 +3825,9 @@
    "level": 4,
    "lesson": "sw-l4-75",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 75",
+   "file_name": "75.mp3"
   },
   {
    "id": "m092",
@@ -3737,7 +3853,9 @@
    "level": 4,
    "lesson": "sw-l4-76",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 76",
+   "file_name": "76.mp3"
   },
   {
    "id": "m094",
@@ -3763,7 +3881,9 @@
    "level": 4,
    "lesson": "sw-l4-77",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 77",
+   "file_name": "77.mp3"
   },
   {
    "id": "m096",
@@ -3776,7 +3896,9 @@
    "level": 4,
    "lesson": "sw-l4-78",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 78",
+   "file_name": "78.mp3"
   },
   {
    "id": "m097",
@@ -3789,7 +3911,9 @@
    "level": 4,
    "lesson": "sw-l4-79",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 79",
+   "file_name": "79.mp3"
   },
   {
    "id": "m098",
@@ -3802,7 +3926,9 @@
    "level": 1,
    "lesson": "sw-l1-08",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 8",
+   "file_name": "8.mp3"
   },
   {
    "id": "m099",
@@ -3815,7 +3941,9 @@
    "level": 4,
    "lesson": "sw-l4-80",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 80",
+   "file_name": "80.mp3"
   },
   {
    "id": "m100",
@@ -3841,7 +3969,9 @@
    "level": 4,
    "lesson": "sw-l4-81",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 81",
+   "file_name": "81.mp3"
   },
   {
    "id": "m102",
@@ -3945,7 +4075,9 @@
    "level": 1,
    "lesson": "sw-l1-09",
    "role": "lesson-file",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 9",
+   "file_name": "9.mp3"
   },
   {
    "id": "m110",
@@ -4036,7 +4168,9 @@
    "level": 2,
    "lesson": "sw-l2-26",
    "role": "audio",
-   "lang": "sw"
+   "lang": "sw",
+   "label": "صوتية الدرس 26",
+   "file_name": "Maana ya At-Tahiyyat (Ushuhuda katika Swala ya Kiislamu).mp3"
   },
   {
    "id": "m117",
