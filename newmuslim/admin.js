@@ -239,7 +239,11 @@
     loadAll().then(function(){
       renderLevelSelect(); renderLessons(); renderLevels(); renderFileScope(); renderFiles(); renderLangs();
       $('#statsOut').textContent=JSON.stringify(META.stats,null,2);
-    }).catch(function(e){ alert('تعذّر تحميل البيانات: '+e.message); });
+    }).catch(function(e){
+      sessionStorage.removeItem('nme.token'); TOK=null;
+      $('#app').hidden=true; $('#bar').hidden=true; $('#login').hidden=false;
+      msg('#loginMsg','انتهت الجلسة أو تعذّر التحميل — سجّل الدخول من جديد.');
+    });
   }
   $('#loginBtn').addEventListener('click',function(){
     var pw=$('#pw').value;
