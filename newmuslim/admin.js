@@ -246,7 +246,7 @@
     $('#login').hidden=true; $('#bar').hidden=false; $('#app').hidden=false;
     loadAll().then(function(){
       var errs=[];
-      [['levels',renderLevelSelect],['lessons',renderLessons],['levellist',renderLevels],['scope',renderFileScope],['files',renderFiles],['langs',renderLangs]].forEach(function(pair){
+      [['langsel',renderLangSelect],['levels',renderLevelSelect],['lessons',renderLessons],['levellist',renderLevels],['scope',renderFileScope],['files',renderFiles],['langs',renderLangs]].forEach(function(pair){
         try{ pair[1](); }catch(e){ errs.push(pair[0]+': '+e.message); }
       });
       var b=document.getElementById('bootErr');
