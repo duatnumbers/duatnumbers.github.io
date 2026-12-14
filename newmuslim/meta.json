@@ -37,16 +37,6 @@
     "lessons": null,
     "note": "القناة وصلت، بانتظار استخراج المحتوى"
    }
-  },
-  {
-   "id": "id",
-   "code": "id",
-   "name": "Bahasa Indonesia",
-   "name_ar": "الإندونيسية",
-   "dir": "ltr",
-   "enabled": true,
-   "order": 4,
-   "source": ""
   }
  ],
  "levels": [
