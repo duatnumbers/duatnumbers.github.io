@@ -127,7 +127,7 @@
     loadMeta().then(function(m){
       var l=lessonById(m,id);
       if(!l){ $('#main').innerHTML='<div class="empty">هذا الدرس غير موجود.</div>'; return; }
-      var lv=levelById(m,'sw-l'+l.level);
+      var lv=(m.levels||[]).filter(function(x){return x.lang===l.lang&&x.num===l.level;})[0];
       document.title=l.title+' | منصة تعليم المسلم الجديد';
       var order=[]; (m.levels||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.order-b.order;}).forEach(function(lv){ (lv.lessons||[]).forEach(function(id){order.push(id);}); });
       var all=order.map(function(x){return lessonById(m,x);}).filter(Boolean);
@@ -169,7 +169,7 @@
         (prev?'<a class="prev" href="lesson.html?l='+esc(lang)+'&id='+encodeURIComponent(prev.id)+'"><span class="lbl">الدرس السابق</span><span class="ti">'+esc(prev.title)+'</span></a>':'<span></span>')+
         (next?'<a class="next" href="lesson.html?l='+esc(lang)+'&id='+encodeURIComponent(next.id)+'"><span class="lbl">الدرس التالي</span><span class="ti">'+esc(next.title)+'</span></a>':'<span></span>');
       var lvlKey=l.level;
-      fetch('lessons-l'+lvlKey+'.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(bundle){
+      fetch('lessons-'+l.lang+'-l'+lvlKey+'.json',{cache:'force-cache'}).then(function(r){return r.json();}).then(function(bundle){
         var d=bundle[id]||{title:l.title,text:''};
         var html=renderBody(d.text);
         $('#lbody').setAttribute('dir','auto');
