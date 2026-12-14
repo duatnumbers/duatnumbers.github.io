@@ -33,6 +33,17 @@
  label.f{display:block;font-size:13px;font-weight:700;color:var(--ink-2);margin:12px 0 4px}
  .msg{margin-top:10px;font-size:14px;border-radius:10px;padding:10px;display:none}
  .msg.ok{display:block;background:#e8f5ee;color:#0b5c3f}
+ @media(max-width:520px){
+   .row{flex-wrap:wrap;gap:8px}
+   .row .g{flex:1 1 100%}
+   .row .btn{flex:1 1 auto;min-height:40px}
+   .tabs button{font-size:13px;padding:7px 11px}
+   .adminbar .inner{flex-wrap:wrap}
+   .card.pad{padding:14px}
+   textarea{min-height:180px}
+   #edName{font-size:16px}
+ }
+ .toolbar{flex-wrap:wrap}
  .msg.err{display:block;background:#fdecea;color:#b3261e}
 </style>
 </head>
