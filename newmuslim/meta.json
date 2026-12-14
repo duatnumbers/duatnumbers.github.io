@@ -568,7 +568,8 @@
    ],
    "questions": [
     "pt-q4"
-   ]
+   ],
+   "hidden": true
   }
  ],
  "lessons": [
