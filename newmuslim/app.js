@@ -154,15 +154,23 @@
       } else ab.innerHTML='';
       var fb=$('#files');
       if(others.length){
-        fb.innerHTML='<h2>المرفقات</h2><ul class="files">'+others.map(function(f){
+        var vids=others.filter(function(f){return f.kind==='video'&&f.url;});
+        var rest=others.filter(function(f){return f.kind!=='video';});
+        var vh=vids.map(function(f){
+          return '<div class="card pad" style="margin-bottom:10px"><div class="muted" dir="auto">'+esc(f.name)+'</div>'+
+            '<video class="audio" controls preload="none" playsinline src="'+esc(f.url)+'"></video>'+
+            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" download>تنزيل الفيديو</a></div>';
+        }).join('');
+        fb.innerHTML='<h2>المرفقات</h2>'+vh+'<ul class="files">'+rest.map(function(f){
           var has=f.url;
-          return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'📎')+'</span>'+
-            '<span class="fn"><span class="nm">'+esc(f.name)+'</span><span class="mt">'+
-            (KIND_LABEL[f.kind]||'ملف')+(f.bytes?' · '+fmtBytes(f.bytes):'')+(has?'':' · غير منسوخ بعد')+'</span></span>'+
-            (has?('<a class="btn sm" href="'+esc(f.url)+'" target="_blank" rel="noopener">فتح</a>'+
-                  '<a class="btn sm primary" href="'+esc(f.url)+'" download>تنزيل</a>')
-                :('<a class="btn sm" href="'+esc(f.source)+'" target="_blank" rel="noopener">فتح في تيليجرام</a>'))+
-            '</li>';
+          var label=(KIND_LABEL[f.kind]||'ملف')+(f.bytes?' · '+fmtBytes(f.bytes):'');
+          if(!has) return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'FILE')+'</span>'+
+            '<span class="fn"><span class="nm" dir="auto">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
+            '<a class="btn sm" href="'+esc(f.source)+'" target="_blank" rel="noopener">المصدر</a></li>';
+          var open=(f.kind==='pdf'||f.kind==='image')?('<a class="btn sm" href="'+esc(f.url)+'" target="_blank" rel="noopener">فتح</a>'):'';
+          return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'FILE')+'</span>'+
+            '<span class="fn"><span class="nm" dir="auto">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
+            open+'<a class="btn sm primary" href="'+esc(f.url)+'" download>تنزيل</a></li>';
         }).join('')+'</ul>';
       } else fb.innerHTML='';
       $('#pager').innerHTML=
