@@ -19,7 +19,7 @@
   }
   var SITE='https://duatnumbers.github.io/newmuslim/';
   function readFile(p){
-    return fetch(SITE+p,{cache:'default'})
+    return fetch(SITE+p+'?cb='+Date.now(),{cache:'no-store'})
       .then(function(r){ if(!r.ok) throw new Error('http '+r.status); return r.text(); })
       .catch(function(){ return api('/api/read?path='+encodeURIComponent(p)).then(function(r){return r.text;}); });
   }
