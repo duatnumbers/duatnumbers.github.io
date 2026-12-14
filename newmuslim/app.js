@@ -191,6 +191,16 @@
              '<span class="meta">'+(nf?'<span class="badge gray">'+nf+' ملف</span>':'')+'</span></a></li>';
         });
         h+='</ul>';
+        var vids=(lv.videos||[]).map(function(id){return fileById(m,id);}).filter(Boolean);
+        if(vids.length){
+          h+='<div class="subhead"><span>فيديوهات تعليمية</span><span class="line"></span></div><ul class="lessonlist">';
+          vids.forEach(function(f){
+            h+='<li><a href="'+esc(f.url||f.source)+'" target="_blank" rel="noopener">'+
+               '<span class="n">فيديو</span><span class="tt" dir="auto">'+esc(f.name)+'</span>'+
+               '<span class="meta"><span class="badge gray">'+(f.bytes?Math.round(f.bytes/1048576)+' م.ب':'فيديو')+'</span></span></a></li>';
+          });
+          h+='</ul>';
+        }
         if(memos.length||qs.length){
           h+='<div class="subhead"><span>مذكرات المستوى وأسئلته</span><span class="line"></span></div><ul class="lessonlist">';
           memos.concat(qs).forEach(function(f){
