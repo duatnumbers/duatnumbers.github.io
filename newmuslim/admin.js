@@ -89,7 +89,11 @@
     box.querySelectorAll('[data-edit]').forEach(function(b){b.addEventListener('click',function(){openLesson(b.getAttribute('data-edit'));});});
     box.querySelectorAll('[data-cleartitle]').forEach(function(b){b.addEventListener('click',function(){
       var id=b.getAttribute('data-cleartitle'); var m=lessonMeta(id); if(!m) return;
-      if(!confirm('حذف عنوان الدرس «'+m.title+'»؟ (النص هيفضل زي ما هو)')) return;
+      if(b.getAttribute('data-armed')!=='1'){
+        b.setAttribute('data-armed','1'); b.textContent='تأكيد حذف العنوان'; b.style.color='#b3261e';
+        setTimeout(function(){ if(b.getAttribute('data-armed')==='1'){ b.removeAttribute('data-armed'); b.textContent='حذف العنوان'; b.style.color=''; } },4000);
+        return;
+      }
       var bd=bundle(m.lang,m.level); if(bd[id]) bd[id].title='';
       m.title='';
       writeFile('lessons-'+m.lang+'-l'+m.level+'.json',JSON.stringify(bd),'clear title '+id)
@@ -357,16 +361,25 @@
   }
   function replaceFile(fid){
     var f=(META.files||[]).filter(function(x){return x.id===fid;})[0]; if(!f) return;
-    var u=prompt('اللينك الجديد للملف (https://…):\nالملف الحالي: '+(f.name||''),f.url||'');
-    if(u===null) return;
-    u=u.trim();
-    if(!/^https?:\/\//.test(u)){ msg('#fileMsg','لازم لينك يبدأ بـ https://'); return; }
-    var nm=prompt('اسم الملف المعروض:',f.name||'');
-    if(nm!==null && nm.trim()) f.name=nm.trim();
-    f.url=u;
-    writeFile('meta.json',JSON.stringify(META,null,1),'replace file '+fid)
-      .then(function(){ msg('#fileMsg','تم استبدال الملف — ظاهر على الموقع فورًا.',true); renderFiles(); })
-      .catch(function(e){ msg('#fileMsg','خطأ: '+e.message); });
+    var old=document.getElementById('repl-'+fid); if(old) old.remove();
+    var row=document.createElement('div'); row.className='row'; row.id='repl-'+fid;
+    row.style.flexWrap='wrap'; row.style.background='#f6fbf8';
+    row.innerHTML='<input class="replUrl" placeholder="اللينك الجديد (https://…)" value="'+esc(f.url||'')+'" style="direction:ltr;flex:1;min-width:220px">'+
+      '<input class="replName" placeholder="اسم الملف المعروض" value="'+esc(f.name||'')+'" style="max-width:240px">'+
+      '<button class="btn sm primary" type="button">حفظ الاستبدال</button>'+
+      '<button class="btn sm" type="button">إلغاء</button>';
+    var box=$('#fileList'); var target=[].slice.call(box.children).filter(function(c){return c.contains&&c.querySelector&&c.querySelector('[data-replace="'+fid+'"]');})[0];
+    if(target&&target.parentNode) target.parentNode.insertBefore(row,target.nextSibling); else box.appendChild(row);
+    var inputs=row.querySelectorAll('input'); var btns=row.querySelectorAll('button');
+    btns[1].addEventListener('click',function(){ row.remove(); });
+    btns[0].addEventListener('click',function(){
+      var u=inputs[0].value.trim(), nm=inputs[1].value.trim();
+      if(!/^https?:\/\//.test(u)){ msg('#fileMsg','لازم لينك يبدأ بـ https://'); return; }
+      f.url=u; if(nm) f.name=nm;
+      writeFile('meta.json',JSON.stringify(META,null,1),'replace file '+fid)
+        .then(function(){ msg('#fileMsg','تم استبدال الملف — ظاهر على الموقع فورًا.',true); renderFiles(); })
+        .catch(function(e){ msg('#fileMsg','خطأ: '+e.message); });
+    });
   }
   function uploadFile(){
     var inp=$('#upFile'); if(!inp.files||!inp.files[0]){msg('#fileMsg','اختر ملفًا أولًا');return;}
