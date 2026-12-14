@@ -97,7 +97,7 @@
         ls.forEach(function(l){
           var nf=(l.files||[]).length;
           h+='<li><a href="lesson.html?l='+esc(lang)+'&id='+encodeURIComponent(l.id)+'">'+
-             '<span class="n">'+l.num+'</span><span class="tt">'+esc(l.title)+'</span>'+
+             '<span class="n">'+l.num+'</span><span class="tt" dir="auto">'+esc(l.title)+'</span>'+
              '<span class="meta">'+(nf?'<span class="badge gray">'+nf+' ملف</span>':'')+'</span></a></li>';
         });
         h+='</ul>';
@@ -105,7 +105,7 @@
           h+='<div class="subhead"><span>مذكرات المستوى وأسئلته</span><span class="line"></span></div><ul class="lessonlist">';
           memos.concat(qs).forEach(function(f){
             h+='<li><a href="'+esc(f.url||f.source)+'" target="_blank" rel="noopener">'+
-               '<span class="n">'+(f.role==='memo'?'مذ':'س')+'</span><span class="tt">'+esc(f.name)+'</span>'+
+               '<span class="n">'+(f.role==='memo'?'مذ':'س')+'</span><span class="tt" dir="auto">'+esc(f.name)+'</span>'+
                '<span class="meta"><span class="badge gray">'+(KIND_LABEL[f.kind]||'ملف')+'</span></span></a></li>';
           });
           h+='</ul>';
@@ -236,7 +236,7 @@
               var t=r.x.text, pos=t.toLowerCase().indexOf(terms[0]), snip='';
               if(pos>=0){ var s=Math.max(0,pos-90); snip=t.slice(s,pos+160).replace(/\s+/g,' '); }
               return '<li><a href="lesson.html?l='+esc(lang)+'&id='+encodeURIComponent(r.x.id)+'">'+
-                '<span class="n">'+r.x.num+'</span><span class="tt">'+esc(r.x.title)+
+                '<span class="n">'+r.x.num+'</span><span class="tt" dir="auto">'+esc(r.x.title)+
                 (snip?'<br><span class="muted">…'+esc(snip)+'…</span>':'')+'</span></a></li>';
             }).join('')+'</ul>';
         });
