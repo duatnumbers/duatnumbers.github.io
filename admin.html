@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم — دليل أرقام الدعاة</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:18px 0}
+  .panel h2{font-size:1.05rem;margin-bottom:10px}
+  label{display:block;font-size:.85rem;color:var(--muted);margin:10px 0 4px;font-weight:600}
+  input[type=text],input[type=password],input[type=tel],textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fdfdfc}
+  textarea{min-height:64px;resize:vertical}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .row>div{flex:1 1 220px;min-width:0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:11px;padding:11px 18px;font-weight:700;min-height:44px}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover{background:var(--green-2)}
+  .btn-ghost{background:#f1f4f2;color:var(--ink);border:1px solid var(--line)}
+  .btn-danger{background:#fdeceb;color:#a5231b;border:1px solid #f5c9c5}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .msg{margin-top:10px;font-size:.9rem;padding:9px 12px;border-radius:10px;display:none}
+  .msg.ok{display:block;background:#e8f5ee;color:#0b5c3f;border:1px solid #bfe3d0}
+  .msg.err{display:block;background:#fdeceb;color:#a5231b;border:1px solid #f5c9c5}
+  .msg.info{display:block;background:#eef3fb;color:#1d3f74;border:1px solid #cfdcf2}
+  .list{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:10px;margin-top:8px}
+  .item{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-inline:0;border-top:0;width:100%;text-align:start}
+  .item:last-child{border-bottom:0}
+  .item:hover{background:#f7faf8}
+  .item b{font-weight:700}
+  .item span{color:var(--muted);font-size:.85rem;direction:ltr;unicode-bidi:isolate}
+  .langpick{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .langpick label{display:inline-flex;align-items:center;gap:5px;margin:0;background:#f7faf8;border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:.85rem;color:var(--ink);font-weight:600}
+  .topbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .muted{color:var(--muted);font-size:.85rem}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand"><span class="brand-text">لوحة التحكم — دليل أرقام الدعاة</span></div>
+    <a href="index.html" class="lang-switch" style="text-decoration:none;padding:6px 12px;font-size:.85rem">عرض الموقع</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 1. first-run setup -->
+  <section id="setup" class="panel hidden">
+    <h2>إعداد أول مرة</h2>
+    <p class="muted">هتحتاج توكن GitHub بصلاحية الكتابة على محتوى ريبو الموقع بس (Contents: Read and write). التوكن بيتخزن في المتصفح ده لوحده ومش بيتبعت لأي حد.</p>
+    <div class="row">
+      <div>
+        <label for="suPw">كلمة السر الجديدة (٨ حروف على الأقل)</label>
+        <input id="suPw" type="password" autocomplete="new-password">
+      </div>
+      <div>
+        <label for="suPw2">تأكيد كلمة السر</label>
+        <input id="suPw2" type="password" autocomplete="new-password">
+      </div>
+    </div>
+    <label for="suToken">توكن GitHub</label>
+    <input id="suToken" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false">
+    <div style="margin-top:14px"><button id="suBtn" class="btn btn-primary">حفظ الإعداد وفتح اللوحة</button></div>
+    <div id="suMsg" class="msg"></div>
+  </section>
+
+  <!-- 2. login -->
+  <section id="login" class="panel hidden">
+    <h2>تسجيل الدخول</h2>
+    <label for="pw">كلمة السر</label>
+    <input id="pw" type="password" autocomplete="current-password">
+    <div style="margin-top:14px"><button id="pwBtn" class="btn btn-primary">دخول</button></div>
+    <div id="pwMsg" class="msg"></div>
+  </section>
+
+  <!-- 3. token missing -->
+  <section id="tokenBox" class="panel hidden">
+    <h2>توكن GitHub</h2>
+    <p class="muted">التوكن مش محفوظ في المتصفح ده. الصقه هنا (صلاحية الكتابة على محتوى الريبو بس).</p>
+    <input id="tk" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false">
+    <div style="margin-top:14px"><button id="tkBtn" class="btn btn-primary">حفظ وفتح اللوحة</button></div>
+    <div id="tkMsg" class="msg"></div>
+  </section>
+
+  <!-- 4. editor -->
+  <section id="editor" class="panel hidden">
+    <div class="topbar">
+      <h2 style="margin:0">الأرقام (<span id="count">0</span>)</h2>
+      <div>
+        <button id="newBtn" class="btn btn-primary">+ إضافة رقم</button>
+        <button id="reloadBtn" class="btn btn-ghost">تحديث من الريبو</button>
+      </div>
+    </div>
+    <div id="edMsg" class="msg"></div>
+    <label for="search">بحث</label>
+    <input id="search" type="text" placeholder="اسم أو رقم">
+    <div class="list" id="list"></div>
+
+    <form id="form" class="hidden" style="margin-top:18px;border-top:1px solid var(--line);padding-top:14px">
+      <h2 id="formTitle">تعديل رقم</h2>
+      <div class="row">
+        <div>
+          <label for="fName">الاسم</label>
+          <input id="fName" type="text" required>
+        </div>
+        <div>
+          <label for="fPhone">رقم الواتساب بالصيغة الدولية (مثال: +966501234567)</label>
+          <input id="fPhone" type="tel" dir="ltr" required>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="fCountry">البلد</label>
+          <input id="fCountry" type="text" list="countryList">
+          <datalist id="countryList"></datalist>
+        </div>
+        <div>
+          <label for="fCity">المدينة (اختياري)</label>
+          <input id="fCity" type="text">
+        </div>
+      </div>
+      <label for="fOrg">الجهة / الجمعية (اختياري)</label>
+      <input id="fOrg" type="text">
+      <label>اللغات</label>
+      <div class="langpick" id="langPick"></div>
+      <label style="margin-top:12px"><input type="checkbox" id="fFemale" style="width:auto;margin-inline-end:6px"> بطاقة نساء</label>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+        <button type="submit" class="btn btn-primary" id="saveBtn">حفظ التعديل</button>
+        <button type="button" class="btn btn-ghost" id="cancelBtn">إلغاء</button>
+        <button type="button" class="btn btn-danger" id="delBtn">حذف الرقم</button>
+      </div>
+    </form>
+
+    <div style="margin-top:22px;border-top:1px solid var(--line);padding-top:14px">
+      <button id="pwChangeBtn" class="btn btn-ghost">تغيير كلمة السر</button>
+      <button id="logoutBtn" class="btn btn-ghost">خروج</button>
+      <span class="muted" style="margin-inline-start:8px">التوكن محفوظ في المتصفح ده بس.</span>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><div class="wrap"><p class="muted">التعديلات بتتحفظ في الريبو مباشرة وتظهر لكل الزوار بعد تحديث الموقع (حوالي دقيقة).</p></div></footer>
+<script src="assets/admin.js"></script>
+</body>
+</html>

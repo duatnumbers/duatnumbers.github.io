@@ -1,1 +1,63 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><meta charset="utf-8"><title>دليل أرقام الدعاة</title><h1>دليل أرقام الدعاة</h1><p>الموقع قيد الإنشاء.</p>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل أرقام الدعاة</title>
+<meta name="description" content="دليل أرقام واتساب دعاة الجاليات وغير المسلمين، للتواصل المباشر ودعوتهم إلى الإسلام.">
+<meta name="theme-color" content="#0b5c3f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b5c3f'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23ffffff' font-family='serif'%3E%D8%AF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 8.6 8.6 0 0 1-3.9-.9L3 21l1.9-5.6A8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5z"/></svg>
+      </span>
+      <span class="brand-text"><span class="long" data-i18n="title">دليل أرقام الدعاة</span><span class="short" data-i18n="shortTitle">دليل الدعاة</span></span>
+    </div>
+    <nav class="lang-switch" aria-label="Language">
+      <button type="button" data-lang="ar" class="active">العربية</button>
+      <button type="button" data-lang="en">English</button>
+      <button type="button" data-lang="ur">اردو</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1 data-i18n="h1">أرقام واتساب للدعوة إلى الله</h1>
+    <p class="tagline" data-i18n="tagline">اختر اللغة أو ابحث بالاسم، ثم تواصل مباشرة على واتساب.</p>
+    <p class="stats" id="stats"></p>
+
+    <div class="search-row">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" data-i18n-ph="searchPh" aria-label="search">
+        <button id="qClear" class="q-clear" type="button" hidden aria-label="clear">&times;</button>
+      </div>
+      <div class="selects">
+        <select id="fLang" aria-label="language filter"></select>
+        <select id="fCountry" aria-label="country filter"></select>
+      </div>
+    </div>
+    <p class="shown" id="shown"></p>
+  </section>
+
+  <section id="results" class="results" aria-live="polite"></section>
+  <div class="more-wrap">
+    <button id="more" class="more" type="button" hidden data-i18n="more">المزيد</button>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p data-i18n="foot">دليل أرقام الدعاة — للتواصل المباشر مع دعاة الجاليات.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
