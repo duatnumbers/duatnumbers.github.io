@@ -11,6 +11,38 @@
    "order": 1,
    "source": "https://t.me/swahilimislim",
    "group": "https://t.me/swahiligroup"
+  },
+  {
+   "id": "fr",
+   "code": "fr",
+   "name": "Français",
+   "name_ar": "الفرنسية",
+   "dir": "ltr",
+   "enabled": false,
+   "order": 2,
+   "source": "https://t.me/francchanelfornewmuslims",
+   "pending": {
+    "items": 108,
+    "levels": 4,
+    "lessons": 92,
+    "note": "الفهرس مستورد من القناة، والمحتوى في جروب مقفول بانتظار التسليم"
+   }
+  },
+  {
+   "id": "pt",
+   "code": "pt",
+   "name": "Português",
+   "name_ar": "البرتغالية",
+   "dir": "ltr",
+   "enabled": false,
+   "order": 3,
+   "source": "https://t.me/novosmuculmanos",
+   "pending": {
+    "items": null,
+    "levels": null,
+    "lessons": null,
+    "note": "القناة وصلت، بانتظار استخراج المحتوى"
+   }
   }
  ],
  "levels": [
