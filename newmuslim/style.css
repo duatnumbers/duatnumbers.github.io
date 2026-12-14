@@ -171,3 +171,10 @@ html,body{max-width:100%;overflow-x:hidden}
 .audiocard .audiotitle{font-weight:800;color:var(--green-dark);margin-bottom:6px;font-size:15px}
 .audirow{align-items:flex-start;flex-wrap:wrap}
 .audirow .fn .audio{margin-top:8px;max-width:100%}
+
+.audirow{display:block}
+.audirow .ic{display:inline-block;margin-bottom:6px}
+.audirow .fn{display:block}
+.audirow .fn .audio{margin-top:8px}
+.audirow .btn{width:100%;margin-top:10px}
+.audirow .fn .nm{font-size:16px;line-height:1.5}
