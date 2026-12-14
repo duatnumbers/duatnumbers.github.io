@@ -835,7 +835,8 @@
    "chars": 5955,
    "files": [
     "m014",
-    "f137"
+    "f137",
+    "fmxngtfc8"
    ],
    "source": "https://t.me/swahiligroup/98"
   },
@@ -9778,6 +9779,21 @@
    "lesson": null,
    "role": "questions",
    "lang": "pt"
+  },
+  {
+   "id": "fmxngtfc8",
+   "name": "upload-test.txt",
+   "label": "upload-test.txt",
+   "file_name": "upload-test.txt",
+   "size": "",
+   "bytes": 48,
+   "kind": "txt",
+   "source": "",
+   "url": "files/sw/mxngtda7-upload-test.txt",
+   "role": "upload",
+   "level": 1,
+   "lesson": "sw-l1-22",
+   "lang": "sw"
   }
  ],
  "stats": {
