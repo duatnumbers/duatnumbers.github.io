@@ -207,7 +207,7 @@
    "questions": [
     "m127"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "fr-l1",
@@ -835,7 +835,8 @@
    "chars": 5955,
    "files": [
     "m014",
-    "f137"
+    "f137",
+    "fmxngvnzc"
    ],
    "source": "https://t.me/swahiligroup/98"
   },
@@ -9778,6 +9779,21 @@
    "lesson": null,
    "role": "questions",
    "lang": "pt"
+  },
+  {
+   "id": "fmxngvnzc",
+   "name": "device-upload-test.txt",
+   "label": "device-upload-test.txt",
+   "file_name": "device-upload-test.txt",
+   "size": "",
+   "bytes": 44,
+   "kind": "txt",
+   "source": "",
+   "url": "files/sw/mxngvmnk-device-upload-test.txt",
+   "role": "upload",
+   "level": 1,
+   "lesson": "sw-l1-22",
+   "lang": "sw"
   }
  ],
  "stats": {
