@@ -25,12 +25,35 @@
   }
   function writeFile(p,text,message){return api('/api/write',{method:'POST',body:{path:p,text:text,message:message}});}
 
-  function loadAll(){
+  function loadAll(force){
+    var CK='nme.cache.v1';
+    if(!force){
+      try{
+        var c=JSON.parse(sessionStorage.getItem(CK)||'null');
+        if(c && c.t && (Date.now()-c.t)<120000 && c.meta && c.bundles){
+          META=c.meta; BUNDLES=c.bundles; window.__fromCache=1;
+          return Promise.resolve();
+        }
+      }catch(e){}
+    }
     return readFile('meta.json').then(function(t){
       META=JSON.parse(t);
-      var lv=(META.levels||[]).slice();
-      var ps=lv.map(function(l){return readFile('lessons-'+l.lang+'-l'+l.num+'.json').then(function(x){BUNDLES[bkey(l.lang,l.num)]=JSON.parse(x);}).catch(function(){});});
-      return Promise.all(ps);
+      var langs=[]; (META.levels||[]).forEach(function(l){ if(langs.indexOf(l.lang)<0) langs.push(l.lang); });
+      var ps=langs.map(function(lg){
+        return readFile('data-'+lg+'.json').then(function(x){
+          var d=JSON.parse(x);
+          Object.keys(d).forEach(function(id){
+            var m=/^(.*)-l(\d+)-/.exec(id);
+            if(m) BUNDLES[bkey(m[1],parseInt(m[2],10))]=d;
+          });
+        }).catch(function(){
+          var lv=(META.levels||[]).filter(function(l){return l.lang===lg;});
+          return Promise.all(lv.map(function(l){return readFile('lessons-'+l.lang+'-l'+l.num+'.json').then(function(x){BUNDLES[bkey(l.lang,l.num)]=JSON.parse(x);}).catch(function(){});}));
+        });
+      });
+      return Promise.all(ps).then(function(){
+        try{ sessionStorage.setItem(CK,JSON.stringify({t:Date.now(),meta:META,bundles:BUNDLES})); }catch(e){}
+      });
     });
   }
 
