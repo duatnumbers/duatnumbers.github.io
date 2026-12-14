@@ -185,3 +185,8 @@ html,body{max-width:100%;overflow-x:hidden}
 .sel{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--gray-2);padding:8px 12px;font:inherit;background:#fbfcfb}
 .sheetrow{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
 .sheetrow .btn{flex:1}
+@media(max-width:430px){
+  .brand{font-size:14px;min-width:0}
+  .brand span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+  .topbar .inner{gap:8px}
+}
