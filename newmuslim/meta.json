@@ -581,8 +581,7 @@
    "title": "Ujumbe wa Kukukaribisha",
    "chars": 735,
    "files": [
-    "m001",
-    "sw-lmxnaer8h"
+    "m001"
    ],
    "source": "https://t.me/swahiligroup/7"
   },
@@ -9779,19 +9778,6 @@
    "lesson": null,
    "role": "questions",
    "lang": "pt"
-  },
-  {
-   "id": "sw-lmxnaer8h",
-   "name": "اختبار إضافة ملف",
-   "size": "",
-   "bytes": 0,
-   "kind": "audio",
-   "source": "",
-   "url": "https://nme-media-files.pages.dev/pt/1.mp3",
-   "level": 1,
-   "lesson": "sw-l1-01",
-   "role": "lesson-file",
-   "lang": "sw"
   }
  ],
  "stats": {
