@@ -28,7 +28,7 @@
    "name": "Português",
    "name_ar": "البرتغالية",
    "dir": "ltr",
-   "enabled": true,
+   "enabled": false,
    "order": 3,
    "source": "https://t.me/novosmuculmanos",
    "pending": {
@@ -47,8 +47,8 @@
    "title": "المستوى الأول",
    "order": 1,
    "lessons": [
-    "sw-l1-02",
     "sw-l1-01",
+    "sw-l1-02",
     "sw-l1-03",
     "sw-l1-04",
     "sw-l1-05",
@@ -76,7 +76,15 @@
    "memos": [
     "m120"
    ],
-   "questions": []
+   "questions": [],
+   "videos": [
+    "big-017",
+    "big-018",
+    "big-019",
+    "big-020",
+    "big-021",
+    "big-023"
+   ]
   },
   {
    "id": "sw-l2",
@@ -207,28 +215,29 @@
    "title": "المستوى الأول",
    "order": 1,
    "lessons": [
-    "sw-l1-02",
-    "sw-l1-01",
-    "sw-l1-03",
-    "sw-l1-04",
-    "sw-l1-05",
-    "sw-l1-06",
-    "sw-l1-07",
-    "sw-l1-08",
-    "sw-l1-09",
-    "sw-l1-10",
-    "sw-l1-11",
-    "sw-l1-12",
-    "sw-l1-13",
-    "sw-l1-14",
-    "sw-l1-15",
-    "sw-l1-16",
-    "sw-l1-17",
-    "sw-l1-18",
-    "sw-l1-19",
-    "sw-l1-20",
-    "sw-l1-21",
-    "sw-l1-22"
+    "fr-l1-01",
+    "fr-l1-02",
+    "fr-l1-03",
+    "fr-l1-04",
+    "fr-l1-05",
+    "fr-l1-06",
+    "fr-l1-07",
+    "fr-l1-08",
+    "fr-l1-09",
+    "fr-l1-10",
+    "fr-l1-11",
+    "fr-l1-12",
+    "fr-l1-13",
+    "fr-l1-14",
+    "fr-l1-15",
+    "fr-l1-16",
+    "fr-l1-17",
+    "fr-l1-18",
+    "fr-l1-19",
+    "fr-l1-20",
+    "fr-l1-21",
+    "fr-l1-22",
+    "fr-l1-23"
    ],
    "lesson_count": 23,
    "from_num": 1,
@@ -238,6 +247,13 @@
    ],
    "questions": [
     "fr-080"
+   ],
+   "videos": [
+    "big-004",
+    "big-005",
+    "big-007",
+    "big-015",
+    "big-022"
    ]
   },
   {
@@ -366,260 +382,16 @@
  ],
  "lessons": [
   {
-   "id": "fr-l1-01",
-   "lang": "fr",
+   "id": "sw-l1-01",
+   "lang": "sw",
    "level": 1,
    "num": 1,
-   "title": "Message de bienvenue",
-   "chars": 828,
-   "files": [],
-   "source": "https://t.me/c/3945804359/6"
-  },
-  {
-   "id": "fr-l1-02",
-   "lang": "fr",
-   "level": 1,
-   "num": 2,
-   "title": "Explication du Témoignage \"Lā ilāha illa Allāh\" (Il n'y a de divinité digne d'adoration qu'Allah) 🌸🌿",
-   "chars": 3922,
-   "files": [],
-   "source": "https://t.me/c/3945804359/9"
-  },
-  {
-   "id": "fr-l1-03",
-   "lang": "fr",
-   "level": 1,
-   "num": 3,
-   "title": "Ce site, qui contient une énorme quantité de ressources, a été développé pour les nouveaux musulmans (hommes et femmes) et toute personne souhaitant acquérir des connaissances.",
-   "chars": 567,
-   "files": [],
-   "source": "https://t.me/c/3945804359/12"
-  },
-  {
-   "id": "fr-l1-04",
-   "lang": "fr",
-   "level": 1,
-   "num": 4,
-   "title": "Ô délégation du Miséricordieux ! Le Tawhid est le noyau de l'adoration et son but final. S'il est retiré, l'adoration perd sa valeur, même si elle est abondante.",
-   "chars": 925,
+   "title": "Ujumbe wa Kukukaribisha",
+   "chars": 706,
    "files": [
-    "fr-016"
+    "m001"
    ],
-   "source": "https://t.me/c/3945804359/17"
-  },
-  {
-   "id": "fr-l1-05",
-   "lang": "fr",
-   "level": 1,
-   "num": 5,
-   "title": "Thème : Les Cinq Piliers de l'Islam",
-   "chars": 3270,
-   "files": [],
-   "source": "https://t.me/c/3945804359/21"
-  },
-  {
-   "id": "fr-l1-06",
-   "lang": "fr",
-   "level": 1,
-   "num": 6,
-   "title": "Thème : La Prière (As-Salah) et la Pureté (At-Taharah) 🌸🌿",
-   "chars": 3290,
-   "files": [],
-   "source": "https://t.me/c/3945804359/23"
-  },
-  {
-   "id": "fr-l1-07",
-   "lang": "fr",
-   "level": 1,
-   "num": 7,
-   "title": "Questions sur l'Istinja (Purification)",
-   "chars": 3390,
-   "files": [],
-   "source": "https://t.me/c/3945804359/194"
-  },
-  {
-   "id": "fr-l1-08",
-   "lang": "fr",
-   "level": 1,
-   "num": 8,
-   "title": "Description du Wudu (Ablution Islamique) ✨",
-   "chars": 3219,
-   "files": [],
-   "source": "https://t.me/c/3945804359/36"
-  },
-  {
-   "id": "fr-l1-09",
-   "lang": "fr",
-   "level": 1,
-   "num": 9,
-   "title": "Questions sur l'Ablution (Wudu) 🌿",
-   "chars": 3857,
-   "files": [],
-   "source": "https://t.me/c/3945804359/40"
-  },
-  {
-   "id": "fr-l1-10",
-   "lang": "fr",
-   "level": 1,
-   "num": 10,
-   "title": "Questions à choix multiples (QCM) 🌿",
-   "chars": 4405,
-   "files": [
-    "fr-001"
-   ],
-   "source": "https://t.me/c/3945804359/206"
-  },
-  {
-   "id": "fr-l1-11",
-   "lang": "fr",
-   "level": 1,
-   "num": 11,
-   "title": "Questionnaire à Choix Multiples sur la Pureté et les Règles du Ghusl ✨",
-   "chars": 3946,
-   "files": [
-    "fr-002"
-   ],
-   "source": "https://t.me/c/3945804359/208"
-  },
-  {
-   "id": "fr-l1-12",
-   "lang": "fr",
-   "level": 1,
-   "num": 12,
-   "title": "Dans la Bible (doctrine chrétienne) et les conceptions de la divinité :",
-   "chars": 3569,
-   "files": [
-    "fr-003"
-   ],
-   "source": "https://t.me/c/3945804359/211"
-  },
-  {
-   "id": "fr-l1-13",
-   "lang": "fr",
-   "level": 1,
-   "num": 13,
-   "title": "Les messagers ont été envoyés pour enseigner ce droit, instruire sur ce qui est obligatoire et ce qui est interdit, afin que personne ne dise:",
-   "chars": 3567,
-   "files": [
-    "fr-004"
-   ],
-   "source": "https://t.me/c/3945804359/60"
-  },
-  {
-   "id": "fr-l1-14",
-   "lang": "fr",
-   "level": 1,
-   "num": 14,
-   "title": "Sa bonté envers son père : il l’appela à adorer Dieu, mais son père le menaça de le lapider.",
-   "chars": 4172,
-   "files": [
-    "fr-005"
-   ],
-   "source": "https://t.me/c/3945804359/216"
-  },
-  {
-   "id": "fr-l1-15",
-   "lang": "fr",
-   "level": 1,
-   "num": 15,
-   "title": "Les Signes de la Prophétie du Prophète Muhammad ✨",
-   "chars": 78,
-   "files": [
-    "fr-071"
-   ],
-   "source": "https://t.me/c/3945804359/62"
-  },
-  {
-   "id": "fr-l1-16",
-   "lang": "fr",
-   "level": 1,
-   "num": 16,
-   "title": "Questions sur les Menstrues et leurs Règles",
-   "chars": 4642,
-   "files": [
-    "fr-006",
-    "fr-007"
-   ],
-   "source": "https://t.me/c/3945804359/230"
-  },
-  {
-   "id": "fr-l1-17",
-   "lang": "fr",
-   "level": 1,
-   "num": 17,
-   "title": "1. Laver les traces de sang et utiliser une barrière : Avant le Wudu, elle doit laver les traces de sang de la région intime et placer une barrière (comme du coton, un tissu ou des serviettes hygiéniq",
-   "chars": 3337,
-   "files": [],
-   "source": "https://t.me/c/3945804359/73"
-  },
-  {
-   "id": "fr-l1-18",
-   "lang": "fr",
-   "level": 1,
-   "num": 18,
-   "title": "17. Quelle est la règle pour le jeûne manqué pendant les lochies ?",
-   "chars": 289,
-   "files": [
-    "fr-008",
-    "fr-077"
-   ],
-   "source": "https://t.me/c/3945804359/86"
-  },
-  {
-   "id": "fr-l1-19",
-   "lang": "fr",
-   "level": 1,
-   "num": 19,
-   "title": "Conditions de la Prière (Shurūṭ as-Ṣalāh)",
-   "chars": 5525,
-   "files": [
-    "fr-009"
-   ],
-   "source": "https://t.me/c/3945804359/287"
-  },
-  {
-   "id": "fr-l1-20",
-   "lang": "fr",
-   "level": 1,
-   "num": 20,
-   "title": "14. Quand commence l'heure de la prière de Isha ?",
-   "chars": 2037,
-   "files": [
-    "fr-010"
-   ],
-   "source": "https://t.me/c/3945804359/94"
-  },
-  {
-   "id": "fr-l1-21",
-   "lang": "fr",
-   "level": 1,
-   "num": 21,
-   "title": "Ce lien .. ⤵️",
-   "chars": 238,
-   "files": [],
-   "source": "https://t.me/c/3945804359/97"
-  },
-  {
-   "id": "fr-l1-22",
-   "lang": "fr",
-   "level": 1,
-   "num": 22,
-   "title": "Je vous remercie de votre interaction avec les cours et j'espère que vous avez bien écouté l'enregistrement de la Sourate Al-Fatiha avec la voix du Cheikh Muhammad Siddiq Al-Minshawi.",
-   "chars": 702,
-   "files": [
-    "fr-064"
-   ],
-   "source": "https://t.me/c/3945804359/102"
-  },
-  {
-   "id": "fr-l1-23",
-   "lang": "fr",
-   "level": 1,
-   "num": 23,
-   "title": "Orientations pour le nouveau musulman pendant la prière 🌿",
-   "chars": 1864,
-   "files": [],
-   "source": "https://t.me/c/3945804359/106"
+   "source": "https://t.me/swahiligroup/7"
   },
   {
    "id": "sw-l1-02",
@@ -632,18 +404,6 @@
     "m013"
    ],
    "source": "https://t.me/swahiligroup/3"
-  },
-  {
-   "id": "sw-l1-01",
-   "lang": "sw",
-   "level": 1,
-   "num": 1,
-   "title": "Ujumbe wa Kukukaribisha",
-   "chars": 706,
-   "files": [
-    "m001"
-   ],
-   "source": "https://t.me/swahiligroup/7"
   },
   {
    "id": "sw-l1-03",
@@ -857,7 +617,9 @@
    "num": 20,
    "title": "Jinsi ya Kuswali",
    "chars": 17085,
-   "files": [],
+   "files": [
+    "big-016"
+   ],
    "source": "https://t.me/swahiligroup/90"
   },
   {
@@ -1260,7 +1022,8 @@
    "title": "Moto: Sifa Zake na Aina za Adhabu Ndani Yake",
    "chars": 24723,
    "files": [
-    "m055"
+    "m055",
+    "big-001"
    ],
    "source": "https://t.me/swahiligroup/316"
   },
@@ -1726,6 +1489,264 @@
    "source": "https://t.me/swahiligroup/594"
   },
   {
+   "id": "fr-l1-01",
+   "lang": "fr",
+   "level": 1,
+   "num": 1,
+   "title": "Message de bienvenue",
+   "chars": 828,
+   "files": [],
+   "source": "https://t.me/c/3945804359/6"
+  },
+  {
+   "id": "fr-l1-02",
+   "lang": "fr",
+   "level": 1,
+   "num": 2,
+   "title": "Explication du Témoignage \"Lā ilāha illa Allāh\" (Il n'y a de divinité digne d'adoration qu'Allah) 🌸🌿",
+   "chars": 3922,
+   "files": [],
+   "source": "https://t.me/c/3945804359/9"
+  },
+  {
+   "id": "fr-l1-03",
+   "lang": "fr",
+   "level": 1,
+   "num": 3,
+   "title": "Ce site, qui contient une énorme quantité de ressources, a été développé pour les nouveaux musulmans (hommes et femmes) et toute personne souhaitant acquérir des connaissances.",
+   "chars": 567,
+   "files": [],
+   "source": "https://t.me/c/3945804359/12"
+  },
+  {
+   "id": "fr-l1-04",
+   "lang": "fr",
+   "level": 1,
+   "num": 4,
+   "title": "Ô délégation du Miséricordieux ! Le Tawhid est le noyau de l'adoration et son but final. S'il est retiré, l'adoration perd sa valeur, même si elle est abondante.",
+   "chars": 925,
+   "files": [
+    "fr-016"
+   ],
+   "source": "https://t.me/c/3945804359/17"
+  },
+  {
+   "id": "fr-l1-05",
+   "lang": "fr",
+   "level": 1,
+   "num": 5,
+   "title": "Thème : Les Cinq Piliers de l'Islam",
+   "chars": 3270,
+   "files": [],
+   "source": "https://t.me/c/3945804359/21"
+  },
+  {
+   "id": "fr-l1-06",
+   "lang": "fr",
+   "level": 1,
+   "num": 6,
+   "title": "Thème : La Prière (As-Salah) et la Pureté (At-Taharah) 🌸🌿",
+   "chars": 3290,
+   "files": [],
+   "source": "https://t.me/c/3945804359/23"
+  },
+  {
+   "id": "fr-l1-07",
+   "lang": "fr",
+   "level": 1,
+   "num": 7,
+   "title": "Questions sur l'Istinja (Purification)",
+   "chars": 3390,
+   "files": [],
+   "source": "https://t.me/c/3945804359/194"
+  },
+  {
+   "id": "fr-l1-08",
+   "lang": "fr",
+   "level": 1,
+   "num": 8,
+   "title": "Description du Wudu (Ablution Islamique) ✨",
+   "chars": 3219,
+   "files": [],
+   "source": "https://t.me/c/3945804359/36"
+  },
+  {
+   "id": "fr-l1-09",
+   "lang": "fr",
+   "level": 1,
+   "num": 9,
+   "title": "Questions sur l'Ablution (Wudu) 🌿",
+   "chars": 3857,
+   "files": [],
+   "source": "https://t.me/c/3945804359/40"
+  },
+  {
+   "id": "fr-l1-10",
+   "lang": "fr",
+   "level": 1,
+   "num": 10,
+   "title": "Questions à choix multiples (QCM) 🌿",
+   "chars": 4405,
+   "files": [
+    "fr-001"
+   ],
+   "source": "https://t.me/c/3945804359/206"
+  },
+  {
+   "id": "fr-l1-11",
+   "lang": "fr",
+   "level": 1,
+   "num": 11,
+   "title": "Questionnaire à Choix Multiples sur la Pureté et les Règles du Ghusl ✨",
+   "chars": 3946,
+   "files": [
+    "fr-002"
+   ],
+   "source": "https://t.me/c/3945804359/208"
+  },
+  {
+   "id": "fr-l1-12",
+   "lang": "fr",
+   "level": 1,
+   "num": 12,
+   "title": "Dans la Bible (doctrine chrétienne) et les conceptions de la divinité :",
+   "chars": 3569,
+   "files": [
+    "fr-003"
+   ],
+   "source": "https://t.me/c/3945804359/211"
+  },
+  {
+   "id": "fr-l1-13",
+   "lang": "fr",
+   "level": 1,
+   "num": 13,
+   "title": "Les messagers ont été envoyés pour enseigner ce droit, instruire sur ce qui est obligatoire et ce qui est interdit, afin que personne ne dise:",
+   "chars": 3567,
+   "files": [
+    "fr-004"
+   ],
+   "source": "https://t.me/c/3945804359/60"
+  },
+  {
+   "id": "fr-l1-14",
+   "lang": "fr",
+   "level": 1,
+   "num": 14,
+   "title": "Sa bonté envers son père : il l’appela à adorer Dieu, mais son père le menaça de le lapider.",
+   "chars": 4172,
+   "files": [
+    "fr-005"
+   ],
+   "source": "https://t.me/c/3945804359/216"
+  },
+  {
+   "id": "fr-l1-15",
+   "lang": "fr",
+   "level": 1,
+   "num": 15,
+   "title": "Les Signes de la Prophétie du Prophète Muhammad ✨",
+   "chars": 78,
+   "files": [
+    "fr-071"
+   ],
+   "source": "https://t.me/c/3945804359/62"
+  },
+  {
+   "id": "fr-l1-16",
+   "lang": "fr",
+   "level": 1,
+   "num": 16,
+   "title": "Questions sur les Menstrues et leurs Règles",
+   "chars": 4642,
+   "files": [
+    "fr-006",
+    "fr-007"
+   ],
+   "source": "https://t.me/c/3945804359/230"
+  },
+  {
+   "id": "fr-l1-17",
+   "lang": "fr",
+   "level": 1,
+   "num": 17,
+   "title": "1. Laver les traces de sang et utiliser une barrière : Avant le Wudu, elle doit laver les traces de sang de la région intime et placer une barrière (comme du coton, un tissu ou des serviettes hygiéniq",
+   "chars": 3337,
+   "files": [],
+   "source": "https://t.me/c/3945804359/73"
+  },
+  {
+   "id": "fr-l1-18",
+   "lang": "fr",
+   "level": 1,
+   "num": 18,
+   "title": "17. Quelle est la règle pour le jeûne manqué pendant les lochies ?",
+   "chars": 289,
+   "files": [
+    "fr-008",
+    "fr-077"
+   ],
+   "source": "https://t.me/c/3945804359/86"
+  },
+  {
+   "id": "fr-l1-19",
+   "lang": "fr",
+   "level": 1,
+   "num": 19,
+   "title": "Conditions de la Prière (Shurūṭ as-Ṣalāh)",
+   "chars": 5525,
+   "files": [
+    "fr-009"
+   ],
+   "source": "https://t.me/c/3945804359/287"
+  },
+  {
+   "id": "fr-l1-20",
+   "lang": "fr",
+   "level": 1,
+   "num": 20,
+   "title": "14. Quand commence l'heure de la prière de Isha ?",
+   "chars": 2037,
+   "files": [
+    "fr-010"
+   ],
+   "source": "https://t.me/c/3945804359/94"
+  },
+  {
+   "id": "fr-l1-21",
+   "lang": "fr",
+   "level": 1,
+   "num": 21,
+   "title": "Ce lien .. ⤵️",
+   "chars": 238,
+   "files": [
+    "big-006"
+   ],
+   "source": "https://t.me/c/3945804359/97"
+  },
+  {
+   "id": "fr-l1-22",
+   "lang": "fr",
+   "level": 1,
+   "num": 22,
+   "title": "Je vous remercie de votre interaction avec les cours et j'espère que vous avez bien écouté l'enregistrement de la Sourate Al-Fatiha avec la voix du Cheikh Muhammad Siddiq Al-Minshawi.",
+   "chars": 702,
+   "files": [
+    "fr-064"
+   ],
+   "source": "https://t.me/c/3945804359/102"
+  },
+  {
+   "id": "fr-l1-23",
+   "lang": "fr",
+   "level": 1,
+   "num": 23,
+   "title": "Orientations pour le nouveau musulman pendant la prière 🌿",
+   "chars": 1864,
+   "files": [],
+   "source": "https://t.me/c/3945804359/106"
+  },
+  {
    "id": "fr-l2-24",
    "lang": "fr",
    "level": 2,
@@ -2164,7 +2185,9 @@
    "num": 62,
    "title": "Apprenez facilement la sourate Al-ʿAṣr ! 🕌✨",
    "chars": 72,
-   "files": [],
+   "files": [
+    "big-025"
+   ],
    "source": "https://t.me/c/3945804359/335"
   },
   {
@@ -5455,6 +5478,381 @@
    "lesson": "fr-l3-56",
    "role": "lesson-file",
    "lang": "fr"
+  },
+  {
+   "id": "big-001",
+   "name": "53.mp3",
+   "label": "53.mp3",
+   "file_name": "53.mp3",
+   "size": "",
+   "bytes": 36574397,
+   "kind": "audio",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/53.mp3",
+   "level": 3,
+   "lesson": "sw-l3-53",
+   "role": "audio",
+   "lang": "sw"
+  },
+  {
+   "id": "big-002",
+   "name": "Aprenda_a_Rezar_Quatro_Rak‘ahs_Quatro_Unidades_de_Oração.mp4",
+   "label": "Aprenda_a_Rezar_Quatro_Rak‘ahs_Quatro_Unidades_de_Oração.mp4",
+   "file_name": "Aprenda_a_Rezar_Quatro_Rak.ahs_Quatro_Unidades_de_Oracao.mp4",
+   "size": "",
+   "bytes": 99561041,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Aprenda_a_Rezar_Quatro_Rak.ahs_Quatro_Unidades_de_Oracao.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-003",
+   "name": "Aula A Oraço Voluntária Absoluta.mp4",
+   "label": "Aula A Oraço Voluntária Absoluta.mp4",
+   "file_name": "Aula.A.Oraco.Voluntaria.Absoluta.mp4",
+   "size": "",
+   "bytes": 64224848,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Aula.A.Oraco.Voluntaria.Absoluta.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-004",
+   "name": "Comment accomplir la prière du Fajr étape par étape.mp4",
+   "label": "Comment accomplir la prière du Fajr étape par étape.mp4",
+   "file_name": "Comment.accomplir.la.priere.du.Fajr.etape.par.etape.mp4",
+   "size": "",
+   "bytes": 53141796,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Comment.accomplir.la.priere.du.Fajr.etape.par.etape.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "fr"
+  },
+  {
+   "id": "big-005",
+   "name": "Comment accomplir la prière du Maghrib étape par étape.mp4",
+   "label": "Comment accomplir la prière du Maghrib étape par étape.mp4",
+   "file_name": "Comment.accomplir.la.priere.du.Maghrib.etape.par.etape.mp4",
+   "size": "",
+   "bytes": 74645479,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Comment.accomplir.la.priere.du.Maghrib.etape.par.etape.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "fr"
+  },
+  {
+   "id": "big-006",
+   "name": "comment prier en islam etape par etape.mp4",
+   "label": "comment prier en islam etape par etape.mp4",
+   "file_name": "comment.prier.en.islam.etape.par.etape.mp4",
+   "size": "",
+   "bytes": 44999632,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/comment.prier.en.islam.etape.par.etape.mp4",
+   "level": 1,
+   "lesson": "fr-l1-21",
+   "role": "video",
+   "lang": "fr"
+  },
+  {
+   "id": "big-007",
+   "name": "Comment_accomplir_les_quatre_rak‘ats_des_prières_de_Dhuhr,_Asr_et.mp4",
+   "label": "Comment_accomplir_les_quatre_rak‘ats_des_prières_de_Dhuhr,_Asr_et.mp4",
+   "file_name": "Comment_accomplir_les_quatre_rak.ats_des_prieres_de_Dhuhr._Asr_et.mp4",
+   "size": "",
+   "bytes": 90954716,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Comment_accomplir_les_quatre_rak.ats_des_prieres_de_Dhuhr._Asr_et.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "fr"
+  },
+  {
+   "id": "big-008",
+   "name": "Como realizar a oração do Maghrib.mp4",
+   "label": "Como realizar a oração do Maghrib.mp4",
+   "file_name": "Como.realizar.a.oracao.do.Maghrib.mp4",
+   "size": "",
+   "bytes": 75353286,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como.realizar.a.oracao.do.Maghrib.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-009",
+   "name": "(Como rezar a oração do Fajr passo a passo).mp4",
+   "label": "(Como rezar a oração do Fajr passo a passo).mp4",
+   "file_name": "Como.rezar.a.oracao.do.Fajr.passo.a.passo.mp4",
+   "size": "",
+   "bytes": 52843039,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como.rezar.a.oracao.do.Fajr.passo.a.passo.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-010",
+   "name": "(Como rezar a oração do Maghrib passo a passo).mp4",
+   "label": "(Como rezar a oração do Maghrib passo a passo).mp4",
+   "file_name": "Como.rezar.a.oracao.do.Maghrib.passo.a.passo.mp4",
+   "size": "",
+   "bytes": 74576775,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como.rezar.a.oracao.do.Maghrib.passo.a.passo.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-011",
+   "name": "Como rezar no Islã passo a passo.mp4",
+   "label": "Como rezar no Islã passo a passo.mp4",
+   "file_name": "Como.rezar.no.Isla.passo.a.passo.mp4",
+   "size": "",
+   "bytes": 118588894,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como.rezar.no.Isla.passo.a.passo.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-012",
+   "name": "Como rezar o Fajr (oração do amanhecer passo a passo).mp4",
+   "label": "Como rezar o Fajr (oração do amanhecer passo a passo).mp4",
+   "file_name": "Como.rezar.o.Fajr.oracao.do.amanhecer.passo.a.passo.mp4",
+   "size": "",
+   "bytes": 66789400,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como.rezar.o.Fajr.oracao.do.amanhecer.passo.a.passo.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-013",
+   "name": "Como_fazer_a_oração_islâmica_completa_–_do_início_ao_fim.mp4",
+   "label": "Como_fazer_a_oração_islâmica_completa_–_do_início_ao_fim.mp4",
+   "file_name": "Como_fazer_a_oracao_islamica_completa_._do_inicio_ao_fim.mp4",
+   "size": "",
+   "bytes": 175291147,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como_fazer_a_oracao_islamica_completa_._do_inicio_ao_fim.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-014",
+   "name": "Como_rezar_quatro_rak'ats_do_Dhuhr,_Asr_e_Isha_passo_a_passo.mp4",
+   "label": "Como_rezar_quatro_rak'ats_do_Dhuhr,_Asr_e_Isha_passo_a_passo.mp4",
+   "file_name": "Como_rezar_quatro_rak.ats_do_Dhuhr._Asr_e_Isha_passo_a_passo.mp4",
+   "size": "",
+   "bytes": 91033491,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Como_rezar_quatro_rak.ats_do_Dhuhr._Asr_e_Isha_passo_a_passo.mp4",
+   "level": null,
+   "lesson": null,
+   "role": "video",
+   "lang": "pt"
+  },
+  {
+   "id": "big-015",
+   "name": "Enseignement de la sourate An-Nâs.mp4",
+   "label": "Enseignement de la sourate An-Nâs.mp4",
+   "file_name": "Enseignement.de.la.sourate.An-Nas.mp4",
+   "size": "",
+   "bytes": 40527441,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Enseignement.de.la.sourate.An-Nas.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "fr"
+  },
+  {
+   "id": "big-016",
+   "name": "Jinsi ya Kuswali.mp4",
+   "label": "Jinsi ya Kuswali.mp4",
+   "file_name": "Jinsi.ya.Kuswali.mp4",
+   "size": "",
+   "bytes": 45055121,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Jinsi.ya.Kuswali.mp4",
+   "level": 1,
+   "lesson": "sw-l1-20",
+   "role": "video",
+   "lang": "sw"
+  },
+  {
+   "id": "big-017",
+   "name": "Jinsi ya kuswali Swala ya Alfajiri.mp4",
+   "label": "Jinsi ya kuswali Swala ya Alfajiri.mp4",
+   "file_name": "Jinsi.ya.kuswali.Swala.ya.Alfajiri.mp4",
+   "size": "",
+   "bytes": 53097168,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Jinsi.ya.kuswali.Swala.ya.Alfajiri.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "sw"
+  },
+  {
+   "id": "big-018",
+   "name": "Jinsi ya kuswali Swala ya Maghrib.mp4",
+   "label": "Jinsi ya kuswali Swala ya Maghrib.mp4",
+   "file_name": "Jinsi.ya.kuswali.Swala.ya.Maghrib.mp4",
+   "size": "",
+   "bytes": 74589621,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Jinsi.ya.kuswali.Swala.ya.Maghrib.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "sw"
+  },
+  {
+   "id": "big-019",
+   "name": "JINSI_YA_KUCHUKUA_UDHU_KAMA_ALIVYOFUNDISHA_MTUME_MUHAMMAD_S_A_W.mp4",
+   "label": "JINSI_YA_KUCHUKUA_UDHU_KAMA_ALIVYOFUNDISHA_MTUME_MUHAMMAD_S_A_W.mp4",
+   "file_name": "JINSI_YA_KUCHUKUA_UDHU_KAMA_ALIVYOFUNDISHA_MTUME_MUHAMMAD_S_A_W.mp4",
+   "size": "",
+   "bytes": 278900483,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/JINSI_YA_KUCHUKUA_UDHU_KAMA_ALIVYOFUNDISHA_MTUME_MUHAMMAD_S_A_W.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "sw"
+  },
+  {
+   "id": "big-020",
+   "name": "Jinsi_ya_kuswali_rakaa_nne_za_Adhuhuri,_Alasiri_na_Isha_hatua_kwa.mp4",
+   "label": "Jinsi_ya_kuswali_rakaa_nne_za_Adhuhuri,_Alasiri_na_Isha_hatua_kwa.mp4",
+   "file_name": "Jinsi_ya_kuswali_rakaa_nne_za_Adhuhuri._Alasiri_na_Isha_hatua_kwa.mp4",
+   "size": "",
+   "bytes": 91268280,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Jinsi_ya_kuswali_rakaa_nne_za_Adhuhuri._Alasiri_na_Isha_hatua_kwa.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "sw"
+  },
+  {
+   "id": "big-021",
+   "name": "kufundisha Surat Al-‘Asr.mp4",
+   "label": "kufundisha Surat Al-‘Asr.mp4",
+   "file_name": "kufundisha.Surat.Al-.Asr.mp4",
+   "size": "",
+   "bytes": 33681178,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/kufundisha.Surat.Al-.Asr.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "sw"
+  },
+  {
+   "id": "big-022",
+   "name": "Les ablutions en 3 minutes..mp4",
+   "label": "Les ablutions en 3 minutes..mp4",
+   "file_name": "Les.ablutions.en.3.minutes.mp4",
+   "size": "",
+   "bytes": 132166863,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Les.ablutions.en.3.minutes.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "fr"
+  },
+  {
+   "id": "big-023",
+   "name": "Mafunzo ya Surah An-Nās.mp4",
+   "label": "Mafunzo ya Surah An-Nās.mp4",
+   "file_name": "Mafunzo.ya.Surah.An-Nas.mp4",
+   "size": "",
+   "bytes": 40179002,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Mafunzo.ya.Surah.An-Nas.mp4",
+   "level": 1,
+   "lesson": null,
+   "role": "levelvideo",
+   "lang": "sw"
+  },
+  {
+   "id": "big-024",
+   "name": "Ngome ya Muislamu.pdf",
+   "label": "Ngome ya Muislamu.pdf",
+   "file_name": "Ngome.ya.Muislamu.pdf",
+   "size": "",
+   "bytes": 69657126,
+   "kind": "pdf",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Ngome.ya.Muislamu.pdf",
+   "level": null,
+   "lesson": null,
+   "role": "extra",
+   "lang": "sw"
+  },
+  {
+   "id": "big-025",
+   "name": "Sūrat al-ʿAṣr.mp4",
+   "label": "Sūrat al-ʿAṣr.mp4",
+   "file_name": "Surat.al-.A.r.mp4",
+   "size": "",
+   "bytes": 36319256,
+   "kind": "video",
+   "source": "",
+   "url": "https://github.com/duatnumbers/duatnumbers.github.io/releases/download/big-files-v1/Surat.al-.A.r.mp4",
+   "level": 3,
+   "lesson": "fr-l3-62",
+   "role": "video",
+   "lang": "fr"
   }
  ],
  "stats": {
@@ -5463,7 +5861,7 @@
   "missing_lessons": [
    60
   ],
-  "files": 215,
+  "files": 240,
   "audio": 68,
   "pdf": 6,
   "txt": 57,
