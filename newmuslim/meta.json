@@ -408,7 +408,8 @@
     "pt-l1-20",
     "pt-l1-21",
     "pt-l1-22",
-    "pt-l1-23"
+    "pt-l1-23",
+    "pt-l1-03"
    ],
    "lesson_count": 23,
    "from_num": 1,
@@ -476,8 +477,7 @@
     "pt-l2-43",
     "pt-l2-44",
     "pt-l2-45",
-    "pt-l2-46",
-    "pt-l1-03"
+    "pt-l2-46"
    ],
    "lesson_count": 23,
    "from_num": 24,
@@ -2769,7 +2769,7 @@
   {
    "id": "pt-l1-03",
    "lang": "pt",
-   "level": 2,
+   "level": 1,
    "num": 3,
    "title": "Este site, que contém uma enorme quantidade de recursos, foi desenvolvido para novos muçulmanos (homens e mulheres) e qualquer pessoa que queira adquirir conhecimento.",
    "chars": 507,
