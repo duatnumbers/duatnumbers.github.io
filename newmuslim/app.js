@@ -301,7 +301,7 @@
       if(!L){ $('#levels').innerHTML='<div class="empty">هذه اللغة غير مفعّلة.</div>'; return; }
       $('#langname').textContent=L.name+' — '+L.name_ar;
       document.title='فهرس '+L.name+' | منصة تعليم المسلم الجديد';
-      var levels=(m.levels||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.order-b.order;});
+      var levels=(m.levels||[]).filter(function(x){return x.lang===lang && !x.hidden;}).sort(function(a,b){return a.order-b.order;});
       var box=$('#levels'); box.innerHTML='';
       if(!levels.length){ box.innerHTML='<div class="empty">لا يوجد منهج منشور لهذه اللغة بعد.</div>'; return; }
       levels.forEach(function(lv,idx){
@@ -357,6 +357,7 @@
       var l=lessonById(m,id);
       if(!l){ $('#main').innerHTML='<div class="empty">هذا الدرس غير موجود.</div>'; return; }
       var lv=(m.levels||[]).filter(function(x){return x.lang===l.lang&&x.num===l.level;})[0];
+      if(lv&&lv.hidden){ document.getElementById('main').innerHTML='<div class="empty">هذا القسم مخفي حاليًا.</div>'; return; }
       document.title=l.title+' | منصة تعليم المسلم الجديد';
       var order=[]; (m.levels||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.order-b.order;}).forEach(function(lv){ (lv.lessons||[]).forEach(function(id){order.push(id);}); });
       var all=order.map(function(x){return lessonById(m,x);}).filter(Boolean);
@@ -507,7 +508,7 @@
     loadMeta().then(function(m){
       var L=(m.languages||[]).filter(function(x){return x.id===lang;})[0];
       $('#langname').textContent=L?L.name:'';
-      var levels=(m.levels||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.order-b.order;});
+      var levels=(m.levels||[]).filter(function(x){return x.lang===lang && !x.hidden;}).sort(function(a,b){return a.order-b.order;});
       var box=$('#audios'); box.innerHTML='';
       levels.forEach(function(lv){
         var ls=(lv.lessons||[]).map(function(id){return lessonById(m,id);}).filter(Boolean);
