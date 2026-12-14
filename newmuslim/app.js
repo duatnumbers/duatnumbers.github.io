@@ -53,8 +53,10 @@
       '<span class="spacer"></span>'+
       '<a class="iconbtn" href="search.html?l='+esc(lang)+'" title="بحث" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>'+
       '<a class="iconbtn" href="curriculum.html?l='+esc(lang)+'" title="فهرس المنهج" aria-label="فهرس المنهج"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>'+
+      '<button class="iconbtn" id="setBtn" type="button" title="الإعدادات" aria-label="الإعدادات"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></button>'+
       '</div>';
     document.body.insertBefore(bar,document.body.firstChild);
+    var sb=document.getElementById('setBtn'); if(sb) sb.addEventListener('click',openSettings);
     if(!$('footer.site')){
       var f=document.createElement('footer'); f.className='site';
       f.innerHTML='<div class="wrap">المحتوى مُستورد من قنوات المصدر كما هو، دون تغيير في الترتيب أو النص. '+
@@ -62,6 +64,56 @@
       document.body.appendChild(f);
     }
   }
+
+  var INSTALL_EVT=null;
+  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); INSTALL_EVT=e; var b=document.getElementById('installBtn'); if(b){b.disabled=false;b.textContent='ثبّت التطبيق على الجهاز';} });
+
+  function openSettings(){
+    var sh=document.getElementById('nmeSettings'); if(sh){ sh.hidden=false; return; }
+    sh=document.createElement('div'); sh.id='nmeSettings'; sh.className='sheet-wrap';
+    sh.innerHTML='<div class="sheet-bg"></div><div class="sheet" role="dialog" aria-label="الإعدادات">'+
+      '<div class="sheet-head"><strong>الإعدادات</strong><button class="iconbtn" id="closeSet" aria-label="إغلاق">✕</button></div>'+
+      '<label class="f">اللغة الافتراضية (يفتح بها الموقع في كل مرة)</label>'+
+      '<select id="defLang" class="sel"></select>'+
+      '<div class="sheetrow"><button class="btn primary" id="installBtn" disabled>التطبيق غير جاهز للتثبيت بعد</button></div>'+
+      '<div class="sheetrow muted" id="offlineState">…</div>'+
+      '<div class="sheetrow"><a class="btn" href="audio.html">قائمة الصوتيات</a><a class="btn" href="curriculum.html">الفهرس</a></div>'+
+      '</div>';
+    document.body.appendChild(sh);
+    sh.querySelector('.sheet-bg').addEventListener('click',function(){sh.hidden=true;});
+    sh.querySelector('#closeSet').addEventListener('click',function(){sh.hidden=true;});
+    sh.querySelector('#installBtn').addEventListener('click',function(){
+      if(!INSTALL_EVT){ return; }
+      INSTALL_EVT.prompt(); INSTALL_EVT=null;
+      this.textContent='تم إرسال طلب التثبيت';
+    });
+    loadMeta().then(function(m){
+      var sel=sh.querySelector('#defLang'); sel.innerHTML='';
+      (m.languages||[]).filter(function(l){return l.enabled;}).forEach(function(l){
+        var o=document.createElement('option'); o.value=l.id; o.textContent=l.name+' — '+l.name_ar; sel.appendChild(o);
+      });
+      sel.value=localStorage.getItem('nme.defaultLang')||getLang();
+      sel.addEventListener('change',function(){ localStorage.setItem('nme.defaultLang',sel.value); setLang(sel.value); toast('تم حفظ اللغة الافتراضية'); });
+    });
+    updateOfflineState();
+  }
+  function updateOfflineState(){
+    var el=document.getElementById('offlineState'); if(!el) return;
+    var online=navigator.onLine;
+    var sw=(navigator.serviceWorker&&navigator.serviceWorker.controller)?'مفعّل':'قيد التهيئة';
+    el.textContent=(online?'متصل بالإنترنت':'غير متصل — تعمل من النسخة المحفوظة')+' · التخزين المحلي: '+sw;
+  }
+  window.addEventListener('online',updateOfflineState);
+  window.addEventListener('offline',updateOfflineState);
+
+  function boot(){
+    var dl=localStorage.getItem('nme.defaultLang');
+    if(dl && document.body.getAttribute('data-page')==='home' && !qp('stay')){
+      location.replace('curriculum.html?l='+encodeURIComponent(dl)); return true;
+    }
+    return false;
+  }
+  if('serviceWorker' in navigator){ window.addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); }); }
 
   /* ---------- home: language picker ---------- */
   function initHome(){
@@ -306,6 +358,7 @@
   }
 
   document.addEventListener('DOMContentLoaded',function(){
+    if(boot()) return;
     var p=document.body.getAttribute('data-page');
     if(p==='home') initHome();
     else if(p==='curriculum') initCurriculum();
