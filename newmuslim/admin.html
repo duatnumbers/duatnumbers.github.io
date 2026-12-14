@@ -83,11 +83,16 @@
           <button class="btn" id="cancelLesson">إلغاء</button>
           <button class="btn" id="deleteLesson" style="color:#b3261e">حذف الدرس</button>
         </div>
+        <div class="toolbar" style="margin-top:6px">
+          <input type="file" id="edFile" style="flex:1;min-width:180px">
+          <button class="btn primary" id="attachBtn">إرفاق ملف بهذا الدرس</button>
+        </div>
         <div class="msg" id="lessonMsg"></div>
       </div>
     </div>
 
     <div class="pane" id="pane-levels">
+      <div class="row" style="background:#fff"><span class="g muted">أضف مستوى جديدًا للغة الحالية</span><button class="btn sm primary" id="newLevel">+ مستوى جديد</button></div>
       <div id="levelList"></div>
       <p class="muted">اسحب المستويات لإعادة الترتيب، ثم اضغط حفظ الترتيب.</p>
       <button class="btn primary" id="saveLevels">حفظ الترتيب والأسماء</button>
@@ -119,6 +124,6 @@
     </div>
   </section>
 </div>
-<script src="admin.js?v=12"></script>
+<script src="admin.js?v=14"></script>
 </body>
 </html>
