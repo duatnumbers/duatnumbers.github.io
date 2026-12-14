@@ -29,6 +29,27 @@
     return t;
   }
 
+  function shareUrl(url,title){
+    if(navigator.share){ navigator.share({title:title||'',url:url}).catch(function(){}); }
+    else { fallbackCopy(url); }
+  }
+  function shareFileLink(url,name){
+    if(navigator.canShare){ 
+      fetch(url,{mode:'cors'}).then(function(r){return r.blob();}).then(function(b){
+        var f=new File([b],name||'file',{type:b.type});
+        if(navigator.canShare({files:[f]})) return navigator.share({files:[f],title:name});
+        throw new Error('nofileshare');
+      }).catch(function(){ shareUrl(url,name); });
+      return;
+    }
+    shareUrl(url,name);
+  }
+  function fallbackCopy(txt){
+    var ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('تم النسخ'); }catch(e){ toast('تعذّر النسخ'); }
+    document.body.removeChild(ta);
+  }
   function saveFile(url,name){
     toast('بدأ التنزيل…');
     fetch(url,{mode:'cors'}).then(function(r){ if(!r.ok) throw new Error('http'); return r.blob(); })
@@ -39,6 +60,8 @@
       }).catch(function(){ window.open(url,'_blank'); });
   }
   document.addEventListener('click',function(e){
+    var sh=e.target.closest?e.target.closest('[data-share-file]'):null;
+    if(sh){ e.preventDefault(); shareFileLink(sh.getAttribute('data-share-file'), sh.getAttribute('data-share-name')||''); return; }
     var el=e.target.closest?e.target.closest('[data-dl]'):null;
     if(!el) return;
     e.preventDefault(); saveFile(el.getAttribute('data-dl'), el.getAttribute('data-name')||'');
@@ -226,7 +249,8 @@
         var vh=vids.map(function(f){
           return '<div class="card pad" style="margin-bottom:10px"><div class="muted" dir="auto">'+esc(f.name)+'</div>'+
             '<video class="audio" controls preload="none" playsinline src="'+esc(f.url)+'"></video>'+
-            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.name)+'">تنزيل الفيديو</a></div>';
+            '<div class="toolbar" style="margin:10px 0 0"><a class="btn primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||f.name)+'">تنزيل الفيديو</a>'+
+            '<button class="btn" data-share-file="'+esc(f.url)+'" data-share-name="'+esc(f.file_name||f.name)+'">مشاركة الفيديو</button></div></div>';
         }).join('');
         fb.innerHTML='<h2>المرفقات</h2>'+vh+'<ul class="files">'+rest.map(function(f){
           var has=f.url;
@@ -237,7 +261,8 @@
           var open=(f.kind==='pdf'||f.kind==='image')?('<a class="btn sm" href="'+esc(f.url)+'" target="_blank" rel="noopener">فتح</a>'):'';
           return '<li class="fileitem"><span class="ic">'+(KIND_ICON[f.kind]||'FILE')+'</span>'+
             '<span class="fn"><span class="nm" dir="auto">'+esc(f.name)+'</span><span class="mt">'+label+'</span></span>'+
-            open+'<a class="btn sm primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.name)+'">تنزيل</a></li>';
+            open+'<button class="btn sm" data-share-file="'+esc(f.url)+'" data-share-name="'+esc(f.file_name||f.name)+'">مشاركة</button>'+
+            '<a class="btn sm primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||f.name)+'">تنزيل</a></li>';
         }).join('')+'</ul>';
       } else fb.innerHTML='';
       $('#pager').innerHTML=
@@ -265,6 +290,14 @@
         try{ document.execCommand('copy'); toast('تم نسخ النص بنجاح'); }catch(e){ toast('تعذّر النسخ'); }
         document.body.removeChild(ta);
       }
+      $('#shareAllBtn').addEventListener('click',function(){
+        var parts=[l.title,''];
+        parts.push((window.__lessonText||'').slice(0,1500));
+        files.forEach(function(f){ if(f.url) parts.push('• '+(f.label||f.name)+': '+f.url); });
+        var body=parts.join('\n');
+        if(navigator.share){ navigator.share({title:l.title,text:body}).catch(function(){}); }
+        else fallbackCopy(body);
+      });
       $('#printBtn').addEventListener('click',function(){ window.print(); });
       $('#shareBtn').addEventListener('click',function(){
         var url=location.href, title=l.title, txt=(window.__lessonText||title);
