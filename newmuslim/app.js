@@ -246,7 +246,7 @@
         idxP.then(function(idx){
           var terms=q.toLowerCase().split(/\s+/).filter(Boolean);
           var res=[];
-          idx.filter(function(x){return x.level;}).forEach(function(x){
+          idx.filter(function(x){return x.level && (x.lang||'sw')===lang;}).forEach(function(x){
             var hay=(x.title+' '+x.text).toLowerCase();
             var score=0, ok=true;
             terms.forEach(function(t){ var c=hay.split(t).length-1; if(!c){ok=false;} score+=c; });
