@@ -193,3 +193,13 @@ html,body{max-width:100%;overflow-x:hidden}
 
 /* emoji + symbol fallback so source glyphs render instead of empty boxes */
 body, .lbody, #lbody, .tt, .nm, .audiotitle{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue","Noto Naskh Arabic","Noto Sans Arabic","Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji","Twemoji Mozilla",sans-serif}
+
+/* language switcher + offline audio */
+.langbtn span{font-size:11px;font-weight:800;letter-spacing:.5px}
+.langlist{display:flex;flex-direction:column;gap:8px;padding:6px 2px 4px}
+.langrow{display:flex;align-items:center;gap:10px;width:100%;padding:14px 16px;border:1px solid #d9e6e1;background:#fff;border-radius:14px;font:inherit;font-size:16px;text-align:start;cursor:pointer}
+.langrow .lname{font-weight:700}
+.langrow .lar{color:#6b7b76;font-size:13px}
+.langrow .chk{margin-inline-start:auto;color:#0f6b4f;font-weight:800}
+.langrow.on{border-color:#0f6b4f;background:#f2f9f6}
+.btn.on{background:#e8f5ee;border-color:#0f6b4f;color:#0f6b4f}
