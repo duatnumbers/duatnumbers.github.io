@@ -28,7 +28,7 @@
    "name": "Português",
    "name_ar": "البرتغالية",
    "dir": "ltr",
-   "enabled": false,
+   "enabled": true,
    "order": 3,
    "source": "https://t.me/novosmuculmanos",
    "pending": {
