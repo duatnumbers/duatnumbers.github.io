@@ -159,9 +159,9 @@
       var ab=$('#audio');
       if(audio.length){
         ab.innerHTML=audio.map(function(f){
-          if(f.url) return '<div class="card pad" style="margin-bottom:10px"><div class="muted">'+esc(f.name)+'</div>'+
+          if(f.url) return '<div class="card pad audiocard" style="margin-bottom:10px"><div class="audiotitle">'+esc(f.label||f.name)+'</div>'+
             '<audio class="audio" controls preload="none" src="'+esc(f.url)+'"></audio>'+
-            '<a class="btn sm" style="margin-top:8px" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.name)+'">تنزيل التسجيل</a></div>';
+            '<a class="btn primary" style="margin-top:10px" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||'audio.mp3')+'">تنزيل الصوتية</a></div>';
           return '<div class="card pad" style="margin-bottom:10px"><div class="muted">'+esc(f.name)+'</div>'+
             '<div class="notice">التسجيل موجود في المصدر ولم يُنسخ إلى المنصة بعد. '+
             '<a href="'+esc(f.source)+'" target="_blank" rel="noopener">فتح في تيليجرام</a></div></div>';
@@ -272,12 +272,46 @@
     });
   }
 
+  function initAudio(){
+    var lang=getLang(); setLang(lang);
+    mountChrome('audio');
+    loadMeta().then(function(m){
+      var L=(m.languages||[]).filter(function(x){return x.id===lang;})[0];
+      $('#langname').textContent=L?L.name:'';
+      var levels=(m.levels||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.order-b.order;});
+      var box=$('#audios'); box.innerHTML='';
+      levels.forEach(function(lv){
+        var ls=(lv.lessons||[]).map(function(id){return lessonById(m,id);}).filter(Boolean);
+        var rows=[];
+        ls.forEach(function(l){
+          (l.files||[]).forEach(function(fid){
+            var f=fileById(m,fid);
+            if(f&&f.kind==='audio'&&f.url) rows.push({l:l,f:f});
+          });
+        });
+        rows.sort(function(a,b){return a.l.num-b.l.num;});
+        if(!rows.length) return;
+        var h='<section class="card" style="margin-bottom:16px"><div class="subhead" style="padding:16px 18px 6px"><span>'+esc(lv.title)+' — '+rows.length+' تسجيلًا</span><span class="line"></span></div><ul class="files" style="padding:0 14px 14px">';
+        rows.forEach(function(r){
+          h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(r.l.num+'. ')+esc(r.l.title)+'</span>'+
+             '<span class="mt">'+esc(r.f.label||'')+(r.f.bytes?' · '+fmtBytes(r.f.bytes):'')+'</span>'+
+             '<audio class="audio" controls preload="none" src="'+esc(r.f.url)+'"></audio></span>'+
+             '<a class="btn sm primary" href="'+esc(r.f.url)+'" data-dl="'+esc(r.f.url)+'" data-name="'+esc(r.f.file_name||'audio.mp3')+'">تنزيل</a></li>';
+        });
+        h+='</ul></section>';
+        box.insertAdjacentHTML('beforeend',h);
+      });
+      if(!box.innerHTML) box.innerHTML='<div class="empty">لا توجد تسجيلات صوتية لهذه اللغة بعد.</div>';
+    }).catch(function(e){ $('#audios').innerHTML='<div class="empty">تعذّر التحميل: '+esc(e.message)+'</div>'; });
+  }
+
   document.addEventListener('DOMContentLoaded',function(){
     var p=document.body.getAttribute('data-page');
     if(p==='home') initHome();
     else if(p==='curriculum') initCurriculum();
     else if(p==='lesson') initLesson();
     else if(p==='search') initSearch();
+    else if(p==='audio') initAudio();
   });
   window.NME={toast:toast,esc:esc,loadMeta:loadMeta};
 })();
