@@ -272,8 +272,11 @@
       var others=files.filter(function(f){return f.kind!=='audio';});
       var ab=$('#audio');
       if(audio.length){
+        var ai=0;
         ab.innerHTML=audio.map(function(f){
-          if(f.url) return '<div class="card pad audiocard" style="margin-bottom:10px"><div class="audiotitle">'+esc(f.label||f.name)+'</div>'+
+          ai++;
+          var lab='صوتية الدرس '+l.num+(ai>1?' ('+ai+')':'');
+          if(f.url) return '<div class="card pad audiocard" style="margin-bottom:10px"><div class="audiotitle">'+esc(lab)+'</div>'+
             '<audio class="audio" controls preload="metadata" src="'+esc(f.url)+'"></audio>'+
             '<div class="toolbar" style="margin:10px 0 0"><a class="btn primary" href="'+esc(f.url)+'" data-dl="'+esc(f.url)+'" data-name="'+esc(f.file_name||'audio.mp3')+'">تنزيل الصوتية</a>'+
             '<button class="btn" data-share-file="'+esc(f.url)+'" data-share-name="'+esc(f.file_name||'audio.mp3')+'">مشاركة الصوتية</button></div></div>';
@@ -426,7 +429,7 @@
         var h='<section class="card" style="margin-bottom:16px"><div class="subhead" style="padding:16px 18px 6px"><span>'+head+'</span><span class="line"></span></div>'+(rows.length?'<ul class="files" style="padding:0 14px 14px">':'');
         rows.forEach(function(r){
           h+='<li class="fileitem audirow"><span class="ic">MP3</span><span class="fn"><span class="nm" dir="auto">'+esc(r.l.num+'. ')+esc(r.l.title)+'</span>'+
-             '<span class="mt">'+esc(r.f.label||'')+(r.f.bytes?' · '+fmtBytes(r.f.bytes):'')+'</span>'+
+             '<span class="mt">'+esc('صوتية الدرس '+r.l.num)+(r.f.bytes?' · '+fmtBytes(r.f.bytes):'')+'</span>'+
              '<audio class="audio" controls preload="metadata" src="'+esc(r.f.url)+'"></audio></span>'+
              '<a class="btn sm primary" href="'+esc(r.f.url)+'" data-dl="'+esc(r.f.url)+'" data-name="'+esc(r.f.file_name||'audio.mp3')+'">تنزيل</a></li>';
         });
