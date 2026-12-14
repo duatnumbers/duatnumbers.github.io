@@ -127,6 +127,13 @@
     <div class="pane" id="pane-langs">
       <div id="langList"></div>
       <button class="btn primary" id="saveLangs">حفظ اللغات</button>
+      <div class="subhead" style="margin-top:14px"><span>إضافة لغة جديدة</span><span class="line"></span></div>
+      <div class="row" style="gap:8px;flex-wrap:wrap">
+        <input id="newLangCode" placeholder="الكود (مثال: id)" style="max-width:130px;direction:ltr">
+        <input id="newLangName" placeholder="اسم اللغة بلغتها (Bahasa Indonesia)" style="direction:auto">
+        <input id="newLangAr" placeholder="الاسم بالعربي" style="max-width:170px">
+        <button class="btn sm primary" id="addLangBtn">إضافة اللغة</button>
+      </div>
       <div class="msg" id="langMsg"></div>
     </div>
 
@@ -135,6 +142,6 @@
     </div>
   </section>
 </div>
-<script src="admin.js?v=20"></script>
+<script src="admin.js?v=26"></script>
 </body>
 </html>
