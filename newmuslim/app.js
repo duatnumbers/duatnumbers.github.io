@@ -136,9 +136,7 @@
       var prev=all[i-1], next=all[i+1];
       $('#crumbs').innerHTML='<a href="index.html">الرئيسية</a> / <a href="curriculum.html?l='+esc(lang)+'">الفهرس</a> / '+esc(lv?lv.title:'');
       $('#ltitle').textContent=l.title;
-      $('#lmeta').innerHTML='<span class="badge">الدرس '+l.num+'</span> '+
-        (lv?'<span class="badge gray">'+esc(lv.title)+'</span> ':'')+
-        '<span class="badge gray">'+l.chars.toLocaleString('ar-EG')+' حرفًا</span>';
+      $('#lmeta').innerHTML='<span class="badge">الدرس '+l.num+(lv?' — '+esc(lv.title):'')+'</span>';
       $('#lsource').href=l.source;
       var files=(l.files||[]).map(function(fid){return fileById(m,fid);}).filter(Boolean);
       var audio=files.filter(function(f){return f.kind==='audio';});
@@ -194,11 +192,12 @@
       }
       $('#printBtn').addEventListener('click',function(){ window.print(); });
       $('#shareBtn').addEventListener('click',function(){
-        var url=location.href, title=l.title;
-        if(navigator.share){ navigator.share({title:title,text:title,url:url}).catch(function(){}); return; }
+        var url=location.href, title=l.title, txt=(window.__lessonText||title);
+        var excerpt=txt.length>1200?txt.slice(0,1200)+'…':txt;
+        if(navigator.share){ navigator.share({title:title,text:excerpt,url:url}).catch(function(){}); return; }
         $('#sharemenu').hidden=false;
       });
-      $('#waShare').href='https://wa.me/?text='+encodeURIComponent(l.title+' '+location.href);
+      $('#waShare').href='https://wa.me/?text='+encodeURIComponent(l.title+'\n'+location.href);
       $('#tgShare').href='https://t.me/share/url?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(l.title);
       $('#copyLink').addEventListener('click',function(){ fallbackCopy(location.href); });
       var dl=$('#dlBtn');
