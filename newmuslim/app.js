@@ -43,7 +43,7 @@
     if(!$('footer.site')){
       var f=document.createElement('footer'); f.className='site';
       f.innerHTML='<div class="wrap">المحتوى مُستورد من قنوات المصدر كما هو، دون تغيير في الترتيب أو النص. '+
-        '<a href="admin/index.html">لوحة التحكم</a></div>';
+        '<a href="admin.html">لوحة التحكم</a></div>';
       document.body.appendChild(f);
     }
   }
@@ -129,7 +129,9 @@
       if(!l){ $('#main').innerHTML='<div class="empty">هذا الدرس غير موجود.</div>'; return; }
       var lv=levelById(m,'sw-l'+l.level);
       document.title=l.title+' | منصة تعليم المسلم الجديد';
-      var all=(m.lessons||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.num-b.num;});
+      var order=[]; (m.levels||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.order-b.order;}).forEach(function(lv){ (lv.lessons||[]).forEach(function(id){order.push(id);}); });
+      var all=order.map(function(x){return lessonById(m,x);}).filter(Boolean);
+      if(!all.length) all=(m.lessons||[]).filter(function(x){return x.lang===lang;}).sort(function(a,b){return a.num-b.num;});
       var i=all.map(function(x){return x.id;}).indexOf(id);
       var prev=all[i-1], next=all[i+1];
       $('#crumbs').innerHTML='<a href="index.html">الرئيسية</a> / <a href="curriculum.html?l='+esc(lang)+'">الفهرس</a> / '+esc(lv?lv.title:'');
