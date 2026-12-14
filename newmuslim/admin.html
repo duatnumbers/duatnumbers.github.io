@@ -83,20 +83,34 @@
         <button class="btn sm primary" id="newLesson">+ درس جديد</button>
       </div>
       <div id="lessonList"></div>
-      <div class="card pad" id="editor" hidden>
-        <h2 id="edTitle">تعديل الدرس</h2>
-        <label class="f">العنوان</label>
-        <input type="text" id="edName" dir="auto">
-        <label class="f">النص الكامل</label>
-        <textarea id="edText" dir="auto"></textarea>
-        <div class="toolbar">
+      <div class="card pad editor" id="editor" hidden>
+        <div class="edhead">
+          <h2 id="edTitle">تعديل الدرس</h2>
+          <span class="chip" id="edState">جاهز</span>
+        </div>
+        <label class="f">عنوان الدرس</label>
+        <input type="text" id="edName" dir="auto" placeholder="عنوان الدرس">
+        <div class="frow"><label class="f">نص الدرس</label><span class="muted small" id="edCount"></span></div>
+        <textarea id="edText" dir="auto" placeholder="نص الدرس…"></textarea>
+        <div class="savebar">
           <button class="btn primary" id="saveLesson">حفظ الدرس</button>
-          <button class="btn" id="cancelLesson">إلغاء</button>
+          <button class="btn" id="cancelLesson">إغلاق</button>
           <button class="btn" id="deleteLesson" style="color:#b3261e">حذف الدرس</button>
         </div>
-        <div class="toolbar" style="margin-top:6px">
-          <input type="file" id="edFile" style="flex:1;min-width:180px">
-          <button class="btn primary" id="attachBtn">إرفاق ملف بهذا الدرس</button>
+        <div class="subhead" style="margin-top:16px"><span>ملفات الدرس</span><span class="line"></span></div>
+        <div id="edFiles"></div>
+        <div class="addfile">
+          <div class="addrow">
+            <span class="muted small">إضافة ملف:</span>
+            <input type="file" id="edFile" style="flex:1;min-width:160px">
+            <button class="btn primary sm" id="attachBtn">رفع من الجهاز</button>
+          </div>
+          <div class="addrow">
+            <input id="edLinkUrl" placeholder="أو الصق لينك (https://…)" style="flex:1;min-width:200px;direction:ltr">
+            <input id="edLinkName" placeholder="اسم الملف" style="max-width:200px">
+            <select id="edLinkKind" style="max-width:130px"><option value="audio">صوت</option><option value="pdf">PDF</option><option value="txt">نص</option><option value="video">فيديو</option><option value="file">ملف</option></select>
+            <button class="btn sm" id="linkAddBtn">إضافة باللينك</button>
+          </div>
         </div>
         <div class="msg" id="lessonMsg"></div>
       </div>
@@ -142,6 +156,6 @@
     </div>
   </section>
 </div>
-<script src="admin.js?v=28"></script>
+<script src="admin.js?v=30"></script>
 </body>
 </html>
